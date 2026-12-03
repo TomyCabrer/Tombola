@@ -180,7 +180,7 @@ BUSINESS.md            costs, prices, profit
 | [@TomyCabrer](https://github.com/TomyCabrer) | Research agent and verdict (step 1), Operate agents (step 3) |
 | [@Vvgit22](https://github.com/Vvgit22) | Founder interview, copilot interface, pricing proposals |
 | [@01nietzsch](https://github.com/01nietzsch) | Landing pages with Lovable, Creem store, checkout and dashboard (step 2) |
-| [@b00833537-maker](https://github.com/b00833537-maker) | Team member |
+| [@b00833537-maker](https://github.com/b00833537-maker) | Helped everyone across all three steps, wherever the team needed a hand |
 
 ## 🗓️ Hackathon notes
 
