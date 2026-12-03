@@ -1,0 +1,14 @@
+{
+  "suggestions": [
+    {
+      "family": "demand",
+      "intent": "buyer willingness to pay survey",
+      "anchor_ids": ["audience", "problem"]
+    },
+    {
+      "family": "category",
+      "intent": "buyer guide categories",
+      "anchor_ids": ["solution"]
+    }
+  ]
+}

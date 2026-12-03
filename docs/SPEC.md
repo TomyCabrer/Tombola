@@ -6,6 +6,58 @@ Status: planning · Last updated: 3 Dec 2026 · This spec is the team's shared c
 
 **What runs today:** block B (research and decision), from the command line or over HTTP. It reads both profile shapes block A produces and can hand a "build" verdict to block C. To run it, call it from the interface and read its output, see [`research/README.md`](../research/README.md).
 
+## Local integration workflow
+
+Use one canonical development server:
+
+```bash
+npm run dev:demo
+```
+
+That starts two supervised processes with demo research mode:
+
+- the integrated Next.js app at `http://localhost:3400`
+- the standalone post-launch Operate backend at `http://127.0.0.1:8788`
+
+Next.js dev mode uses Fast Refresh, so frontend/server-file edits are hot-reloaded; do not run `npm run build` and `npm start` for ordinary iteration. Use production build/start only for final verification. `npm run dev:live` uses the normal auto/live research and Operate selection instead. For an end-to-end demo that deliberately uses the saved ShiftSwap build verdict, run `npm run dev:demo:build`; the interface still labels it as sample research rather than live research on the entered idea.
+
+Browser/frontend code should call Operate through the same-origin proxy:
+
+```text
+/api/operate/companies
+/api/operate/companies/:company_id
+/api/operate/companies/:company_id/ask
+```
+
+Do not import `research/src/operate` into Next.js: Operate owns its own files and must remain a separate process. The proxy is enabled in development by default and disabled in production unless `TOMBOLA_OPERATE_PROXY=on`. If `OPERATE_SERVER_TOKEN` is configured, the proxy and Block-C handoff inject it server-side as a bearer token; it is never exposed to browser code. Verify the proxy with `npm run smoke:operate` while the development server is running.
+
+Lovable is the default builder for a new marketing site. Open `http://localhost:3400/lovable/connect` once on the computer running the app and log in; OAuth client/token state stays in the server-side, git-ignored `.landings/accounts` store. Set `LOVABLE_WORKSPACE_ID` only when the account has multiple workspaces, and `LOVABLE_CALLBACK_URL` only for a nonstandard tunnel/proxy. Builds spend workspace credits, so automatic creation never retries an unconfirmed request. `SITE_BUILDER=claude` keeps Claude-generated HTML as the deliberate alternative, while `SITE_BUILDER=template` avoids an automatic credit-spending build; without `SITE_BUILDER`, the legacy `TOMBOLA_BLOCKC_SITE_MODE=claude|template` controls still apply.
+
+To check whether team lanes have new commits to integrate:
+
+```bash
+npm run sync:lanes
+```
+
+The command fetches GitHub refs and prints exactly which integration/Claude/Block-B/Vlad commits are new, plus any commits on the current branch that are not pushed yet. Exit code `2` means at least one lane is stale; it does not mean the check failed. Vlad's lane is tracked by a manual checkpoint because his work is selectively ported rather than merged wholesale.
+
+To sync your lane with the combined frontend + product-build state, merge or rebase from the shared publication line `origin/agent/sync-frontend-builds`. That lane is operated per [`docs/SYNC-LANE.md`](SYNC-LANE.md) and contains no work that is not pushed.
+
+Port `3000` is not canonical for this project because another local project may already use it.
+
+Useful verification commands:
+
+```bash
+npm run typecheck
+npm test                    # intake/copilot tests
+npm run test:research-planner
+npm run test:qa
+npm run research:typecheck
+npm run research:test
+npm run smoke:operate       # requires the dev servers to be running
+npm run smoke:az:build      # full sample build-decision run; use dev:demo:build
+```
+
 ---
 
 ## 1. What we're building

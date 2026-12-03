@@ -1,0 +1,525 @@
+{
+  "schema_version": "research-output/v1",
+  "plan_id": "b34984208bd8dd4f",
+  "bundle_sha256": "bd46c9da6ffe9d895d7c38407ef08e47b2944f1180a2a72ed963970b4b72bc6d",
+  "profile_id": "b2b-saas",
+  "evidence": {
+    "items": [
+      {
+        "id": "9293950ca884e759c0ff11e8efe301714d9145fec5f5fd7ff328fc11440acb85",
+        "family": "direct",
+        "data": {
+          "vendor": "Bay Roster",
+          "positioning": "warehouse shift handovers for small operators",
+          "vendor_url": "https://bay-roster.test/"
+        },
+        "source": "https://bay-roster.test/",
+        "excerpt": "Bay Roster provides warehouse shift handovers for small operators.",
+        "publisher": "Bay Roster",
+        "accessed_at": "2026-12-03T11:00:00Z",
+        "query_ids": [
+          "q01"
+        ],
+        "observation_ids": [
+          "o01"
+        ]
+      },
+      {
+        "id": "79b314e69d0a21e864bf2dd86dd9ead53299b8f8b2ee36b1a0e0b422bd641e03",
+        "family": "direct",
+        "data": {
+          "vendor": "Pallet Page",
+          "positioning": "warehouse shift handovers for small operators",
+          "vendor_url": "https://pallet-page.test/"
+        },
+        "source": "https://pallet-page.test/",
+        "excerpt": "Pallet Page provides warehouse shift handovers for small operators.",
+        "publisher": "Pallet Page",
+        "accessed_at": "2026-12-03T11:00:00Z",
+        "query_ids": [
+          "q01"
+        ],
+        "observation_ids": [
+          "o02"
+        ]
+      },
+      {
+        "id": "1fc9b0a957d5ef983091edb0a8e1070412e7399f2cd719ccf57313313162b9a1",
+        "family": "direct",
+        "data": {
+          "vendor": "Dock Note",
+          "positioning": "warehouse shift handovers for small operators",
+          "vendor_url": "https://dock-note.test/"
+        },
+        "source": "https://dock-note.test/",
+        "excerpt": "Dock Note provides warehouse shift handovers for small operators.",
+        "publisher": "Dock Note",
+        "accessed_at": "2026-12-03T11:00:00Z",
+        "query_ids": [
+          "q01"
+        ],
+        "observation_ids": [
+          "o03"
+        ]
+      },
+      {
+        "id": "ef3c0d3eb99a5bb372c18a35c6f451505d22a2bc375f801d28f6c88ad937dd9e",
+        "family": "direct",
+        "data": {
+          "vendor": "Relay Shelf",
+          "positioning": "warehouse shift handovers for small operators",
+          "vendor_url": "https://relay-shelf.test/"
+        },
+        "source": "https://relay-shelf.test/",
+        "excerpt": "Relay Shelf provides warehouse shift handovers for small operators.",
+        "publisher": "Relay Shelf",
+        "accessed_at": "2026-12-03T11:00:00Z",
+        "query_ids": [
+          "q01"
+        ],
+        "observation_ids": [
+          "o04"
+        ]
+      },
+      {
+        "id": "0d2dcdd245df0fcbbb16343422d96aab0ba1dc4be24de674bbe1c5f4b560959b",
+        "family": "pricing",
+        "data": {
+          "vendor": "Bay Roster",
+          "tier": "Starter",
+          "currency": "GBP",
+          "period": "month",
+          "unit": "warehouse",
+          "vendor_url": "https://bay-roster.test/",
+          "amount": 24
+        },
+        "source": "https://bay-roster.test/pricing",
+        "excerpt": "Bay Roster Starter costs GBP 24 per warehouse per month.",
+        "publisher": "Bay Roster",
+        "accessed_at": "2026-12-03T11:00:00Z",
+        "query_ids": [
+          "q02"
+        ],
+        "observation_ids": [
+          "o05"
+        ]
+      },
+      {
+        "id": "ecb0a66b8df89b494a2fd62b34067a0f1625b304d856605d3cbcfac375598f48",
+        "family": "pricing",
+        "data": {
+          "vendor": "Pallet Page",
+          "tier": "Starter",
+          "currency": "GBP",
+          "period": "month",
+          "unit": "warehouse",
+          "vendor_url": "https://pallet-page.test/",
+          "amount": 35
+        },
+        "source": "https://pallet-page.test/pricing",
+        "excerpt": "Pallet Page Starter costs GBP 35 per warehouse per month.",
+        "publisher": "Pallet Page",
+        "accessed_at": "2026-12-03T11:00:00Z",
+        "query_ids": [
+          "q02"
+        ],
+        "observation_ids": [
+          "o06"
+        ]
+      },
+      {
+        "id": "1e8449c247bf3bae85427764dcb3dfaccac4e712aa94df26eb2bcd27fb816606",
+        "family": "pricing",
+        "data": {
+          "vendor": "Dock Note",
+          "tier": "Starter",
+          "currency": "GBP",
+          "period": "month",
+          "unit": "warehouse",
+          "vendor_url": "https://dock-note.test/",
+          "amount": 18
+        },
+        "source": "https://dock-note.test/pricing",
+        "excerpt": "Dock Note Starter costs GBP 18 per warehouse per month.",
+        "publisher": "Dock Note",
+        "accessed_at": "2026-12-03T11:00:00Z",
+        "query_ids": [
+          "q02"
+        ],
+        "observation_ids": [
+          "o07"
+        ]
+      },
+      {
+        "id": "bd921adbd140c4dd0584dab178baced4b04c6a84f5cb25c23f15ed099718376b",
+        "family": "indirect",
+        "data": {
+          "substitute": "shift cards",
+          "workflow": "paper handovers between shifts",
+          "vendor": "Quay Cards",
+          "vendor_url": "https://quay-cards.test/"
+        },
+        "source": "https://quay-cards.test/",
+        "excerpt": "Quay Cards sells shift cards. Warehouse teams use paper handovers between shifts.",
+        "publisher": "Quay Cards",
+        "accessed_at": "2026-12-03T11:00:00Z",
+        "query_ids": [
+          "q03"
+        ],
+        "observation_ids": [
+          "o08"
+        ]
+      },
+      {
+        "id": "729d7833d2e1aebe960d72e74dfd72ee7cb6f890a85571a34333fc2b2dd84488",
+        "family": "market",
+        "data": {
+          "study": "Yard Census",
+          "metric": "TAM",
+          "unit": "million",
+          "geography": "United Kingdom",
+          "category": "warehouse handover software",
+          "methodology": "buyer census",
+          "currency": "GBP",
+          "value": 12,
+          "year": 2025,
+          "original": true,
+          "scope": "matched"
+        },
+        "source": "https://yard-census.test/study",
+        "excerpt": "The Yard Census measured TAM for warehouse handover software in the United Kingdom for 2025 at GBP 12 million using a buyer census.",
+        "publisher": "Yard Census",
+        "accessed_at": "2026-12-03T11:00:00Z",
+        "query_ids": [
+          "q04"
+        ],
+        "observation_ids": [
+          "o09"
+        ]
+      },
+      {
+        "id": "311487fccd032f078b7857a36fc211fbb629b524b3b9ac0cb3251a393bfc85b8",
+        "family": "demand",
+        "data": {
+          "buyer_or_study": "Blue Depot",
+          "basis": "transaction"
+        },
+        "source": "https://blue-depot.test/accounts",
+        "excerpt": "Blue Depot paid for warehouse shift handover software last year.",
+        "publisher": "Blue Depot",
+        "accessed_at": "2026-12-03T11:00:00Z",
+        "query_ids": [
+          "q05"
+        ],
+        "observation_ids": [
+          "o10"
+        ]
+      },
+      {
+        "id": "b4fe2ff41398ee8c665658891cea315735baeff9f1c4702208956b76474c82f1",
+        "family": "category",
+        "data": {
+          "term": "warehouse handover software"
+        },
+        "source": "https://yard-review.test/guide",
+        "excerpt": "Our catalogue calls these tools warehouse handover software.",
+        "publisher": "Yard Review",
+        "accessed_at": "2026-12-03T11:00:00Z",
+        "query_ids": [
+          "q06"
+        ],
+        "observation_ids": [
+          "o11"
+        ]
+      },
+      {
+        "id": "4e3e7c7edcf50f32f717eea523375cd4b4c8b80c264d1e7a13beb3085367c59c",
+        "family": "category",
+        "data": {
+          "term": "warehouse handover software"
+        },
+        "source": "https://depot-reader.test/guide",
+        "excerpt": "Small operators describe shift tracking tools as warehouse handover software.",
+        "publisher": "Depot Reader",
+        "accessed_at": "2026-12-03T11:00:00Z",
+        "query_ids": [
+          "q06"
+        ],
+        "observation_ids": [
+          "o12"
+        ]
+      }
+    ],
+    "issues": []
+  },
+  "coverage": {
+    "status": "coverage_met",
+    "met": true,
+    "criteria": [
+      {
+        "metric": "distinct_verified_competitors",
+        "minimum": 5,
+        "distinct_by": "canonical_vendor",
+        "count": 5,
+        "met": true,
+        "counted_keys": [
+          "bay-roster.test",
+          "pallet-page.test",
+          "dock-note.test",
+          "relay-shelf.test",
+          "quay-cards.test"
+        ]
+      },
+      {
+        "metric": "competitors_with_observed_price",
+        "minimum": 3,
+        "distinct_by": "canonical_vendor",
+        "count": 3,
+        "met": true,
+        "counted_keys": [
+          "bay-roster.test",
+          "pallet-page.test",
+          "dock-note.test"
+        ]
+      },
+      {
+        "metric": "documented_substitutes",
+        "minimum": 1,
+        "distinct_by": "substitute",
+        "count": 1,
+        "met": true,
+        "counted_keys": [
+          "shift cards"
+        ]
+      },
+      {
+        "metric": "scoped_market_estimates",
+        "minimum": 1,
+        "distinct_by": "original_study",
+        "count": 1,
+        "met": true,
+        "counted_keys": [
+          "yard census"
+        ]
+      },
+      {
+        "metric": "buyer_payment_observations",
+        "minimum": 1,
+        "distinct_by": "buyer_or_study",
+        "count": 1,
+        "met": true,
+        "counted_keys": [
+          "blue depot"
+        ]
+      },
+      {
+        "metric": "independent_category_sources",
+        "minimum": 2,
+        "distinct_by": "publisher",
+        "count": 2,
+        "met": true,
+        "counted_keys": [
+          "yard review",
+          "depot reader"
+        ]
+      }
+    ],
+    "usage": {
+      "searches": 6,
+      "planned_searches": 6,
+      "followup_searches": 0,
+      "fetches": 12,
+      "remaining_searches": 6,
+      "remaining_fetches": 0
+    }
+  },
+  "market_report": {
+    "status": "draft",
+    "competitors": [
+      {
+        "name": "Bay Roster",
+        "url": "https://bay-roster.test/",
+        "positioning": "warehouse shift handovers for small operators",
+        "relationship": [
+          "direct"
+        ],
+        "pricing": {
+          "model": null,
+          "tiers": [
+            {
+              "name": "Starter",
+              "amount": 24,
+              "currency": "GBP",
+              "billing_period": "month",
+              "unit": "warehouse",
+              "sources": [
+                "https://bay-roster.test/pricing"
+              ],
+              "evidence_ids": [
+                "0d2dcdd245df0fcbbb16343422d96aab0ba1dc4be24de674bbe1c5f4b560959b"
+              ]
+            }
+          ]
+        },
+        "sources": [
+          "https://bay-roster.test/",
+          "https://bay-roster.test/pricing"
+        ],
+        "evidence_ids": [
+          "9293950ca884e759c0ff11e8efe301714d9145fec5f5fd7ff328fc11440acb85",
+          "0d2dcdd245df0fcbbb16343422d96aab0ba1dc4be24de674bbe1c5f4b560959b"
+        ]
+      },
+      {
+        "name": "Pallet Page",
+        "url": "https://pallet-page.test/",
+        "positioning": "warehouse shift handovers for small operators",
+        "relationship": [
+          "direct"
+        ],
+        "pricing": {
+          "model": null,
+          "tiers": [
+            {
+              "name": "Starter",
+              "amount": 35,
+              "currency": "GBP",
+              "billing_period": "month",
+              "unit": "warehouse",
+              "sources": [
+                "https://pallet-page.test/pricing"
+              ],
+              "evidence_ids": [
+                "ecb0a66b8df89b494a2fd62b34067a0f1625b304d856605d3cbcfac375598f48"
+              ]
+            }
+          ]
+        },
+        "sources": [
+          "https://pallet-page.test/",
+          "https://pallet-page.test/pricing"
+        ],
+        "evidence_ids": [
+          "79b314e69d0a21e864bf2dd86dd9ead53299b8f8b2ee36b1a0e0b422bd641e03",
+          "ecb0a66b8df89b494a2fd62b34067a0f1625b304d856605d3cbcfac375598f48"
+        ]
+      },
+      {
+        "name": "Dock Note",
+        "url": "https://dock-note.test/",
+        "positioning": "warehouse shift handovers for small operators",
+        "relationship": [
+          "direct"
+        ],
+        "pricing": {
+          "model": null,
+          "tiers": [
+            {
+              "name": "Starter",
+              "amount": 18,
+              "currency": "GBP",
+              "billing_period": "month",
+              "unit": "warehouse",
+              "sources": [
+                "https://dock-note.test/pricing"
+              ],
+              "evidence_ids": [
+                "1e8449c247bf3bae85427764dcb3dfaccac4e712aa94df26eb2bcd27fb816606"
+              ]
+            }
+          ]
+        },
+        "sources": [
+          "https://dock-note.test/",
+          "https://dock-note.test/pricing"
+        ],
+        "evidence_ids": [
+          "1fc9b0a957d5ef983091edb0a8e1070412e7399f2cd719ccf57313313162b9a1",
+          "1e8449c247bf3bae85427764dcb3dfaccac4e712aa94df26eb2bcd27fb816606"
+        ]
+      },
+      {
+        "name": "Relay Shelf",
+        "url": "https://relay-shelf.test/",
+        "positioning": "warehouse shift handovers for small operators",
+        "relationship": [
+          "direct"
+        ],
+        "pricing": {
+          "model": null,
+          "tiers": []
+        },
+        "sources": [
+          "https://relay-shelf.test/"
+        ],
+        "evidence_ids": [
+          "ef3c0d3eb99a5bb372c18a35c6f451505d22a2bc375f801d28f6c88ad937dd9e"
+        ]
+      },
+      {
+        "name": "Quay Cards",
+        "url": "https://quay-cards.test/",
+        "positioning": "paper handovers between shifts",
+        "relationship": [
+          "indirect"
+        ],
+        "pricing": {
+          "model": null,
+          "tiers": []
+        },
+        "sources": [
+          "https://quay-cards.test/"
+        ],
+        "evidence_ids": [
+          "bd921adbd140c4dd0584dab178baced4b04c6a84f5cb25c23f15ed099718376b"
+        ]
+      }
+    ],
+    "market_size": [
+      {
+        "study": "Yard Census",
+        "metric": "TAM",
+        "unit": "million",
+        "geography": "United Kingdom",
+        "category": "warehouse handover software",
+        "methodology": "buyer census",
+        "currency": "GBP",
+        "value": 12,
+        "year": 2025,
+        "original": true,
+        "scope": "matched",
+        "qualifies_for_coverage": true,
+        "source": "https://yard-census.test/study",
+        "evidence_id": "729d7833d2e1aebe960d72e74dfd72ee7cb6f890a85571a34333fc2b2dd84488"
+      }
+    ],
+    "signals": [
+      {
+        "family": "indirect",
+        "claim": "Quay Cards sells shift cards. Warehouse teams use paper handovers between shifts.",
+        "source": "https://quay-cards.test/",
+        "evidence_id": "bd921adbd140c4dd0584dab178baced4b04c6a84f5cb25c23f15ed099718376b"
+      },
+      {
+        "family": "demand",
+        "claim": "Blue Depot paid for warehouse shift handover software last year.",
+        "source": "https://blue-depot.test/accounts",
+        "evidence_id": "311487fccd032f078b7857a36fc211fbb629b524b3b9ac0cb3251a393bfc85b8"
+      },
+      {
+        "family": "category",
+        "claim": "Our catalogue calls these tools warehouse handover software.",
+        "source": "https://yard-review.test/guide",
+        "evidence_id": "b4fe2ff41398ee8c665658891cea315735baeff9f1c4702208956b76474c82f1"
+      },
+      {
+        "family": "category",
+        "claim": "Small operators describe shift tracking tools as warehouse handover software.",
+        "source": "https://depot-reader.test/guide",
+        "evidence_id": "4e3e7c7edcf50f32f717eea523375cd4b4c8b80c264d1e7a13beb3085367c59c"
+      }
+    ],
+    "conflicts": [],
+    "coverage_met": true
+  }
+}

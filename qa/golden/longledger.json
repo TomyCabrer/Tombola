@@ -1,0 +1,55 @@
+{
+  "id": "longledger",
+  "facts": [
+    {
+      "field": "name",
+      "any": [
+        "Longledger"
+      ],
+      "page": "/",
+      "quote": "Longledger"
+    },
+    {
+      "field": "solution",
+      "any": [
+        "shipping notices"
+      ],
+      "page": "/",
+      "quote": "indexes shipping notices"
+    },
+    {
+      "field": "target_customer.segment",
+      "any": [
+        "smb"
+      ],
+      "page": "/",
+      "quote": "small port operators"
+    }
+  ],
+  "unknown": [
+    "problem",
+    "current_alternative",
+    "business_model",
+    "stage",
+    "unit_costs",
+    "market_size_expectation",
+    "competitor_hypotheses",
+    "revenue_goal",
+    "pricing_signal",
+    "funding_status",
+    "traction_signal"
+  ],
+  "missing_required": [
+    "problem",
+    "current_alternative",
+    "business_model",
+    "stage",
+    "unit_costs",
+    "market_size_expectation",
+    "competitor_hypotheses",
+    "revenue_goal"
+  ],
+  "uncertain_required": [],
+  "forbidden": {},
+  "review": "Check whether paraphrased facts and question wording preserve the meaning of the source."
+}

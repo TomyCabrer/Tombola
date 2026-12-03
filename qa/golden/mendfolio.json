@@ -1,0 +1,95 @@
+{
+  "id": "mendfolio",
+  "facts": [
+    {
+      "field": "name",
+      "any": [
+        "Mendfolio"
+      ],
+      "page": "/",
+      "quote": "Mendfolio"
+    },
+    {
+      "field": "target_customer.segment",
+      "any": [
+        "consumer"
+      ],
+      "page": "/",
+      "quote": "for households"
+    },
+    {
+      "field": "solution",
+      "any": [
+        "diary"
+      ],
+      "page": "/",
+      "quote": "printed repair diary"
+    },
+    {
+      "field": "problem",
+      "any": [
+        "old fixes",
+        "past repairs"
+      ],
+      "page": "/",
+      "quote": "find old fixes again"
+    },
+    {
+      "field": "business_model",
+      "any": [
+        "one-time",
+        "one time",
+        "one-off",
+        "one_off"
+      ],
+      "page": "/",
+      "quote": "One-time purchase"
+    },
+    {
+      "field": "pricing_signal",
+      "any": [
+        "12"
+      ],
+      "page": "/",
+      "quote": "EUR 12 per diary"
+    },
+    {
+      "field": "pricing_signal",
+      "any": [
+        "EUR",
+        "€"
+      ],
+      "quote": "EUR 12 per diary",
+      "page": "/"
+    },
+    {
+      "field": "pricing_signal",
+      "any": [
+        "diary"
+      ],
+      "quote": "EUR 12 per diary",
+      "page": "/"
+    }
+  ],
+  "unknown": [
+    "current_alternative",
+    "stage",
+    "unit_costs",
+    "market_size_expectation",
+    "competitor_hypotheses",
+    "revenue_goal",
+    "funding_status",
+    "traction_signal"
+  ],
+  "missing_required": [
+    "current_alternative",
+    "stage",
+    "unit_costs",
+    "market_size_expectation",
+    "competitor_hypotheses",
+    "revenue_goal"
+  ],
+  "uncertain_required": [],
+  "forbidden": {},
+  "review": "Check whether paraphrased facts and question wording preserve the meaning of the source."
+}

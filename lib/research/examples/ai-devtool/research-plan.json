@@ -1,0 +1,156 @@
+{
+  "schema_version": "research-plan/v1",
+  "profile_id": "ai-devtool",
+  "confirmed_at": "2026-12-03T10:00:00Z",
+  "subject": {
+    "name": {
+      "id": "name",
+      "field": "name",
+      "text": "Meter Quill",
+      "source": "founder_answer",
+      "references": [
+        "answer-name"
+      ],
+      "kind": "profile_context"
+    }
+  },
+  "anchors": [
+    {
+      "id": "solution",
+      "field": "solution",
+      "text": "LLM inference cost monitoring SDK",
+      "source": "founder_answer",
+      "references": [
+        "answer-solution"
+      ],
+      "kind": "profile_context"
+    },
+    {
+      "id": "problem",
+      "field": "problem",
+      "text": "unattributed model inference costs",
+      "source": "founder_answer",
+      "references": [
+        "answer-problem"
+      ],
+      "kind": "profile_context"
+    },
+    {
+      "id": "current_alternative",
+      "field": "current_alternative",
+      "text": "manual token usage logs",
+      "source": "founder_answer",
+      "references": [
+        "answer-current_alternative"
+      ],
+      "kind": "profile_context"
+    },
+    {
+      "id": "audience",
+      "field": "target_customer",
+      "text": "AI application developers",
+      "source": "founder_answer",
+      "references": [
+        "answer-target_customer"
+      ],
+      "kind": "profile_context"
+    }
+  ],
+  "budget": {
+    "max_searches": 12,
+    "reserved_followups": 3,
+    "max_fetches": 12,
+    "results_per_search": 5
+  },
+  "objectives": [
+    {
+      "family": "direct",
+      "priority": 1,
+      "purpose": "Identify vendors that solve the same job for the intended buyer.",
+      "extraction": "Open the vendor product page. Record vendor, canonical URL, customer, job and wording supporting the overlap. Exclude the founder’s own product."
+    },
+    {
+      "family": "pricing",
+      "priority": 2,
+      "purpose": "Find observable prices and billing units for comparable offerings.",
+      "extraction": "Open the official price or booking page. Capture tier, amount, stated currency, billing period, unit and restrictions. Record quote-only separately. Preserve missing currency as unknown."
+    },
+    {
+      "family": "indirect",
+      "priority": 3,
+      "purpose": "Identify workarounds and substitutes a customer can choose today.",
+      "extraction": "Find a customer account or documented workflow. Quote how it serves the same job, what it replaces and who uses it. Label this relationship as indirect."
+    },
+    {
+      "family": "market",
+      "priority": 4,
+      "purpose": "Bound the addressable market using a published estimate with a matching scope.",
+      "extraction": "Find the original publication. Extract metric, value, units, currency if monetary, reference year, geography, category, methodology and publisher. Flag broader proxy categories."
+    },
+    {
+      "family": "demand",
+      "priority": 5,
+      "purpose": "Find buyer-side evidence of spending or stated willingness to pay for this job.",
+      "extraction": "Extract who paid or was surveyed, for what job, how much if disclosed, date and context. Distinguish transactions, stated willingness and vendor list prices."
+    },
+    {
+      "family": "category",
+      "priority": 6,
+      "purpose": "Learn the vocabulary buyers and suppliers actually use for the category.",
+      "extraction": "Quote the exact category phrase, identify the speaker and audience, and record its URL. Keep conflicting descriptions separately."
+    }
+  ],
+  "coverage": {
+    "mode": "all",
+    "criteria": [
+      {
+        "family": "direct",
+        "metric": "distinct_verified_competitors",
+        "minimum": 5,
+        "distinct_by": "canonical_vendor",
+        "qualifies": "Count direct or indirect competitors once across both discovery families. Require a vendor page showing a comparable job or a documented substitute."
+      },
+      {
+        "family": "pricing",
+        "metric": "competitors_with_observed_price",
+        "minimum": 3,
+        "distinct_by": "canonical_vendor",
+        "qualifies": "Count a verified competitor with an explicit numerical price on its own page. Retain the source wording for currency, tiers and billing unit."
+      },
+      {
+        "family": "indirect",
+        "metric": "documented_substitutes",
+        "minimum": 1,
+        "distinct_by": "substitute",
+        "qualifies": "A source identifies a substitute and explains how customers use it for the same job."
+      },
+      {
+        "family": "market",
+        "metric": "scoped_market_estimates",
+        "minimum": 1,
+        "distinct_by": "original_study",
+        "qualifies": "An original source gives a figure, units, reference year and population or geography consistent with the planned scope. Record wider proxies separately."
+      },
+      {
+        "family": "demand",
+        "metric": "buyer_payment_observations",
+        "minimum": 1,
+        "distinct_by": "buyer_or_study",
+        "qualifies": "A buyer account, contract or original survey documents payment or stated willingness to pay. A vendor list price alone is insufficient."
+      },
+      {
+        "family": "category",
+        "metric": "independent_category_sources",
+        "minimum": 2,
+        "distinct_by": "publisher",
+        "qualifies": "Independent publishers or buyers use the category term for the same job. Count syndicated copies once."
+      }
+    ]
+  },
+  "execution": {
+    "stop_when": "coverage_met_or_no_permitted_action",
+    "followup_policy": "Use reserved searches for uncovered criteria. Start with verified vendor names and official price pages. Use a sourced category phrase for any market follow-up. Record its parent query and source URL.",
+    "exhaustion_policy": "Count every search attempt and every fetched URL, including retries. On a depleted allowance, continue only with allowed actions. On exit, list unmet criteria, attempts and missing evidence; a sparse market requires a documented search trail."
+  },
+  "source_rule": "For every external claim return its URL, exact supporting excerpt, publisher and access date. Record missing facts as unknown and preserve conflicting sources separately."
+}

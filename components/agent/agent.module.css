@@ -1,0 +1,567 @@
+/*
+ * Project agent: a small pixel brain floating over the page, neurons firing
+ * on it (drag it anywhere), and a compact panel that opens beside it.
+ * Same language as the hero and copilot: near-black, white type, hairlines,
+ * Host Grotesk for reading, uppercase IBM Plex Mono for labels and status,
+ * violet only for what is live (the agent thinking, a reply waiting).
+ */
+
+.root {
+  --agent-right: 20px;
+  --agent-bottom: 20px;
+  /* the launcher's box: the brain's canvas (see brainObjectSize in BrainObject.tsx) */
+  --agent-w: 62px;
+  --agent-h: 45px;
+  --agent-gap: 12px;
+  --agent-bg: #0b0b0f;
+  font-family: var(--sans);
+  color: var(--text);
+}
+
+/* clear the copilot composer unless the screen is wide enough to sit beside it */
+.root[data-placement="copilot"] {
+  --agent-bottom: 128px;
+}
+
+@media (min-width: 1200px) {
+  .root[data-placement="copilot"] {
+    --agent-bottom: 20px;
+  }
+}
+
+/* ------------------------------------------------------------ launcher */
+
+.launcher {
+  position: fixed;
+  right: var(--agent-right);
+  bottom: var(--agent-bottom);
+  z-index: 25;
+  width: var(--agent-w);
+  height: var(--agent-h);
+  display: block;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 12px;
+  color: var(--text);
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  animation: launcherIn 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.root[data-dragging] .launcher {
+  cursor: grabbing;
+  outline: none;
+}
+
+.launcher:focus-visible {
+  outline: 1px solid #ffffff;
+  outline-offset: 2px;
+}
+
+/* the brain grows a little under the pointer and when picked up */
+.stage {
+  transition: transform 0.2s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.launcher:hover .stage {
+  transform: scale(1.08);
+}
+
+.root[data-dragging] .stage {
+  transform: scale(1.14);
+}
+
+/* a reply arrived while the panel was closed */
+.dot {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--signal);
+  box-shadow: 0 0 0 2px rgba(6, 6, 10, 0.92);
+}
+
+/* label beside the launcher: on hover / focus, and briefly when it first appears */
+.tag {
+  position: absolute;
+  right: calc(100% + 10px);
+  top: 50%;
+  padding: 5px 8px;
+  background: var(--agent-bg);
+  border: 1px solid var(--border-strong);
+  border-radius: 4px;
+  font-family: var(--mono);
+  font-size: 10px;
+  line-height: 1.3;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--text);
+  pointer-events: none;
+  opacity: 0;
+  transform: translate(4px, -50%);
+  transition:
+    opacity 0.16s,
+    transform 0.16s;
+}
+
+.launcher:hover .tag,
+.launcher:focus-visible .tag,
+.root[data-intro] .tag {
+  opacity: 1;
+  transform: translate(0, -50%);
+}
+
+.root[data-open] .tag,
+.root[data-dragging] .tag {
+  opacity: 0;
+}
+
+/* docked on the left, the label sits to the right of the brain */
+.root[data-side="left"] .tag {
+  right: auto;
+  left: calc(100% + 10px);
+  transform: translate(-4px, -50%);
+}
+
+.root[data-side="left"] .launcher:hover .tag,
+.root[data-side="left"] .launcher:focus-visible .tag,
+.root[data-side="left"][data-intro] .tag {
+  transform: translate(0, -50%);
+}
+
+/* in the copilot the label goes above the launcher, clear of the composer beside it */
+.root[data-placement="copilot"] .tag {
+  top: auto;
+  right: 0;
+  bottom: calc(100% + 8px);
+  transform: translateY(4px);
+}
+
+.root[data-placement="copilot"][data-side="left"] .tag {
+  right: auto;
+  left: 0;
+}
+
+.root[data-placement="copilot"] .launcher:hover .tag,
+.root[data-placement="copilot"] .launcher:focus-visible .tag,
+.root[data-placement="copilot"][data-intro] .tag {
+  transform: none;
+}
+
+/* ------------------------------------------------------------ panel */
+
+.panel {
+  position: fixed;
+  z-index: 25;
+  /* ProjectAgent sets --panel-* from where the brain sits; these fallbacks are its default corner */
+  left: var(--panel-left, auto);
+  right: var(--panel-right, var(--agent-right));
+  top: var(--panel-top, auto);
+  bottom: var(--panel-bottom, calc(var(--agent-bottom) + var(--agent-h) + var(--agent-gap)));
+  width: min(372px, calc(100vw - 2 * var(--agent-right)));
+  max-height: min(560px, var(--panel-max, calc(100dvh - var(--agent-bottom) - var(--agent-h) - var(--agent-gap) - 12px)));
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--agent-bg);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 8px;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+  font-size: 14px;
+  line-height: 1.5;
+  transform-origin: var(--panel-origin, bottom right);
+  /* closed */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(var(--panel-shift, 8px)) scale(0.985);
+  transition:
+    opacity 0.14s ease,
+    transform 0.18s cubic-bezier(0.2, 0.7, 0.2, 1),
+    visibility 0s linear 0.18s;
+}
+
+.panel[data-open] {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition:
+    opacity 0.16s ease,
+    transform 0.2s cubic-bezier(0.2, 0.7, 0.2, 1),
+    visibility 0s;
+  animation: panelIn 0.2s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.panel :focus-visible {
+  outline: 1px solid #ffffff;
+  outline-offset: 2px;
+}
+
+.panel button {
+  cursor: pointer;
+}
+
+.panel button:disabled {
+  cursor: default;
+}
+
+.head {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 10px 10px 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.headText {
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+}
+
+.status {
+  margin: 1px 0 0;
+  display: flex;
+  gap: 6px;
+  min-width: 0;
+  font-family: var(--mono);
+  font-size: 10px;
+  line-height: 1.4;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--text-2);
+}
+
+.status > span:first-child {
+  flex-shrink: 0;
+}
+
+.status[data-thinking] {
+  color: var(--signal);
+}
+
+.subject {
+  color: var(--text-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.subject::before {
+  content: "· ";
+}
+
+.iconBtn {
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--text-2);
+}
+
+.iconBtn:hover {
+  color: var(--text);
+  background: var(--hover);
+}
+
+/* conversation: takes no room until the first question */
+
+.thread {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 14px;
+  border-bottom: 1px solid var(--border);
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.1) transparent;
+}
+
+.thread:empty {
+  padding: 0;
+  border-bottom: 0;
+}
+
+.msg + .msg {
+  margin-top: 18px;
+}
+
+.who {
+  margin-bottom: 4px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+
+.msg[data-role="agent"] .who {
+  color: var(--text-2);
+}
+
+.msgText {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.msg[data-role="founder"] .msgText {
+  color: rgba(237, 237, 240, 0.7);
+}
+
+.points {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+}
+
+.points li {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr);
+  column-gap: 6px;
+  padding: 5px 0;
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+
+.points li + li {
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.pointIdx {
+  font-family: var(--mono);
+  font-size: 10px;
+  line-height: 20px;
+  color: var(--text-3);
+}
+
+.used {
+  margin: 8px 0 0;
+  font-family: var(--mono);
+  font-size: 9.5px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+
+.thinking {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-2);
+}
+
+.caret {
+  display: inline-block;
+  width: 6px;
+  height: 11px;
+  margin-left: -5px;
+  background: var(--signal);
+  animation: blink 1s steps(2, jump-none) infinite;
+}
+
+.error {
+  margin: 14px 0 0;
+  padding: 8px 10px;
+  border: 1px solid rgba(240, 122, 122, 0.35);
+  border-radius: 4px;
+  font-size: 13px;
+  color: #f3b9b9;
+}
+
+/* ask anything */
+
+.composer {
+  flex-shrink: 0;
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  margin: 12px;
+  padding: 6px 6px 6px 12px;
+  background: var(--panel);
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  transition: border-color 0.15s;
+}
+
+.composer:focus-within {
+  border-color: rgba(255, 255, 255, 0.34);
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  max-height: 96px;
+  padding: 5px 0;
+  resize: none;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.panel .input:focus-visible {
+  outline: 0;
+}
+
+.input::placeholder {
+  color: var(--text-3);
+}
+
+.send {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: var(--accent);
+  border: 0;
+  border-radius: 4px;
+  color: var(--accent-ink);
+}
+
+.send:disabled {
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--text-3);
+}
+
+/* suggested questions under the composer */
+
+.suggestions {
+  flex-shrink: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: -2px;
+  padding: 0 12px 12px;
+}
+
+.chip {
+  height: 28px;
+  padding: 0 10px;
+  background: transparent;
+  border: 1px solid var(--border-strong);
+  border-radius: 4px;
+  color: var(--text-2);
+  font-size: 12.5px;
+  white-space: nowrap;
+  transition:
+    color 0.15s,
+    background 0.15s,
+    border-color 0.15s;
+}
+
+.chip:hover {
+  color: var(--text);
+  background: var(--hover);
+  border-color: rgba(255, 255, 255, 0.28);
+}
+
+/* ------------------------------------------------------------ motion */
+
+@keyframes launcherIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.9);
+  }
+}
+
+@keyframes panelIn {
+  from {
+    opacity: 0;
+    transform: translateY(var(--panel-shift, 8px)) scale(0.985);
+  }
+}
+
+@keyframes blink {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+/* ------------------------------------------------------------ narrow screens: a bottom sheet */
+
+@media (max-width: 560px) {
+  .root {
+    --agent-right: 10px;
+    --agent-bottom: 10px;
+  }
+  .root[data-placement="copilot"] {
+    --agent-bottom: 112px;
+  }
+  /* a bottom sheet wherever the brain is */
+  .panel {
+    left: 0;
+    right: 0;
+    top: auto;
+    bottom: 0;
+    width: auto;
+    max-height: 86dvh;
+    border-radius: 12px 12px 0 0;
+    border-bottom: 0;
+    padding-bottom: env(safe-area-inset-bottom);
+    --panel-shift: 16px;
+    transform-origin: bottom center;
+    transform: translateY(var(--panel-shift));
+  }
+  .root[data-open] .launcher {
+    visibility: hidden;
+  }
+  .chip {
+    white-space: normal;
+    height: auto;
+    min-height: 32px;
+    padding: 5px 10px;
+    text-align: left;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .launcher,
+  .panel,
+  .panel[data-open] {
+    animation: none;
+    transition: none;
+  }
+  .panel {
+    transform: none;
+  }
+  .caret {
+    animation: none;
+  }
+  .tag,
+  .chip,
+  .stage {
+    transition: none;
+  }
+}

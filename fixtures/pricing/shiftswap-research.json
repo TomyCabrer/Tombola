@@ -1,0 +1,1410 @@
+{
+  "profile": {
+    "name": "ShiftSwap",
+    "one_liner": "Shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays.",
+    "problem": "Owners of small cafes build the weekly rota in spreadsheets and group chats, and lose hours every week to last-minute swap requests. The scheduling tools they try charge per user, keep raising prices and bill for features a cafe does not use.",
+    "target_customer": {
+      "segment": "smb",
+      "geography": [
+        "Finland",
+        "Sweden",
+        "Germany"
+      ]
+    },
+    "current_alternative": "Spreadsheets and WhatsApp groups",
+    "business_model_guess": "Monthly subscription of EUR 19 per location",
+    "unit_costs": [
+      {
+        "driver": "hosting and SMS notifications",
+        "cost_per_unit": 3.5,
+        "unit": "location per month",
+        "currency": "EUR"
+      }
+    ],
+    "founder_expectations": {
+      "market_size": "Tens of thousands of independent cafes in the Nordics and Germany",
+      "competitors": [
+        "7shifts",
+        "Deputy"
+      ],
+      "revenue_goal": "EUR 10k monthly recurring revenue within 12 months"
+    },
+    "stage": "prototype",
+    "round": 2,
+    "confirmed_by_user": true,
+    "founder_background": "Ran a two-location cafe in Helsinki for four years and sits on the board of a local cafe owners' association with about 200 members."
+  },
+  "report": {
+    "competitors": [
+      {
+        "name": "7shifts",
+        "url": "https://www.7shifts.com",
+        "positioning": "Restaurant scheduling and team management platform priced per location, with employee caps by tier",
+        "target_customer": "Restaurants (trusted by 55,000+ restaurants)",
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Comp",
+              "price": null,
+              "currency": null,
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "Free, up to 15 employees, basic scheduling"
+            },
+            {
+              "name": "Pro",
+              "price": 89.99,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "Up to 60 employees, 1-10 locations"
+            },
+            {
+              "name": "Premium",
+              "price": 179.99,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "Unlimited employees"
+            }
+          ]
+        },
+        "sources": [
+          "https://www.7shifts.com/pricing",
+          "https://7shifts.com/entree-pricing-changes"
+        ],
+        "offers_difference": {
+          "answer": "partly",
+          "quote": "Per month/location\nUp to 60 employees",
+          "covers": "price per location rather than per user (with employee caps)",
+          "source": "https://www.7shifts.com/pricing"
+        }
+      },
+      {
+        "name": "Deputy",
+        "url": "https://www.deputy.com",
+        "positioning": "Shift scheduling and time tracking priced per user per month, with a monthly minimum spend",
+        "target_customer": null,
+        "pricing": {
+          "model": "seat",
+          "tiers": [
+            {
+              "name": "Lite",
+              "price": 5,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per user",
+              "notes": "Excl. taxes; minimum monthly spend USD $30 per invoice from Sept 1, 2025"
+            },
+            {
+              "name": "Core",
+              "price": 6.5,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per user",
+              "notes": "Excl. taxes"
+            },
+            {
+              "name": "Pro",
+              "price": 9,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per user",
+              "notes": "Excl. taxes"
+            }
+          ]
+        },
+        "sources": [
+          "https://www.deputy.com/pricing"
+        ],
+        "offers_difference": {
+          "answer": "no",
+          "quote": null,
+          "source": "https://www.deputy.com/pricing"
+        }
+      },
+      {
+        "name": "Planday",
+        "url": "https://www.planday.com",
+        "positioning": "Staff scheduling and HR for shift teams, priced per user per month",
+        "target_customer": null,
+        "pricing": {
+          "model": "seat",
+          "tiers": [
+            {
+              "name": "Starter",
+              "price": 2.99,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per user",
+              "notes": "Shown with 5 users = 14,95 $ excl. VAT, base fee 0"
+            }
+          ]
+        },
+        "sources": [
+          "https://www.planday.com/pricing/",
+          "https://planday.com/de/buy-now",
+          "https://planday.com/uk/smb",
+          "https://support.planday.com/hc/en-us/articles/115013662147-Open-shifts-Shift-requests-and-Shift-swaps"
+        ],
+        "offers_difference": {
+          "answer": "no",
+          "quote": null,
+          "source": "https://planday.com/de/buy-now"
+        }
+      },
+      {
+        "name": "Papershift",
+        "url": "https://www.papershift.com",
+        "positioning": "German time tracking and shift planning sold in packages by employee count plus a mandatory support base fee",
+        "target_customer": "Kleinbetriebe and growing teams in Germany",
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Core (billed annually)",
+              "price": 57.6,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account (16 employees)",
+              "notes": "64,00 \u20ac list; plus 39,00 \u20ac monthly base fee, plus VAT"
+            },
+            {
+              "name": "Premium (billed annually)",
+              "price": 86.4,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account (16 employees)",
+              "notes": "96,00 \u20ac list; plus 39,00 \u20ac monthly base fee; includes Dienstplanung"
+            },
+            {
+              "name": "Professional (billed annually)",
+              "price": 129.6,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account (16 employees)",
+              "notes": "144,00 \u20ac list; plus 39,00 \u20ac monthly base fee"
+            }
+          ]
+        },
+        "sources": [
+          "https://www.papershift.com/preise",
+          "https://help.papershift.com/de/erste-schritte/012"
+        ],
+        "offers_difference": {
+          "answer": "no",
+          "quote": null,
+          "source": "https://www.papershift.com/preise"
+        }
+      },
+      {
+        "name": "Caspeco",
+        "url": "https://caspeco.com",
+        "positioning": "Swedish restaurant, hotel and caf\u00e9 platform covering staff scheduling, payroll, POS and booking; quote-based pricing",
+        "target_customer": "Restaurants, hotels and caf\u00e9s (6,500+ customers in Europe per kassafakta.se)",
+        "pricing": {
+          "model": "custom",
+          "tiers": []
+        },
+        "sources": [
+          "https://caspeco.com/personalsystem-funktioner",
+          "https://saasverket.se/program/caspeco",
+          "https://kassafakta.se/kassasystem/caspeco"
+        ]
+      },
+      {
+        "name": "Shiftbase",
+        "url": "https://www.shiftbase.com",
+        "positioning": "European shift scheduling with a free tier up to 15 employees, then base price with per-additional-user fees",
+        "target_customer": null,
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Free",
+              "price": 0,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "Up to 15 employees, 1 department"
+            },
+            {
+              "name": "Basic (billed monthly)",
+              "price": 30,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "Includes 6 employees; \u20ac4/m for each additional user"
+            },
+            {
+              "name": "Premium (billed monthly)",
+              "price": 75,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "Includes 12 employees; \u20ac5.25/m for each additional user"
+            }
+          ]
+        },
+        "sources": [
+          "https://www.shiftbase.com/pricing"
+        ],
+        "offers_difference": {
+          "answer": "no",
+          "quote": null,
+          "source": "https://www.shiftbase.com/pricing"
+        }
+      },
+      {
+        "name": "Takt",
+        "url": "https://taktwork.de",
+        "positioning": "German rota, time tracking and payroll export for caf\u00e9s, restaurants and hotels at one price per location",
+        "target_customer": "Caf\u00e9s, Restaurants und Hotels in Germany",
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Takt (billed monthly)",
+              "price": 59,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "Unlimited employees; Endpreise, keine Umsatzsteuer (\u00a7 19 UStG)"
+            },
+            {
+              "name": "Takt (billed annually)",
+              "price": 590,
+              "currency": "EUR",
+              "billing_period": "yearly",
+              "unit": "per location",
+              "notes": "2 months free"
+            }
+          ]
+        },
+        "sources": [
+          "https://taktwork.de/preise",
+          "https://taktwork.de"
+        ],
+        "offers_difference": {
+          "answer": "partly",
+          "quote": "59 \u20ac je Standort und Monat \u2014 egal wie viele Menschen bei dir arbeiten. Keine Pakete, keine Zusatzmodule, kein Kleingedrucktes.",
+          "covers": "flat price per location, unlimited staff",
+          "source": "https://taktwork.de/preise",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Olbrio",
+        "url": "https://olbrio.com",
+        "positioning": "German hospitality software with a rota module sold per business, no per-employee fee",
+        "target_customer": "Gastronomie-Betriebe in Germany",
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Personalplanung module",
+              "price": 19,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per business (Betrieb)",
+              "notes": "0 \u20ac je weiterem Mitarbeiter"
+            }
+          ]
+        },
+        "sources": [
+          "https://olbrio.com/module/personalplanung"
+        ],
+        "offers_difference": {
+          "answer": "partly",
+          "quote": "19 \u20ac im Monat, egal wie viele Mitarbeiter",
+          "covers": "flat EUR 19 per business, no per-employee fee",
+          "source": "https://olbrio.com/module/personalplanung",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Gastro Cockpit",
+        "url": "https://gastro-cockpit.de",
+        "positioning": "German AI rota and time tracking for hospitality, one price per location, setup included",
+        "target_customer": null,
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Gastro Cockpit",
+              "price": 69,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "Any number of employees; setup included"
+            }
+          ]
+        },
+        "sources": [
+          "https://gastro-cockpit.de"
+        ],
+        "offers_difference": {
+          "answer": "partly",
+          "quote": "Ein Preis pro Standort. Egal wie viele Mitarbeiter.",
+          "covers": "flat price per location regardless of staff count",
+          "source": "https://gastro-cockpit.de",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Venheim",
+        "url": "https://venheim.com",
+        "positioning": "German-language hospitality app (rota, time clock, HACCP, inventory) priced per location; free for 1 location up to 5 people",
+        "target_customer": null,
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Start",
+              "price": 0,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "One location with up to five people"
+            },
+            {
+              "name": "Pro",
+              "price": 39.9,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "Unlimited team; one-time 199,00 \u20ac setup when paying monthly, waived on annual billing"
+            },
+            {
+              "name": "Premium",
+              "price": 69.9,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "Unlimited team"
+            }
+          ]
+        },
+        "sources": [
+          "https://venheim.com/dienstplan-gastronomie"
+        ],
+        "offers_difference": {
+          "answer": "partly",
+          "quote": "Ein Preis je Standort \u2014 alle Personen inklusive.",
+          "covers": "one price per location, unlimited team",
+          "source": "https://venheim.com/dienstplan-gastronomie",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Restaurangboken",
+        "url": "https://restaurangboken.se",
+        "positioning": "Swedish scheduling, staff ledger and food-safety self-checks for caf\u00e9s and restaurants in one flat package",
+        "target_customer": "Caf\u00e9er och restauranger in Sweden",
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Restaurangboken Komplett",
+              "price": 849,
+              "currency": "SEK",
+              "billing_period": "monthly",
+              "unit": "per subscription",
+              "notes": "Excl. VAT; up to three verksamhetsst\u00e4llen, unlimited employees, no lock-in, first month free"
+            }
+          ]
+        },
+        "sources": [
+          "https://restaurangboken.se/pris",
+          "https://restaurangboken.se"
+        ],
+        "offers_difference": {
+          "answer": "partly",
+          "quote": "Upp till tre verksamhetsst\u00e4llen, obegr\u00e4nsat antal anst\u00e4llda och ingen bindningstid.",
+          "covers": "flat price per subscription, unlimited employees",
+          "source": "https://restaurangboken.se/pris",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Tyovuorolista.fi",
+        "url": "https://tyovuorolista.fi",
+        "positioning": "Finnish self-serve rota tool with collective-agreement checks, priced per account by headcount band",
+        "target_customer": "Finnish SMBs: ravintolat, myym\u00e4l\u00e4t, hoivakodit",
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Mini",
+              "price": 0,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "Up to 3 employees"
+            },
+            {
+              "name": "Tiimi 10 (billed monthly)",
+              "price": 24,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "Up to 10 employees; VAT added"
+            },
+            {
+              "name": "Tiimi 10 (billed annually)",
+              "price": 216,
+              "currency": "EUR",
+              "billing_period": "yearly",
+              "unit": "per account",
+              "notes": "Up to 10 employees"
+            },
+            {
+              "name": "Tiimi 25 (billed monthly)",
+              "price": 49,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "Up to 25 employees"
+            },
+            {
+              "name": "Tiimi 25 (billed annually)",
+              "price": 441,
+              "currency": "EUR",
+              "billing_period": "yearly",
+              "unit": "per account",
+              "notes": "Up to 25 employees"
+            },
+            {
+              "name": "Tiimi 50 (billed monthly)",
+              "price": 119,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "Up to 50 employees"
+            },
+            {
+              "name": "Tiimi 100 (billed monthly)",
+              "price": 249,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "Up to 100 employees"
+            }
+          ]
+        },
+        "sources": [
+          "https://tyovuorolista.fi/hinnoittelu",
+          "https://tyovuorolista.fi/tyovuorosuunnittelu-ohjelma"
+        ],
+        "offers_difference": {
+          "answer": "partly",
+          "quote": "Ei. Hinta on kiinte\u00e4 tilille. Esimerkiksi 15 ty\u00f6ntekij\u00e4n yritys maksaa 49 \u20ac/kk, ja lasku pysyy samana, vaikka palkkaat kes\u00e4ksi viisi ty\u00f6ntekij\u00e4\u00e4 lis\u00e4\u00e4.",
+          "covers": "no per-employee fees (flat per account, tiered by headcount)",
+          "source": "https://tyovuorolista.fi/hinnoittelu",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Urhere",
+        "url": "https://urhere.co",
+        "positioning": "Employee scheduling, time and attendance for shift-based businesses at one flat price per location",
+        "target_customer": null,
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Urhere",
+              "price": 20,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "No per-user fees, all features included"
+            }
+          ]
+        },
+        "sources": [
+          "https://urhere.co/pricing"
+        ],
+        "offers_difference": {
+          "answer": "partly",
+          "quote": "No per-user fees \u2014 the same flat price per location however many staff you have.",
+          "covers": "flat price per location, no per-user fees",
+          "source": "https://urhere.co/pricing",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "ShiftPriority",
+        "url": "https://shiftpriority.com",
+        "positioning": "Restaurant scheduling and tip pooling at flat monthly tiers with no per-person fees, sold in Germany and US",
+        "target_customer": null,
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Starter",
+              "price": 39,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per business",
+              "notes": "Up to 30 employees; plus applicable taxes"
+            },
+            {
+              "name": "Pro",
+              "price": 79,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per business",
+              "notes": "No employee limit"
+            },
+            {
+              "name": "Business",
+              "price": 149,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "Up to 3 businesses"
+            }
+          ]
+        },
+        "sources": [
+          "https://shiftpriority.com/de",
+          "https://shiftpriority.com"
+        ],
+        "offers_difference": {
+          "answer": "partly",
+          "quote": "Ein fester Preis pro Monat - keine Geb\u00fchren pro Person, keine Einrichtungskosten.",
+          "covers": "flat monthly price, no per-person fee",
+          "source": "https://shiftpriority.com/de",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Schedules Made Simple",
+        "url": "https://schedulesmadesimple.com",
+        "positioning": "Low-cost restaurant scheduling: free for up to 10 staff, one flat fee for unlimited workers and locations",
+        "target_customer": null,
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Free Plan",
+              "price": 0,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "Teams of 10 or fewer"
+            },
+            {
+              "name": "Unlimited Plan",
+              "price": 7.95,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "Unlimited workers and locations"
+            }
+          ]
+        },
+        "sources": [
+          "https://schedulesmadesimple.com/low-cost-restaurant-scheduling"
+        ],
+        "offers_difference": {
+          "answer": "partly",
+          "quote": "No per-user fees, no surprise charges when you grow.",
+          "covers": "one flat fee, no per-user fees, free forever tier",
+          "source": "https://schedulesmadesimple.com/low-cost-restaurant-scheduling",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Mays",
+        "url": "https://mays.app",
+        "positioning": "Caf\u00e9 operations app (checklists, barista schedules, inventory, training, chat) at one flat fee per location",
+        "target_customer": "Caf\u00e9s and coffee shops",
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Pro",
+              "price": 99,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "Given as an example button label in help centre"
+            }
+          ]
+        },
+        "sources": [
+          "https://mays.app/for/cafes",
+          "https://mays.app/help/account-billing/per-location-billing"
+        ],
+        "offers_difference": {
+          "answer": "partly",
+          "quote": "No. Mays is one flat fee per location, never per user, so adding a new hire or a seasonal crew does not change the bill.",
+          "covers": "flat fee per location, never per user",
+          "source": "https://mays.app/for/cafes",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Coyoteshift",
+        "url": "https://coyoteshift.com",
+        "positioning": "Hospitality staff scheduling and time clock, flat plans per location with staff caps; existing subscribers keep their price",
+        "target_customer": null,
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Starter",
+              "price": 29,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "Up to 10 employees + 2 managers, 1 location"
+            },
+            {
+              "name": "Pro",
+              "price": 59,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "Up to 25 staff + 5 managers per location; 1 location included, +$19/month each after"
+            },
+            {
+              "name": "Business",
+              "price": 99,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "from $99/month; 25+ staff, 5+ locations"
+            }
+          ]
+        },
+        "sources": [
+          "https://coyoteshift.com/pricing"
+        ],
+        "offers_difference": {
+          "answer": "yes",
+          "quote": "Everything, for teams you manage and pay: approvals, labour rules, timesheets, tips, the 86 list, chat, custom roles. Existing subscribers and founders keep their price.",
+          "source": "https://coyoteshift.com/pricing",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Armada",
+        "url": "https://yourarmada.com",
+        "positioning": "Employee scheduling at one flat rate per location, unlimited workers, no per-seat fees",
+        "target_customer": null,
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "First location",
+              "price": 35,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "Page also states '$25/month flat' in its headline; FAQ says $35/month for first location"
+            },
+            {
+              "name": "Additional location",
+              "price": 20,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": null
+            }
+          ]
+        },
+        "sources": [
+          "https://yourarmada.com"
+        ],
+        "offers_difference": {
+          "answer": "partly",
+          "quote": "Armada is **$25/month flat,** whether you have 10 employees or 100. Schedule more people, add more shifts, grow your team. **The price never moves.**",
+          "covers": "flat per-location rate, no per-seat fees; says the price never moves as the team grows",
+          "source": "https://yourarmada.com",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Hourvy",
+        "url": "https://hourvy.com",
+        "positioning": "Time clock with scheduling for small hourly teams, per active seat, founding rates locked for life",
+        "target_customer": null,
+        "pricing": {
+          "model": "seat",
+          "tiers": [
+            {
+              "name": "Founding",
+              "price": 1,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per active seat",
+              "notes": "First 25 businesses, for life while subscribed"
+            },
+            {
+              "name": "Early Adopter",
+              "price": 2,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per active seat",
+              "notes": "Next 25 businesses, for life"
+            },
+            {
+              "name": "Standard",
+              "price": 3,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per active seat",
+              "notes": null
+            }
+          ]
+        },
+        "sources": [
+          "https://hourvy.com"
+        ],
+        "offers_difference": {
+          "answer": "partly",
+          "quote": "Founding rate \u2014 locked in for life while you stay subscribed. 20 of 25 left.",
+          "covers": "price locked for as long as the subscription stays active",
+          "source": "https://hourvy.com",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Zis",
+        "url": "https://zisrestaurant.com",
+        "positioning": "Restaurant scheduling, inventory and food/labour cost in one monthly price per location (Canada)",
+        "target_customer": null,
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Everything included",
+              "price": 249,
+              "currency": "CAD",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "Unlimited staff, no per-user fees"
+            }
+          ]
+        },
+        "sources": [
+          "https://zisrestaurant.com/pricing"
+        ],
+        "offers_difference": {
+          "answer": "partly",
+          "quote": "Unlimited staff \u2014 no per-user fees",
+          "covers": "one price per location, unlimited staff",
+          "source": "https://zisrestaurant.com/pricing",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Ordio",
+        "url": "https://www.ordio.com",
+        "positioning": "German cloud personnel management (rota, time tracking) for hospitality and retail, fixed price per location",
+        "target_customer": null,
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Starter (billed annually)",
+              "price": 89,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "As reported by gastrorocket.de"
+            },
+            {
+              "name": "Starter (billed monthly)",
+              "price": 99,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "As reported by gastrorocket.de"
+            },
+            {
+              "name": "Plus (billed annually)",
+              "price": 129,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "As reported by gastrorocket.de"
+            },
+            {
+              "name": "Pro (billed annually)",
+              "price": 169,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "As reported by gastrorocket.de"
+            }
+          ]
+        },
+        "sources": [
+          "https://gastrorocket.de/ratgeber/anbieter/personalmanagement/ordio-erfahrungen"
+        ],
+        "offers_difference": {
+          "answer": "partly",
+          "quote": "Kosten: fester Preis pro Standort und Monat, unabh\u00e4ngig von der Teamgr\u00f6\u00dfe (ab 89 \u20ac bei j\u00e4hrlicher Zahlung)",
+          "covers": "fixed price per location regardless of team size",
+          "source": "https://gastrorocket.de/ratgeber/anbieter/personalmanagement/ordio-erfahrungen",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Mittpass",
+        "url": "https://mittpass.se",
+        "positioning": "Swedish staff ledger, scheduling and HACCP app for restaurants and caf\u00e9s, priced per active user",
+        "target_customer": null,
+        "pricing": {
+          "model": "seat",
+          "tiers": [
+            {
+              "name": "Mittpass",
+              "price": 39,
+              "currency": "SEK",
+              "billing_period": "monthly",
+              "unit": "per active user",
+              "notes": "0 kr base fee, no lock-in"
+            }
+          ]
+        },
+        "sources": [
+          "https://mittpass.se"
+        ],
+        "offers_difference": {
+          "answer": "no",
+          "quote": null,
+          "source": "https://mittpass.se"
+        }
+      },
+      {
+        "name": "TidLog",
+        "url": "https://tidlog.se",
+        "positioning": "Swedish staff ledger, scheduling and payroll app priced per company plus per user",
+        "target_customer": null,
+        "pricing": {
+          "model": "seat",
+          "tiers": [
+            {
+              "name": "Base",
+              "price": 199,
+              "currency": "SEK",
+              "billing_period": "monthly",
+              "unit": "per org number",
+              "notes": "Excl. VAT; plus 29 kr per user per month"
+            },
+            {
+              "name": "Per user",
+              "price": 29,
+              "currency": "SEK",
+              "billing_period": "monthly",
+              "unit": "per user",
+              "notes": "Excl. VAT"
+            }
+          ]
+        },
+        "sources": [
+          "https://tidlog.se"
+        ],
+        "offers_difference": {
+          "answer": "no",
+          "quote": null,
+          "source": "https://tidlog.se"
+        }
+      },
+      {
+        "name": "Personalkollen",
+        "url": "https://personalkollen.se",
+        "positioning": "Swedish scheduling, time clock, payroll and tips for restaurants, caf\u00e9s and retail, priced by payslips per month",
+        "target_customer": "Restaurang, hotell, butik, bageri/konditori, fastfood och caf\u00e9",
+        "pricing": {
+          "model": "usage",
+          "tiers": [
+            {
+              "name": "Fullversion",
+              "price": 1145,
+              "currency": "SEK",
+              "billing_period": "monthly",
+              "unit": "from, per account (by number of payslips)",
+              "notes": "As reported by dinpersonal.se: 'Fr\u00e5n 1 145 kr per m\u00e5nad, r\u00e4knat efter antal l\u00f6ner'; VAT not stated"
+            }
+          ]
+        },
+        "sources": [
+          "https://personalkollen.se/pris",
+          "https://dinpersonal.se/alternativ-till-personalkollen",
+          "https://saasverket.se/program/personalkollen"
+        ],
+        "offers_difference": {
+          "answer": "no",
+          "quote": null,
+          "source": "https://personalkollen.se/pris"
+        }
+      },
+      {
+        "name": "Quinyx",
+        "url": "https://www.quinyx.com",
+        "positioning": "Swedish enterprise workforce management (scheduling, forecasting); pricing not published, sales-led",
+        "target_customer": null,
+        "pricing": {
+          "model": "custom",
+          "tiers": [
+            {
+              "name": "Starting price",
+              "price": 5,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": null,
+              "notes": "As reported by Capterra; Quinyx's own pricing page asks you to speak to an expert (per toolgpa.com)"
+            }
+          ]
+        },
+        "sources": [
+          "https://capterra.com/p/221040/Quinyx",
+          "https://toolgpa.com/compare/planday-vs-quinyx"
+        ]
+      }
+    ],
+    "market_size": [
+      {
+        "metric": "TAM",
+        "value": 2890000000,
+        "currency": "USD",
+        "year": 2026,
+        "scope": "Europe workforce management software market (all industries and sizes)",
+        "source": "https://mordorintelligence.com/industry-reports/europe-workforce-management-software-market-industry",
+        "quote": "The Europe Workforce Management Software Market size in 2026 is estimated at USD 2.89 billion, growing from 2025 value of USD 2.66 billion",
+        "evidence": "page"
+      }
+    ],
+    "signals": [
+      {
+        "claim": "Caspeco (Swedish hospitality staff scheduling + POS) reports 280 employees and over 6,500 customers in Europe, and acquired POS firm Trivec in 2025.",
+        "source": "https://kassafakta.se/kassasystem/caspeco",
+        "quote": "I dag uppger bolaget 280 anst\u00e4llda, kontor i fyra l\u00e4nder och \u00f6ver 6 500 kunder i Europa: restauranger, hotell och upplevelseverksamheter.",
+        "evidence": "page"
+      },
+      {
+        "claim": "7shifts says it is trusted by 55,000+ restaurants.",
+        "source": "https://www.7shifts.com/pricing",
+        "quote": "Trusted by 55,000+ restaurants",
+        "evidence": "page"
+      },
+      {
+        "claim": "A small two-location 7shifts customer complains that prices keep rising and they pay for features they don't use.",
+        "source": "https://reddit.com/r/restaurant/comments/1rrmqi3/7shifts_alternatives_that_wont_break_the_bank",
+        "quote": "But the pricing keeps going up and half the features we're paying for we don't even use.",
+        "evidence": "page"
+      },
+      {
+        "claim": "A restaurant owner says an online scheduling tool at about $20/month is worth it, and that staff swapping their own shifts with owner approve/deny is a key benefit \u2014 i.e. willingness to pay exists but the feature is already standard.",
+        "source": "https://reddit.com/r/restaurantowners/comments/1q8espv/scheduling_programs",
+        "quote": "Using an online schedule tool is 100% worth the $20/mo for the time saved. Having them swap their own shifts and you just hit approve or deny is a godsend too.",
+        "evidence": "page"
+      },
+      {
+        "claim": "Per-user pricing grows painful as teams get bigger; users note Deputy charges extra for group messaging beyond 10 users.",
+        "source": "https://reddit.com/r/restaurateur/comments/1t6a364/breakroom_app_and_deputy_compared_for_scheduling",
+        "quote": "Group messaging on both is capped at 10 users. Want group chat beyond 10 people? That's Messaging+ at $1.95 per user on top.",
+        "evidence": "page"
+      },
+      {
+        "claim": "A buyer's guide puts typical restaurant scheduling cost for independents at $30\u201370 per location per month.",
+        "source": "https://restaurantvelocity.com/blog/restaurant-scheduling-software",
+        "quote": "For independents and small groups, expect $30 to $70/location/month.",
+        "evidence": "page"
+      },
+      {
+        "claim": "7shifts raised its Entr\u00e9e plan price to $44.99 per location/month (monthly) for existing customers in 2025 \u2014 documented list-price increase.",
+        "source": "https://7shifts.com/entree-pricing-changes",
+        "quote": "Monthly:** $44.99 per location/month",
+        "evidence": "page"
+      },
+      {
+        "claim": "Deputy introduced a minimum monthly spend of USD 30 per invoice from September 2025, raising the floor for very small teams.",
+        "source": "https://www.deputy.com/pricing",
+        "quote": "Yes - there is a minimum monthly spend of USD $30/AUD $30/GBP \u00a320 per month per invoice on our monthly Lite, Core & Pro plans from September 1, 2025."
+      },
+      {
+        "claim": "A Planday customer on Trustpilot paying over \u00a3250/month complains about extra charges (\u00a3125/hour training) and says they want to leave.",
+        "source": "https://trustpilot.com/review/planday.com",
+        "quote": "They wanted to charge us \u00a3125 per hour for this after we already pay over \u00a3250 per month!!! Really?? Wouldn't recommend.",
+        "evidence": "page"
+      },
+      {
+        "claim": "A G2 reviewer of 7shifts (quoted by Homebase) complains that the price has gone up.",
+        "source": "https://joinhomebase.com/blog/planday-alternatives",
+        "quote": "Admin interface is clunky, and the price has gone up.",
+        "evidence": "page"
+      },
+      {
+        "claim": "Planday's small-team pricing jumps roughly fivefold when a team needs Plus features (10-user minimum plus a flat fee), hurting the smallest teams most.",
+        "source": "https://aibuildermarketplace.com/b2b/planday-review",
+        "quote": "That fee also does not scale down, so the smaller your team, the larger a share of it you carry.",
+        "evidence": "page"
+      }
+    ],
+    "conflicts": [],
+    "coverage_met": true,
+    "coverage": {
+      "competitors": 25,
+      "competitors_with_pricing": 25,
+      "market_size_figures": 1,
+      "space_declared_empty": false,
+      "met": true,
+      "gaps": []
+    },
+    "unknowns": [
+      "Caspeco: whether it offers flat per-location pricing or a price lock is unknown \u2014 it has no public price list (pricing on request, per kassakompassen.se); its own pages were not read.",
+      "Count of independent (non-chain) caf\u00e9s in Finland, Sweden and Germany: not found. MaRa's statistics page returned no caf\u00e9-specific figure; the Finnish figures stay at the broader TOL 56.30 bars-and-caf\u00e9s count (1,420 enterprises, 2022) and an OpenStreetMap listing (2,662 caf\u00e9s incl. chains)."
+    ],
+    "reasoning_summary": "Flat per-location pricing with no per-user fees is already common: Takt (\u20ac59), Gastro Cockpit (\u20ac69), Venheim, Olbrio (\u20ac19 per business), Ordio, Urhere ($20), Armada, Zis and the caf\u00e9-focused Mays ($99) all advertise it, while Deputy, Planday, Mittpass, TidLog and Hourvy still charge per user. A fixed-for-life price is rarer: Coyoteshift says existing subscribers keep their price and Hourvy locks founding per-seat rates for life, and signals show 7shifts raising prices and customers complaining about it. A buyer's guide puts independents at $30\u201370 per location per month and one owner calls $20/month worth it, so the price-lock promise is the main differentiator rather than the flat per-location model itself.",
+    "customer_counts": [
+      {
+        "segment": "Caf\u00e9s (umsatzsteuerpflichtige Unternehmen im Gastgewerbe), Statistisches Bundesamt via DEHOGA",
+        "match": "target_segment",
+        "geography": "Germany",
+        "count": 11614,
+        "year": 2024,
+        "kind": "industry_body",
+        "source": "https://dehoga.de/zahlen-fakten/anzahl-der-unternehmen",
+        "quote": "| Caf\u00e9s | 11.614 | 11.153 | 10.679 | 9.898 | 10.603 | 11.761 | 11.666 | 11.608 | 11.487 |",
+        "evidence": "page"
+      },
+      {
+        "segment": "Caf\u00e9s in B2B address database",
+        "match": "target_segment",
+        "geography": "Germany",
+        "count": 22500,
+        "year": 2026,
+        "kind": "commercial_directory",
+        "source": "https://dieanalysten.com/en/statistics/cafes",
+        "quote": "The B2B database of dieanalysten GmbH alone lists more than 22,500 caf\u00e9s in Germany (October 2026).",
+        "evidence": "page"
+      },
+      {
+        "segment": "Companies in SNI 56 restaurant, catering and bar activities (SCB F\u00f6retagsdatabas); caf\u00e9s are inside 56110 under SNI 2025",
+        "match": "broader",
+        "geography": "Sweden",
+        "count": 29450,
+        "year": 2025,
+        "kind": "official_statistic",
+        "source": "https://xn--affrslivet-s5a.com/bransch/restauranger-cateringforetag-barer-och-pubar",
+        "quote": "Restauranger, cateringf\u00f6retag, barer och pubar \u00e4r en bransch (SNI 56) med **29 450 f\u00f6retag** i Sverige 2025",
+        "evidence": "page"
+      },
+      {
+        "segment": "Caf\u00e9s, bakeries and konditorier listed in a directory",
+        "match": "target_segment",
+        "geography": "Sweden",
+        "count": 6675,
+        "year": null,
+        "kind": "commercial_directory",
+        "source": "https://svenskafik.se",
+        "quote": "Svenskafik samlar 6 675 kaf\u00e9er, bagerier och konditorier i 1 090 orter \u00f6ver hela Sverige.",
+        "evidence": "page"
+      },
+      {
+        "segment": "Baarit ja kahvilat (TOL 56.30, bars and caf\u00e9s) enterprises, Statistics Finland via TEM Toimialaraportti; caf\u00e9-restaurants are classified under restaurants and not included",
+        "match": "broader",
+        "geography": "Finland",
+        "count": 1420,
+        "year": 2022,
+        "kind": "official_statistic",
+        "source": "https://julkaisut.valtioneuvosto.fi/bitstream/handle/10024/165557/TEM_2024_1_T.pdf",
+        "quote": "Baarit ja kahvilat 1 376 1 440 1 401 1 390 1 420",
+        "evidence": "page"
+      },
+      {
+        "segment": "Food service (ravitsemistoiminta, TOL 56) enterprises",
+        "match": "broader",
+        "geography": "Finland",
+        "count": 12900,
+        "year": 2022,
+        "kind": "official_statistic",
+        "source": "https://julkaisut.valtioneuvosto.fi/bitstream/handle/10024/165557/TEM_2024_1_T.pdf",
+        "quote": "Vuonna 2022 ravitsemistoiminnassa toimi 12 900 yrityst\u00e4 (Taulukko 6).",
+        "evidence": "page"
+      },
+      {
+        "segment": "Caf\u00e9s in Finland mapped in OpenStreetMap (amenity=cafe), including chains",
+        "match": "target_segment",
+        "geography": "Finland",
+        "count": 2662,
+        "year": null,
+        "kind": "commercial_directory",
+        "source": "https://listbase.org/fi/finance/fi-kahvilat",
+        "quote": "Luettelo: 2662 kahvilaa Suomessa OpenStreetMap-datasta (amenity=cafe) - nimi ja koordinaatit (WGS84).",
+        "evidence": "page"
+      }
+    ],
+    "addressable_customers": {
+      "total": 20951,
+      "target_segment_total": 20951,
+      "by_geography": [
+        {
+          "segment": "Caf\u00e9s in Finland mapped in OpenStreetMap (amenity=cafe), including chains",
+          "match": "target_segment",
+          "geography": "Finland",
+          "count": 2662,
+          "year": null,
+          "kind": "commercial_directory",
+          "source": "https://listbase.org/fi/finance/fi-kahvilat",
+          "quote": "Luettelo: 2662 kahvilaa Suomessa OpenStreetMap-datasta (amenity=cafe) - nimi ja koordinaatit (WGS84).",
+          "evidence": "page"
+        },
+        {
+          "segment": "Caf\u00e9s, bakeries and konditorier listed in a directory",
+          "match": "target_segment",
+          "geography": "Sweden",
+          "count": 6675,
+          "year": null,
+          "kind": "commercial_directory",
+          "source": "https://svenskafik.se",
+          "quote": "Svenskafik samlar 6 675 kaf\u00e9er, bagerier och konditorier i 1 090 orter \u00f6ver hela Sverige.",
+          "evidence": "page"
+        },
+        {
+          "segment": "Caf\u00e9s (umsatzsteuerpflichtige Unternehmen im Gastgewerbe), Statistisches Bundesamt via DEHOGA",
+          "match": "target_segment",
+          "geography": "Germany",
+          "count": 11614,
+          "year": 2024,
+          "kind": "industry_body",
+          "source": "https://dehoga.de/zahlen-fakten/anzahl-der-unternehmen",
+          "quote": "| Caf\u00e9s | 11.614 | 11.153 | 10.679 | 9.898 | 10.603 | 11.761 | 11.666 | 11.608 | 11.487 |",
+          "evidence": "page"
+        }
+      ],
+      "broader_geographies": [],
+      "missing_geographies": [],
+      "method": "One count per geography. A count of the target segment is used where there is one: an official statistic before an industry body before a commercial directory before an estimate, then the most recent, then the lower count. Where every count is of a broader population, the smallest of them is used and the geography is listed as broader."
+    },
+    "stated_difference": "One flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays.",
+    "difference_searches": [
+      {
+        "query": "shift scheduling for cafes one flat price per location no per-user fees price locked forever",
+        "results": 8
+      },
+      {
+        "query": "Dienstplan Software f\u00fcr Caf\u00e9s Festpreis pro Standort keine Kosten pro Mitarbeiter Preisgarantie",
+        "results": 8
+      },
+      {
+        "query": "schemal\u00e4ggning f\u00f6r kaf\u00e9er fast pris per enhet inga avgifter per anv\u00e4ndare prisgaranti",
+        "results": 8
+      },
+      {
+        "query": "ty\u00f6vuorosuunnittelu kahviloille kiinte\u00e4 hinta per toimipiste ei k\u00e4ytt\u00e4j\u00e4kohtaisia maksuja hintatakuu",
+        "results": 8
+      }
+    ]
+  },
+  "decision": {
+    "decision": "iterate",
+    "iterate_reason": "weak_idea",
+    "scores": {
+      "market": 5,
+      "competition": 3,
+      "differentiation": 1,
+      "unit_economics": 5,
+      "willingness_to_pay": 5,
+      "founder_fit": 5
+    },
+    "justifications": [
+      {
+        "dimension": "market",
+        "text": "The only market-size figure is Europe's workforce management software market across all industries, estimated at USD 2.89 billion in 2026, up from USD 2.66 billion in 2025. It is far broader than independent caf\u00e9s. The EUR 10k monthly revenue goal is the founder's own.",
+        "sources": [
+          "https://mordorintelligence.com/industry-reports/europe-workforce-management-software-market-industry"
+        ]
+      },
+      {
+        "dimension": "competition",
+        "text": "23 direct competitors, 2 of them established or funded (7shifts, Caspeco), and the evidence shows no clear gap they leave open.",
+        "sources": [
+          "https://coyoteshift.com/pricing",
+          "https://taktwork.de/preise",
+          "https://olbrio.com/module/personalplanung",
+          "https://www.7shifts.com/pricing",
+          "https://kassafakta.se/kassasystem/caspeco",
+          "https://www.deputy.com/pricing",
+          "https://www.planday.com/pricing/",
+          "https://www.papershift.com/preise",
+          "https://caspeco.com/personalsystem-funktioner",
+          "https://www.shiftbase.com/pricing",
+          "https://gastro-cockpit.de",
+          "https://venheim.com/dienstplan-gastronomie",
+          "https://restaurangboken.se/pris",
+          "https://tyovuorolista.fi/hinnoittelu",
+          "https://urhere.co/pricing",
+          "https://shiftpriority.com/de",
+          "https://schedulesmadesimple.com/low-cost-restaurant-scheduling",
+          "https://mays.app/for/cafes",
+          "https://yourarmada.com",
+          "https://hourvy.com",
+          "https://gastrorocket.de/ratgeber/anbieter/personalmanagement/ordio-erfahrungen",
+          "https://mittpass.se",
+          "https://tidlog.se",
+          "https://personalkollen.se/pris"
+        ]
+      },
+      {
+        "dimension": "differentiation",
+        "text": "What you name as the difference, \"One flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays.\", is already offered by Coyoteshift, and the evidence shows no gap to move into.",
+        "sources": [
+          "https://coyoteshift.com/pricing",
+          "https://taktwork.de/preise",
+          "https://yourarmada.com",
+          "https://hourvy.com",
+          "https://www.7shifts.com/pricing",
+          "https://olbrio.com/module/personalplanung",
+          "https://gastro-cockpit.de",
+          "https://venheim.com/dienstplan-gastronomie",
+          "https://restaurangboken.se/pris",
+          "https://tyovuorolista.fi/hinnoittelu",
+          "https://urhere.co/pricing",
+          "https://shiftpriority.com/de",
+          "https://schedulesmadesimple.com/low-cost-restaurant-scheduling",
+          "https://mays.app/for/cafes",
+          "https://gastrorocket.de/ratgeber/anbieter/personalmanagement/ordio-erfahrungen",
+          "https://kassafakta.se/kassasystem/caspeco"
+        ]
+      },
+      {
+        "dimension": "unit_economics",
+        "text": "The founder states a price of EUR 19 per location per month and a cost of EUR 3.5 per location per month for hosting and SMS; each paying caf\u00e9 location uses one unit a month.",
+        "sources": []
+      },
+      {
+        "dimension": "willingness_to_pay",
+        "text": "Businesses already pay for this: 7shifts says 55,000+ restaurants use it, Caspeco reports over 6,500 customers in Europe, and an owner says about $20 a month is worth it.",
+        "sources": [
+          "https://www.7shifts.com/pricing",
+          "https://kassafakta.se/kassasystem/caspeco",
+          "https://reddit.com/r/restaurantowners/comments/1q8espv/scheduling_programs",
+          "https://restaurantvelocity.com/blog/restaurant-scheduling-software"
+        ]
+      },
+      {
+        "dimension": "founder_fit",
+        "text": "The founder says they ran a two-location caf\u00e9 in Helsinki for four years. They also sit on the board of a local caf\u00e9 owners' association with about 200 members.",
+        "sources": []
+      }
+    ],
+    "questions_for_founder": [],
+    "suggested_changes": [
+      "Finland-first caf\u00e9 rota sold through the founder's caf\u00e9 owners' association. Among Finland-specific rivals the report lists only Tyovuorolista.fi, which serves all Finnish SMBs and prices by headcount band rather than per location (https://tyovuorolista.fi/hinnoittelu).",
+      "Swedish caf\u00e9 bundle combining rota with the staff ledger and food-safety self-checks. Restaurangboken, Mittpass and TidLog show Swedish caf\u00e9s buying scheduling together with personalliggare and HACCP (https://restaurangboken.se/pris, https://mittpass.se).",
+      "Switching offer aimed at small teams leaving per-user or price-raising tools. Signals show 7shifts raising its Entr\u00e9e price, Deputy adding a USD 30 minimum spend, and Planday's fees hitting the smallest teams hardest (https://7shifts.com/entree-pricing-changes, https://www.deputy.com/pricing, https://aibuildermarketplace.com/b2b/planday-review)."
+    ],
+    "reasoning_summary": "No. Passed 4 of 6 checks. Failing: What you name as the difference, \"One flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays.\", is already offered by Coyoteshift, and the evidence shows no gap to move into. Weak: 23 direct competitors, 2 of them established or funded (7shifts, Caspeco), and the evidence shows no clear gap they leave open.",
+    "level": "no",
+    "checks": {
+      "market": "pass",
+      "competition": "weak",
+      "differentiation": "fail",
+      "unit_economics": "pass",
+      "willingness_to_pay": "pass",
+      "founder_fit": "pass"
+    },
+    "score": {
+      "passed": 4,
+      "weak": 1,
+      "failed": 1,
+      "unknown": 0,
+      "total": 6,
+      "needed": 3
+    },
+    "flags": [
+      {
+        "dimension": "differentiation",
+        "kind": "fail",
+        "fixable": false,
+        "rule": "differentiation.no_angle_no_gap",
+        "reason": "What you name as the difference, \"One flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays.\", is already offered by Coyoteshift, and the evidence shows no gap to move into.",
+        "advice": "It would take a different customer or a different problem, not an adjustment to this idea.",
+        "sources": [
+          "https://coyoteshift.com/pricing",
+          "https://www.7shifts.com/pricing",
+          "https://taktwork.de/preise",
+          "https://olbrio.com/module/personalplanung",
+          "https://gastro-cockpit.de",
+          "https://venheim.com/dienstplan-gastronomie",
+          "https://restaurangboken.se/pris",
+          "https://tyovuorolista.fi/hinnoittelu",
+          "https://urhere.co/pricing",
+          "https://shiftpriority.com/de",
+          "https://schedulesmadesimple.com/low-cost-restaurant-scheduling",
+          "https://mays.app/for/cafes",
+          "https://yourarmada.com",
+          "https://hourvy.com",
+          "https://gastrorocket.de/ratgeber/anbieter/personalmanagement/ordio-erfahrungen",
+          "https://kassafakta.se/kassasystem/caspeco"
+        ]
+      },
+      {
+        "dimension": "competition",
+        "kind": "weak",
+        "fixable": false,
+        "rule": "competition.crowded",
+        "reason": "23 direct competitors, 2 of them established or funded (7shifts, Caspeco), and the evidence shows no clear gap they leave open.",
+        "advice": "Expect to win customers from them one at a time: start with the narrowest segment where you can be the obvious choice.",
+        "sources": [
+          "https://www.7shifts.com/pricing",
+          "https://www.deputy.com/pricing",
+          "https://www.planday.com/pricing/",
+          "https://www.papershift.com/preise",
+          "https://caspeco.com/personalsystem-funktioner",
+          "https://www.shiftbase.com/pricing",
+          "https://taktwork.de/preise",
+          "https://olbrio.com/module/personalplanung",
+          "https://gastro-cockpit.de",
+          "https://venheim.com/dienstplan-gastronomie",
+          "https://restaurangboken.se/pris",
+          "https://tyovuorolista.fi/hinnoittelu",
+          "https://urhere.co/pricing",
+          "https://shiftpriority.com/de",
+          "https://schedulesmadesimple.com/low-cost-restaurant-scheduling",
+          "https://mays.app/for/cafes",
+          "https://coyoteshift.com/pricing",
+          "https://yourarmada.com",
+          "https://hourvy.com",
+          "https://gastrorocket.de/ratgeber/anbieter/personalmanagement/ordio-erfahrungen",
+          "https://mittpass.se",
+          "https://tidlog.se",
+          "https://personalkollen.se/pris"
+        ]
+      }
+    ],
+    "metrics": {
+      "direct_competitors": 23,
+      "strong_direct_competitors": 2,
+      "paid_competitors": 25,
+      "free_only_competitors": 0,
+      "currency": "EUR",
+      "unit_cost": 3.5,
+      "price_floor": 11.67,
+      "market_prices": {
+        "count": 17,
+        "min": 7.23,
+        "median": 39.9,
+        "max": 162.98
+      },
+      "founder_price": 19,
+      "goal_share_of_market": 0.012,
+      "addressable_customers": 20951,
+      "bottom_up_market": 10031338.8,
+      "target_segment_customers": 20951,
+      "bottom_up_market_floor": 10031338.8
+    },
+    "insufficient_evidence": [],
+    "round": 2,
+    "final_recommendation": false
+  }
+}

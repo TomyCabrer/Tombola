@@ -1,0 +1,223 @@
+{
+  "schema_version": "idea-profile/v1",
+  "id": "shiftswap",
+  "status": "confirmed",
+  "website_url": null,
+  "fields": {
+    "name": {
+      "status": "known",
+      "value": "ShiftSwap",
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-name",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T02:00:00Z"
+        }
+      ]
+    },
+    "one_liner": {
+      "status": "known",
+      "value": "Shift scheduling for independent cafes where staff swap shifts among themselves and the owner only approves.",
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-one_liner",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T02:00:00Z"
+        }
+      ]
+    },
+    "solution": {
+      "status": "known",
+      "value": "Shift scheduling where staff swap shifts among themselves",
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-solution",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T02:00:00Z"
+        }
+      ]
+    },
+    "problem": {
+      "status": "known",
+      "value": "Owners of small cafes build the weekly rota in spreadsheets and group chats, and lose hours every week to last-minute swap requests.",
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-problem",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T02:00:00Z"
+        }
+      ]
+    },
+    "target_customer": {
+      "status": "known",
+      "value": {
+        "description": "Owners of independent cafes",
+        "geography": [
+          "Finland",
+          "Sweden",
+          "Germany"
+        ],
+        "segment": "smb"
+      },
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-target_customer",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T02:00:00Z"
+        }
+      ]
+    },
+    "current_alternative": {
+      "status": "known",
+      "value": "Spreadsheets and WhatsApp groups",
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-current_alternative",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T02:00:00Z"
+        }
+      ]
+    },
+    "business_model": {
+      "status": "known",
+      "value": "Monthly subscription per location",
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-business_model",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T02:00:00Z"
+        }
+      ]
+    },
+    "pricing_signal": {
+      "status": "unknown",
+      "value": null,
+      "provenance": []
+    },
+    "unit_costs": {
+      "status": "known",
+      "value": [
+        {
+          "driver": "hosting and SMS notifications",
+          "cost_per_unit": 3.5,
+          "unit": "location per month",
+          "currency": "EUR"
+        }
+      ],
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-unit_costs",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T02:00:00Z"
+        }
+      ]
+    },
+    "market_size_expectation": {
+      "status": "known",
+      "value": "Tens of thousands of independent cafes in the Nordics and Germany",
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-market_size_expectation",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T02:00:00Z"
+        }
+      ]
+    },
+    "competitor_hypotheses": {
+      "status": "known",
+      "value": [
+        "7shifts",
+        "Deputy"
+      ],
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-competitor_hypotheses",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T02:00:00Z"
+        }
+      ]
+    },
+    "revenue_goal": {
+      "status": "known",
+      "value": "EUR 10k monthly recurring revenue within 12 months",
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-revenue_goal",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T02:00:00Z"
+        }
+      ]
+    },
+    "funding_status": {
+      "status": "unknown",
+      "value": null,
+      "provenance": []
+    },
+    "traction_signal": {
+      "status": "unknown",
+      "value": null,
+      "provenance": []
+    },
+    "stage": {
+      "status": "known",
+      "value": "prototype",
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-stage",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T02:00:00Z"
+        }
+      ]
+    },
+    "differentiation": {
+      "status": "known",
+      "value": "Staff arrange shift swaps among themselves and the owner only approves them",
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-differentiation",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T02:00:00Z"
+        }
+      ]
+    }
+  },
+  "unknowns": [
+    "pricing_signal",
+    "funding_status",
+    "traction_signal"
+  ],
+  "confirmation": {
+    "confirmed_by_user": true,
+    "confirmed_at": "2026-12-03T02:00:00Z",
+    "playback": "ShiftSwap: shift scheduling for independent cafes in Finland, Sweden and Germany, where staff swap shifts among themselves and the owner only approves.",
+    "corrections": []
+  },
+  "created_at": "2026-12-03T02:00:00Z",
+  "updated_at": "2026-12-03T02:00:00Z"
+}

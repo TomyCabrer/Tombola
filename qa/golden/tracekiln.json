@@ -1,0 +1,68 @@
+{
+  "id": "tracekiln",
+  "facts": [
+    {
+      "field": "name",
+      "any": [
+        "Tracekiln"
+      ],
+      "page": "/",
+      "quote": "Tracekiln"
+    },
+    {
+      "field": "target_customer.segment",
+      "any": [
+        "developers"
+      ],
+      "page": "/",
+      "quote": "for developers"
+    },
+    {
+      "field": "solution",
+      "any": [
+        "build logs"
+      ],
+      "page": "/",
+      "quote": "replays build logs locally"
+    },
+    {
+      "field": "problem",
+      "any": [
+        "flaky",
+        "intermittent"
+      ],
+      "page": "/",
+      "quote": "flaky builds"
+    },
+    {
+      "field": "stage",
+      "any": [
+        "prototype"
+      ],
+      "page": "/",
+      "quote": "Download the prototype"
+    }
+  ],
+  "unknown": [
+    "current_alternative",
+    "business_model",
+    "unit_costs",
+    "market_size_expectation",
+    "competitor_hypotheses",
+    "revenue_goal",
+    "pricing_signal",
+    "funding_status",
+    "traction_signal"
+  ],
+  "missing_required": [
+    "current_alternative",
+    "business_model",
+    "unit_costs",
+    "market_size_expectation",
+    "competitor_hypotheses",
+    "revenue_goal"
+  ],
+  "uncertain_required": [],
+  "forbidden": {},
+  "review": "Check whether paraphrased facts and question wording preserve the meaning of the source."
+}

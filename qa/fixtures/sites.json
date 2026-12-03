@@ -1,0 +1,76 @@
+{
+  "dockslip": {
+    "origin": "https://dockslip.test",
+    "pages": {
+      "/": "index.html"
+    }
+  },
+  "tracekiln": {
+    "origin": "https://tracekiln.test",
+    "pages": {
+      "/": "index.html"
+    }
+  },
+  "mendfolio": {
+    "origin": "https://mendfolio.test",
+    "pages": {
+      "/": "index.html"
+    }
+  },
+  "soundgrain": {
+    "origin": "https://soundgrain.test",
+    "pages": {
+      "/": "index.html"
+    }
+  },
+  "foldstudio": {
+    "origin": "https://foldstudio.test",
+    "pages": {
+      "/": "index.html"
+    }
+  },
+  "waitlist": {
+    "origin": "https://waitlist.test",
+    "pages": {
+      "/": "index.html"
+    }
+  },
+  "shelftally": {
+    "origin": "https://shelftally.test",
+    "pages": {
+      "/": "index.html",
+      "/pricing": "pricing.html"
+    }
+  },
+  "nextweave": {
+    "origin": "https://nextweave.test",
+    "pages": {
+      "/": "index.html"
+    }
+  },
+  "panier": {
+    "origin": "https://panier.test",
+    "pages": {
+      "/": "index.html"
+    }
+  },
+  "loombay": {
+    "origin": "https://loombay.test",
+    "pages": {
+      "/": "index.html",
+      "/about": "about.html"
+    }
+  },
+  "longledger": {
+    "origin": "https://longledger.test",
+    "pages": {
+      "/": "index.html"
+    },
+    "expansion": {
+      "marker": "<!-- archive -->",
+      "repeat": "Archived weekly note. ",
+      "count": 100000,
+      "maxBytes": 65536
+    }
+  }
+}

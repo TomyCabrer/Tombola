@@ -1,0 +1,232 @@
+{
+  "schema_version": "pricing-proposal/v1",
+  "status": "confident",
+  "subject": {
+    "name": "Bay Handover",
+    "stage": "prototype"
+  },
+  "value_metric": {
+    "kind": "per_location_month",
+    "label": "per location per month",
+    "confidence": "high",
+    "rationale": "The chargeable unit is explicitly named in the confirmed business model or pricing signal.",
+    "evidence_refs": [
+      "e3"
+    ]
+  },
+  "economics": {
+    "currency": "EUR",
+    "unit_cost_per_customer_month": 3.5,
+    "target_margin": 0.7,
+    "net_price_floor": 11.666666666666664,
+    "checkout_price_floor": 15.93,
+    "customers_to_billing_units": 1,
+    "checkout_floor_per_billing_unit": 15.93,
+    "market_prices": {
+      "count": 2,
+      "min": 36,
+      "median": 36,
+      "max": 36
+    },
+    "market_price_basis": "sourced_scenario",
+    "price_scenarios_summary": {
+      "basis": "sourced",
+      "currency": "EUR",
+      "team_sizes": {
+        "small": 5,
+        "typical": 10,
+        "large": 15
+      },
+      "size_sources": [
+        "https://trade-body.test/team-size"
+      ],
+      "plans": [
+        {
+          "competitor": "Comparable A",
+          "plan": "Core",
+          "charged": "flat",
+          "monthly": {
+            "small": 36,
+            "typical": 36,
+            "large": 36
+          }
+        },
+        {
+          "competitor": "Comparable B",
+          "plan": "Core",
+          "charged": "flat",
+          "monthly": {
+            "small": 36,
+            "typical": 36,
+            "large": 36
+          }
+        }
+      ],
+      "typical": {
+        "count": 2,
+        "min": 36,
+        "median": 36,
+        "max": 36
+      },
+      "not_normalized": []
+    },
+    "founder_price": 19,
+    "suggested_price_from_research": 36,
+    "market_context": {
+      "bottom_up_market": 432000,
+      "bottom_up_market_floor": 216000,
+      "target_segment_customers": 500,
+      "estimated_target_segment_customers": 750,
+      "addressable_customers": 1000,
+      "prices_not_compared": [
+        {
+          "competitor": "Usage tool",
+          "plan": "Metered",
+          "reason": "usage units differ"
+        }
+      ],
+      "confidence": "high",
+      "gaps": [],
+      "estimated_checks": null,
+      "evidence": null,
+      "assumptions_to_test": null
+    },
+    "tax_rate": 0.255,
+    "fee_rate": 0.039,
+    "fixed_fee": 0.4,
+    "price_basis": "checkout_total",
+    "evidence_refs": [
+      "e1",
+      "e4"
+    ]
+  },
+  "recommendation": {
+    "strategy": "penetration",
+    "price": 19,
+    "currency": "EUR",
+    "billing_period": "monthly",
+    "buyer_facing": true,
+    "estimated_gross_margin_after_costs": 0.7499721796022266,
+    "rule_ids": [
+      "floor.preserve_upstream_and_target_margin",
+      "anchor.founder",
+      "strategy.compare_to_market"
+    ],
+    "reasons": [
+      "Start with the founder's price from Block B and apply the checkout floor."
+    ],
+    "warnings": [
+      "Excluded by Block B: Usage tool / Metered — usage units differ"
+    ],
+    "evidence_refs": [
+      "e1",
+      "e2",
+      "e3",
+      "e4"
+    ]
+  },
+  "alternatives": [
+    {
+      "strategy": "cost_plus",
+      "price": 15.93,
+      "currency": "EUR",
+      "billing_period": "monthly",
+      "buyer_facing": false,
+      "estimated_gross_margin_after_costs": 0.7001359778379564,
+      "rule_ids": [
+        "alternative.cost_floor"
+      ],
+      "reasons": [
+        "Lower test bound that preserves the selected economic floor."
+      ],
+      "warnings": [
+        "This is a cost constraint, with no evidence of buyer willingness to pay."
+      ],
+      "evidence_refs": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    }
+  ],
+  "tiers": [
+    {
+      "name": "Monthly",
+      "price": 19,
+      "currency": "EUR",
+      "billing_period": "monthly",
+      "value_metric": "per_location_month",
+      "description": "Core offering billed per location per month.",
+      "features": [],
+      "is_featured": true,
+      "estimated_gross_margin_after_costs": 0.7499721796022266,
+      "evidence_refs": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    }
+  ],
+  "assumptions": [
+    "Tax and fee inputs are planning assumptions inherited from the landing pricing policy. Verify them before publishing.",
+    "Gross margin is (receipts after tax and payment fees minus service costs) divided by those receipts.",
+    "A proposal requires founder approval before creating products or publishing a price.",
+    "Founder and competitor price anchors are treated as checkout totals until tax inclusion is verified.",
+    "One normalized customer-month represents one account, location or customer in the chosen billing unit."
+  ],
+  "missing_evidence": [],
+  "questions_for_founder": [],
+  "validation_plan": [
+    {
+      "action": "Show the candidate and billing unit to target buyers in a paid pilot.",
+      "success_measure": "Record accepted price, refused price, conversion and reasons. Choose sample size and a conversion threshold before the pilot.",
+      "evidence_refs": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "action": "Measure service costs and verify checkout tax and fee treatment.",
+      "success_measure": "Recompute floors with observed costs and verify every offered tier meets the chosen margin.",
+      "evidence_refs": [
+        "e1"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e1",
+      "input_path": "/decision/metrics",
+      "note": "Block B computed metrics, including its selected currency and monthly cost basis.",
+      "source_url": null
+    },
+    {
+      "id": "e2",
+      "input_path": "/decision",
+      "note": "Research verdict and confidence metadata.",
+      "source_url": null
+    },
+    {
+      "id": "e3",
+      "input_path": "/profile/business_model_guess",
+      "note": "Founder-confirmed business model and pricing signal.",
+      "source_url": null
+    },
+    {
+      "id": "e4",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://comparable-a.test/pricing"
+    },
+    {
+      "id": "e5",
+      "input_path": "/decision/metrics/price_scenarios/size_sources",
+      "note": "Source cited by Block B for customer team size.",
+      "source_url": "https://trade-body.test/team-size"
+    }
+  ]
+}

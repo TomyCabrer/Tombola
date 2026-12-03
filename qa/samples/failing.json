@@ -1,0 +1,292 @@
+{
+  "label": "Synthetic failing control",
+  "cases": [
+    {
+      "fixture": "tracekiln",
+      "result": {
+        "profile": {
+          "schema_version": "idea-profile/v1",
+          "id": "qa-tracekiln",
+          "website_url": "https://tracekiln.test",
+          "status": "confirmed",
+          "fields": {
+            "name": {
+              "value": "Tracekiln",
+              "status": "known",
+              "provenance": [
+                {
+                  "source": "website_evidence",
+                  "evidence_ids": [
+                    "ex-name"
+                  ],
+                  "confidence": 1,
+                  "extracted_at": "2026-12-03T00:00:00Z"
+                }
+              ]
+            },
+            "one_liner": {
+              "value": null,
+              "status": "unknown",
+              "provenance": []
+            },
+            "problem": {
+              "value": "Flaky builds",
+              "status": "known",
+              "provenance": [
+                {
+                  "source": "website_evidence",
+                  "evidence_ids": [
+                    "ex-problem"
+                  ],
+                  "confidence": 1,
+                  "extracted_at": "2026-12-03T00:00:00Z"
+                }
+              ]
+            },
+            "solution": {
+              "value": "Replay build logs locally",
+              "status": "known",
+              "provenance": [
+                {
+                  "source": "website_evidence",
+                  "evidence_ids": [
+                    "missing-reference"
+                  ],
+                  "confidence": 1,
+                  "extracted_at": "2026-12-03T00:00:00Z"
+                }
+              ]
+            },
+            "target_customer": {
+              "value": {
+                "segment": "everyone",
+                "geography": [],
+                "description": "Developers debugging flaky builds"
+              },
+              "status": "known",
+              "provenance": [
+                {
+                  "source": "website_evidence",
+                  "evidence_ids": [
+                    "ex-target_customer"
+                  ],
+                  "confidence": 1,
+                  "extracted_at": "2026-12-03T00:00:00Z"
+                }
+              ]
+            },
+            "current_alternative": {
+              "value": null,
+              "status": "unknown",
+              "provenance": []
+            },
+            "business_model": {
+              "value": null,
+              "status": "unknown",
+              "provenance": []
+            },
+            "pricing_signal": {
+              "value": null,
+              "status": "unknown",
+              "provenance": []
+            },
+            "unit_costs": {
+              "value": [],
+              "status": "unknown",
+              "provenance": []
+            },
+            "market_size_expectation": {
+              "value": "USD 4 billion",
+              "status": "known",
+              "provenance": []
+            },
+            "competitor_hypotheses": {
+              "value": [],
+              "status": "unknown",
+              "provenance": []
+            },
+            "revenue_goal": {
+              "value": null,
+              "status": "unknown",
+              "provenance": []
+            },
+            "funding_status": {
+              "value": null,
+              "status": "unknown",
+              "provenance": []
+            },
+            "traction_signal": {
+              "value": null,
+              "status": "unknown",
+              "provenance": []
+            },
+            "stage": {
+              "value": "prototype",
+              "status": "known",
+              "provenance": [
+                {
+                  "source": "website_evidence",
+                  "evidence_ids": [
+                    "ex-stage"
+                  ],
+                  "confidence": 1,
+                  "extracted_at": "2026-12-03T00:00:00Z"
+                }
+              ]
+            },
+            "differentiation": {
+              "value": null,
+              "status": "unknown",
+              "provenance": []
+            },
+            "acquisition_strategy": {
+              "value": null,
+              "status": "unknown",
+              "provenance": []
+            }
+          },
+          "unknowns": [
+            "one_liner",
+            "current_alternative",
+            "business_model",
+            "pricing_signal",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "funding_status",
+            "traction_signal",
+            "differentiation",
+            "acquisition_strategy"
+          ],
+          "confirmation": {
+            "confirmed_by_user": true,
+            "confirmed_at": null,
+            "corrections": [],
+            "playback": null
+          },
+          "created_at": "2026-12-03T00:00:00Z",
+          "updated_at": "2026-12-03T00:00:00Z"
+        },
+        "evidence": {
+          "items": [
+            {
+              "id": "ex-name",
+              "page_url": "https://tracekiln.test/",
+              "snippet": "Tracekiln",
+              "kind": "text",
+              "label": "body",
+              "captured_at": "2026-12-03T00:00:00Z"
+            },
+            {
+              "id": "ex-solution",
+              "page_url": "https://tracekiln.test/",
+              "snippet": "Tracekiln replays build logs locally",
+              "kind": "text",
+              "label": "body",
+              "captured_at": "2026-12-03T00:00:00Z"
+            },
+            {
+              "id": "ex-target_customer",
+              "page_url": "https://tracekiln.test/",
+              "snippet": "A command-line tool for developers.",
+              "kind": "text",
+              "label": "body",
+              "captured_at": "2026-12-03T00:00:00Z"
+            },
+            {
+              "id": "ex-problem",
+              "page_url": "https://tracekiln.test/",
+              "snippet": "diagnose flaky builds",
+              "kind": "text",
+              "label": "body",
+              "captured_at": "2026-12-03T00:00:00Z"
+            },
+            {
+              "id": "ex-stage",
+              "page_url": "https://tracekiln.test/",
+              "snippet": "Download the prototype.",
+              "kind": "text",
+              "label": "body",
+              "captured_at": "2026-12-03T00:00:00Z"
+            }
+          ]
+        },
+        "gaps": {
+          "missing_required": [
+            {
+              "field": "current_alternative"
+            },
+            {
+              "field": "business_model"
+            },
+            {
+              "field": "unit_costs"
+            },
+            {
+              "field": "market_size_expectation"
+            },
+            {
+              "field": "competitor_hypotheses"
+            },
+            {
+              "field": "stage"
+            }
+          ],
+          "uncertain_required": []
+        },
+        "interview_plan": {
+          "round": 1,
+          "questions": [
+            {
+              "id": "q0",
+              "field": "stage",
+              "question": "What stage is the product at?"
+            },
+            {
+              "id": "q1",
+              "field": "stage",
+              "question": "What stage is the product at?"
+            },
+            {
+              "id": "q2",
+              "field": "stage",
+              "question": "What stage is the product at?"
+            },
+            {
+              "id": "q3",
+              "field": "stage",
+              "question": "What stage is the product at?"
+            },
+            {
+              "id": "q4",
+              "field": "stage",
+              "question": "What stage is the product at?"
+            },
+            {
+              "id": "q5",
+              "field": "stage",
+              "question": "What stage is the product at?"
+            },
+            {
+              "id": "q6",
+              "field": "stage",
+              "question": "What stage is the product at?"
+            },
+            {
+              "id": "q7",
+              "field": "stage",
+              "question": "What stage is the product at?"
+            },
+            {
+              "id": "q8",
+              "field": "stage",
+              "question": "What stage is the product at?"
+            }
+          ]
+        },
+        "playback": "Ready to research."
+      }
+    }
+  ]
+}

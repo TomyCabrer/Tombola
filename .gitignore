@@ -8,3 +8,10 @@ research/out/
 presentation/clips/
 presentation/audio/out/
 presentation/audio/vo/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env*.local
+npm-debug.log*
+.landings/

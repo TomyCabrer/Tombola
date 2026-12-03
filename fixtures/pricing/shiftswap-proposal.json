@@ -1,0 +1,607 @@
+{
+  "schema_version": "pricing-proposal/v1",
+  "status": "exploratory",
+  "subject": {
+    "name": "ShiftSwap",
+    "stage": "prototype"
+  },
+  "value_metric": {
+    "kind": "per_location_month",
+    "label": "per location per month",
+    "confidence": "high",
+    "rationale": "The chargeable unit is explicitly named in the confirmed business model or pricing signal.",
+    "evidence_refs": [
+      "e3"
+    ]
+  },
+  "economics": {
+    "currency": "EUR",
+    "unit_cost_per_customer_month": 3.5,
+    "target_margin": 0.7,
+    "net_price_floor": 11.67,
+    "checkout_price_floor": 15.93,
+    "customers_to_billing_units": 1,
+    "checkout_floor_per_billing_unit": 15.93,
+    "market_prices": null,
+    "market_price_basis": "unavailable",
+    "price_scenarios_summary": null,
+    "founder_price": 19,
+    "suggested_price_from_research": null,
+    "market_context": {
+      "bottom_up_market": 10031338.8,
+      "bottom_up_market_floor": 10031338.8,
+      "target_segment_customers": 20951,
+      "estimated_target_segment_customers": null,
+      "addressable_customers": 20951,
+      "prices_not_compared": null,
+      "confidence": null,
+      "gaps": null,
+      "estimated_checks": null,
+      "evidence": null,
+      "assumptions_to_test": null
+    },
+    "tax_rate": 0.255,
+    "fee_rate": 0.039,
+    "fixed_fee": 0.4,
+    "price_basis": "checkout_total",
+    "evidence_refs": [
+      "e1",
+      "e4",
+      "e5",
+      "e6",
+      "e7",
+      "e8",
+      "e9",
+      "e10",
+      "e11",
+      "e12",
+      "e13",
+      "e14",
+      "e15",
+      "e16",
+      "e17",
+      "e18",
+      "e19",
+      "e20",
+      "e21",
+      "e22",
+      "e23",
+      "e24",
+      "e25",
+      "e26",
+      "e27",
+      "e28",
+      "e29",
+      "e30",
+      "e31",
+      "e32",
+      "e33",
+      "e34",
+      "e35",
+      "e36",
+      "e37",
+      "e38",
+      "e39",
+      "e40",
+      "e41",
+      "e42",
+      "e43"
+    ]
+  },
+  "recommendation": {
+    "strategy": "test_pricing",
+    "price": 19,
+    "currency": "EUR",
+    "billing_period": "monthly",
+    "buyer_facing": false,
+    "estimated_gross_margin_after_costs": 0.7499721796022266,
+    "rule_ids": [
+      "floor.preserve_upstream_and_target_margin",
+      "anchor.founder",
+      "gate.build_not_approved"
+    ],
+    "reasons": [
+      "Start with the founder's price from Block B and apply the checkout floor."
+    ],
+    "warnings": [
+      "Legacy market summary lacks a single matching billing unit. Request Block B price scenarios.",
+      "Block B has not approved building. Any calculated price is a validation candidate."
+    ],
+    "evidence_refs": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6",
+      "e7",
+      "e8",
+      "e9",
+      "e10",
+      "e11",
+      "e12",
+      "e13",
+      "e14",
+      "e15",
+      "e16",
+      "e17",
+      "e18",
+      "e19",
+      "e20",
+      "e21",
+      "e22",
+      "e23",
+      "e24",
+      "e25",
+      "e26",
+      "e27",
+      "e28",
+      "e29",
+      "e30",
+      "e31",
+      "e32",
+      "e33",
+      "e34",
+      "e35",
+      "e36",
+      "e37",
+      "e38",
+      "e39",
+      "e40",
+      "e41",
+      "e42",
+      "e43"
+    ]
+  },
+  "alternatives": [
+    {
+      "strategy": "cost_plus",
+      "price": 15.93,
+      "currency": "EUR",
+      "billing_period": "monthly",
+      "buyer_facing": false,
+      "estimated_gross_margin_after_costs": 0.7001359778379564,
+      "rule_ids": [
+        "alternative.cost_floor"
+      ],
+      "reasons": [
+        "Lower test bound that preserves the selected economic floor."
+      ],
+      "warnings": [
+        "This is a cost constraint, with no evidence of buyer willingness to pay."
+      ],
+      "evidence_refs": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "e9",
+        "e10",
+        "e11",
+        "e12",
+        "e13",
+        "e14",
+        "e15",
+        "e16",
+        "e17",
+        "e18",
+        "e19",
+        "e20",
+        "e21",
+        "e22",
+        "e23",
+        "e24",
+        "e25",
+        "e26",
+        "e27",
+        "e28",
+        "e29",
+        "e30",
+        "e31",
+        "e32",
+        "e33",
+        "e34",
+        "e35",
+        "e36",
+        "e37",
+        "e38",
+        "e39",
+        "e40",
+        "e41",
+        "e42",
+        "e43"
+      ]
+    }
+  ],
+  "tiers": [
+    {
+      "name": "Monthly",
+      "price": 19,
+      "currency": "EUR",
+      "billing_period": "monthly",
+      "value_metric": "per_location_month",
+      "description": "Core offering billed per location per month.",
+      "features": [],
+      "is_featured": true,
+      "estimated_gross_margin_after_costs": 0.7499721796022266,
+      "evidence_refs": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "e9",
+        "e10",
+        "e11",
+        "e12",
+        "e13",
+        "e14",
+        "e15",
+        "e16",
+        "e17",
+        "e18",
+        "e19",
+        "e20",
+        "e21",
+        "e22",
+        "e23",
+        "e24",
+        "e25",
+        "e26",
+        "e27",
+        "e28",
+        "e29",
+        "e30",
+        "e31",
+        "e32",
+        "e33",
+        "e34",
+        "e35",
+        "e36",
+        "e37",
+        "e38",
+        "e39",
+        "e40",
+        "e41",
+        "e42",
+        "e43"
+      ]
+    }
+  ],
+  "assumptions": [
+    "Tax and fee inputs are planning assumptions inherited from the landing pricing policy. Verify them before publishing.",
+    "Gross margin is (receipts after tax and payment fees minus service costs) divided by those receipts.",
+    "A proposal requires founder approval before creating products or publishing a price.",
+    "Founder and competitor price anchors are treated as checkout totals until tax inclusion is verified.",
+    "One normalized customer-month represents one account, location or customer in the chosen billing unit."
+  ],
+  "missing_evidence": [
+    "Comparable, source-linked market prices on the selected billing basis."
+  ],
+  "questions_for_founder": [],
+  "validation_plan": [
+    {
+      "action": "Show the candidate and billing unit to target buyers in a paid pilot.",
+      "success_measure": "Record accepted price, refused price, conversion and reasons. Choose sample size and a conversion threshold before the pilot.",
+      "evidence_refs": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "e9",
+        "e10",
+        "e11",
+        "e12",
+        "e13",
+        "e14",
+        "e15",
+        "e16",
+        "e17",
+        "e18",
+        "e19",
+        "e20",
+        "e21",
+        "e22",
+        "e23",
+        "e24",
+        "e25",
+        "e26",
+        "e27",
+        "e28",
+        "e29",
+        "e30",
+        "e31",
+        "e32",
+        "e33",
+        "e34",
+        "e35",
+        "e36",
+        "e37",
+        "e38",
+        "e39",
+        "e40",
+        "e41",
+        "e42",
+        "e43"
+      ]
+    },
+    {
+      "action": "Measure service costs and verify checkout tax and fee treatment.",
+      "success_measure": "Recompute floors with observed costs and verify every offered tier meets the chosen margin.",
+      "evidence_refs": [
+        "e1"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e1",
+      "input_path": "/decision/metrics",
+      "note": "Block B computed metrics, including its selected currency and monthly cost basis.",
+      "source_url": null
+    },
+    {
+      "id": "e2",
+      "input_path": "/decision",
+      "note": "Research verdict and confidence metadata.",
+      "source_url": null
+    },
+    {
+      "id": "e3",
+      "input_path": "/profile/business_model_guess",
+      "note": "Founder-confirmed business model and pricing signal.",
+      "source_url": null
+    },
+    {
+      "id": "e4",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://www.7shifts.com/pricing"
+    },
+    {
+      "id": "e5",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://7shifts.com/entree-pricing-changes"
+    },
+    {
+      "id": "e6",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://www.deputy.com/pricing"
+    },
+    {
+      "id": "e7",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://www.planday.com/pricing/"
+    },
+    {
+      "id": "e8",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://planday.com/de/buy-now"
+    },
+    {
+      "id": "e9",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://planday.com/uk/smb"
+    },
+    {
+      "id": "e10",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://support.planday.com/hc/en-us/articles/115013662147-Open-shifts-Shift-requests-and-Shift-swaps"
+    },
+    {
+      "id": "e11",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://www.papershift.com/preise"
+    },
+    {
+      "id": "e12",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://help.papershift.com/de/erste-schritte/012"
+    },
+    {
+      "id": "e13",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://caspeco.com/personalsystem-funktioner"
+    },
+    {
+      "id": "e14",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://saasverket.se/program/caspeco"
+    },
+    {
+      "id": "e15",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://kassafakta.se/kassasystem/caspeco"
+    },
+    {
+      "id": "e16",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://www.shiftbase.com/pricing"
+    },
+    {
+      "id": "e17",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://taktwork.de/preise"
+    },
+    {
+      "id": "e18",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://taktwork.de"
+    },
+    {
+      "id": "e19",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://olbrio.com/module/personalplanung"
+    },
+    {
+      "id": "e20",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://gastro-cockpit.de"
+    },
+    {
+      "id": "e21",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://venheim.com/dienstplan-gastronomie"
+    },
+    {
+      "id": "e22",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://restaurangboken.se/pris"
+    },
+    {
+      "id": "e23",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://restaurangboken.se"
+    },
+    {
+      "id": "e24",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://tyovuorolista.fi/hinnoittelu"
+    },
+    {
+      "id": "e25",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://tyovuorolista.fi/tyovuorosuunnittelu-ohjelma"
+    },
+    {
+      "id": "e26",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://urhere.co/pricing"
+    },
+    {
+      "id": "e27",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://shiftpriority.com/de"
+    },
+    {
+      "id": "e28",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://shiftpriority.com"
+    },
+    {
+      "id": "e29",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://schedulesmadesimple.com/low-cost-restaurant-scheduling"
+    },
+    {
+      "id": "e30",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://mays.app/for/cafes"
+    },
+    {
+      "id": "e31",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://mays.app/help/account-billing/per-location-billing"
+    },
+    {
+      "id": "e32",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://coyoteshift.com/pricing"
+    },
+    {
+      "id": "e33",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://yourarmada.com"
+    },
+    {
+      "id": "e34",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://hourvy.com"
+    },
+    {
+      "id": "e35",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://zisrestaurant.com/pricing"
+    },
+    {
+      "id": "e36",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://gastrorocket.de/ratgeber/anbieter/personalmanagement/ordio-erfahrungen"
+    },
+    {
+      "id": "e37",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://mittpass.se"
+    },
+    {
+      "id": "e38",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://tidlog.se"
+    },
+    {
+      "id": "e39",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://personalkollen.se/pris"
+    },
+    {
+      "id": "e40",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://dinpersonal.se/alternativ-till-personalkollen"
+    },
+    {
+      "id": "e41",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://saasverket.se/program/personalkollen"
+    },
+    {
+      "id": "e42",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://capterra.com/p/221040/Quinyx"
+    },
+    {
+      "id": "e43",
+      "input_path": "/report/competitors",
+      "note": "Research competitor source. Comparability remains Block B's assessment.",
+      "source_url": "https://toolgpa.com/compare/planday-vs-quinyx"
+    }
+  ]
+}

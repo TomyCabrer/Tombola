@@ -1,0 +1,479 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$ref": "#/$defs/KeenableInputBundle",
+  "$defs": {
+    "ResearchAnchor": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "field": {
+          "type": "string",
+          "enum": [
+            "solution",
+            "one_liner",
+            "problem",
+            "current_alternative",
+            "target_customer",
+            "competitor_hypotheses",
+            "name"
+          ]
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "source": {
+          "type": "string",
+          "enum": [
+            "founder_answer",
+            "founder_correction",
+            "website_evidence",
+            "deterministic_fallback"
+          ]
+        },
+        "references": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "minItems": 1
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "profile_context",
+            "hypothesis"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "field",
+        "text",
+        "source",
+        "references",
+        "kind"
+      ],
+      "additionalProperties": false
+    },
+    "QueryBudget": {
+      "type": "object",
+      "properties": {
+        "max_searches": {
+          "type": "integer",
+          "minimum": 6,
+          "maximum": 60
+        },
+        "reserved_followups": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 54
+        },
+        "max_fetches": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "results_per_search": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        }
+      },
+      "required": [
+        "max_searches",
+        "reserved_followups",
+        "max_fetches",
+        "results_per_search"
+      ],
+      "additionalProperties": false
+    },
+    "ResearchObjective": {
+      "type": "object",
+      "properties": {
+        "family": {
+          "type": "string",
+          "enum": [
+            "direct",
+            "pricing",
+            "indirect",
+            "market",
+            "demand",
+            "category"
+          ]
+        },
+        "priority": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "purpose": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "extraction": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "family",
+        "priority",
+        "purpose",
+        "extraction"
+      ],
+      "additionalProperties": false
+    },
+    "CoverageCriterion": {
+      "type": "object",
+      "properties": {
+        "family": {
+          "type": "string",
+          "enum": [
+            "direct",
+            "pricing",
+            "indirect",
+            "market",
+            "demand",
+            "category"
+          ]
+        },
+        "metric": {
+          "type": "string",
+          "enum": [
+            "distinct_verified_competitors",
+            "competitors_with_observed_price",
+            "documented_substitutes",
+            "scoped_market_estimates",
+            "buyer_payment_observations",
+            "independent_category_sources"
+          ]
+        },
+        "minimum": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "distinct_by": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "qualifies": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "family",
+        "metric",
+        "minimum",
+        "distinct_by",
+        "qualifies"
+      ],
+      "additionalProperties": false
+    },
+    "CoverageCriteria": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "const": "all"
+        },
+        "criteria": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CoverageCriterion"
+          },
+          "minItems": 6,
+          "maxItems": 6
+        }
+      },
+      "required": [
+        "mode",
+        "criteria"
+      ],
+      "additionalProperties": false
+    },
+    "ResearchPlan": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "research-plan/v1"
+        },
+        "profile_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "confirmed_at": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "anchors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ResearchAnchor"
+          },
+          "minItems": 1
+        },
+        "budget": {
+          "$ref": "#/$defs/QueryBudget"
+        },
+        "objectives": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ResearchObjective"
+          },
+          "minItems": 6,
+          "maxItems": 6
+        },
+        "coverage": {
+          "$ref": "#/$defs/CoverageCriteria"
+        },
+        "source_rule": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "execution": {
+          "type": "object",
+          "properties": {
+            "stop_when": {
+              "const": "coverage_met_or_no_permitted_action"
+            },
+            "followup_policy": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "exhaustion_policy": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "stop_when",
+            "followup_policy",
+            "exhaustion_policy"
+          ],
+          "additionalProperties": false
+        },
+        "subject": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "$ref": "#/$defs/ResearchAnchor"
+            },
+            "website_origin": {
+              "type": "string",
+              "pattern": "^https?://"
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "schema_version",
+        "profile_id",
+        "confirmed_at",
+        "anchors",
+        "budget",
+        "objectives",
+        "coverage",
+        "source_rule",
+        "execution",
+        "subject"
+      ],
+      "additionalProperties": false
+    },
+    "KeenableQuery": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "priority": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 60
+        },
+        "family": {
+          "type": "string",
+          "enum": [
+            "direct",
+            "pricing",
+            "indirect",
+            "market",
+            "demand",
+            "category"
+          ]
+        },
+        "anchor_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "minItems": 1,
+          "maxItems": 3,
+          "uniqueItems": true
+        },
+        "origin": {
+          "type": "string",
+          "enum": [
+            "deterministic",
+            "llm_expansion"
+          ]
+        },
+        "purpose": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "fetch_prompt": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "search": {
+          "type": "object",
+          "properties": {
+            "query": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "max_results": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 10
+            }
+          },
+          "required": [
+            "query",
+            "max_results"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id",
+        "priority",
+        "family",
+        "anchor_ids",
+        "origin",
+        "purpose",
+        "fetch_prompt",
+        "search"
+      ],
+      "additionalProperties": false
+    },
+    "KeenableInputBundle": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "keenable-input/v1"
+        },
+        "plan_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{16}$"
+        },
+        "plan": {
+          "$ref": "#/$defs/ResearchPlan"
+        },
+        "expansion_status": {
+          "type": "string",
+          "enum": [
+            "disabled",
+            "validated",
+            "fallback"
+          ]
+        },
+        "queries": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/KeenableQuery"
+          },
+          "minItems": 6,
+          "maxItems": 60
+        }
+      },
+      "required": [
+        "schema_version",
+        "plan_id",
+        "plan",
+        "expansion_status",
+        "queries"
+      ],
+      "additionalProperties": false
+    },
+    "QueryExpansion": {
+      "type": "object",
+      "properties": {
+        "suggestions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "family": {
+                "type": "string",
+                "enum": [
+                  "direct",
+                  "pricing",
+                  "indirect",
+                  "market",
+                  "demand",
+                  "category"
+                ]
+              },
+              "intent": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "anchor_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "minItems": 1,
+                "maxItems": 3,
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "family",
+              "intent",
+              "anchor_ids"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0,
+          "maxItems": 12
+        }
+      },
+      "required": [
+        "suggestions"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

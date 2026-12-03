@@ -1,0 +1,40 @@
+{
+  "name": "tombola",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "research:setup": "npm --prefix research ci",
+    "research:typecheck": "npm --prefix research run typecheck",
+    "research:test": "npm --prefix research test",
+    "smoke:research": "node scripts/smoke-research-integration.mjs",
+    "qwen:keenable": "node scripts/qwen-keenable-input.mjs",
+    "dev:demo": "TOMBOLA_RESEARCH_MODE=demo OPERATE_MODE=demo node scripts/dev-integration.mjs",
+    "dev:live": "TOMBOLA_RESEARCH_MODE=auto OPERATE_MODE=auto node scripts/dev-integration.mjs",
+    "sync:lanes": "node scripts/sync-lanes.mjs",
+    "smoke:block-c": "node scripts/smoke-block-c.mjs",
+    "operate": "npm --prefix research run operate",
+    "smoke:operate": "node scripts/smoke-operate-integration.mjs",
+    "test": "node --test tests/*.test.ts",
+    "test:research-planner": "node --test lib/research/*.test.mjs",
+    "test:qa": "node --test qa/harness.test.mjs",
+    "dev:demo:build": "TOMBOLA_RESEARCH_MODE=demo TOMBOLA_RESEARCH_DEMO_RESULT=research/examples/superseded/shiftswap-round2-build.json OPERATE_MODE=demo node scripts/dev-integration.mjs",
+    "smoke:az:build": "node scripts/smoke-a-to-z-build.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.16.0",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "~5.9.3"
+  }
+}

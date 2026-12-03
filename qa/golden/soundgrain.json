@@ -1,0 +1,93 @@
+{
+  "id": "soundgrain",
+  "facts": [
+    {
+      "field": "name",
+      "any": [
+        "Soundgrain"
+      ],
+      "page": "/",
+      "quote": "Soundgrain"
+    },
+    {
+      "field": "solution",
+      "any": [
+        "tag",
+        "tags",
+        "tagging",
+        "labels"
+      ],
+      "page": "/",
+      "quote": "AI tags audio clips"
+    },
+    {
+      "field": "target_customer.segment",
+      "any": [
+        "developers"
+      ],
+      "page": "/",
+      "quote": "for developers"
+    },
+    {
+      "field": "business_model",
+      "any": [
+        "usage",
+        "metered"
+      ],
+      "page": "/",
+      "quote": "Usage-based billing"
+    },
+    {
+      "field": "pricing_signal",
+      "any": [
+        "0.06"
+      ],
+      "page": "/",
+      "quote": "USD 0.06 per minute"
+    },
+    {
+      "field": "pricing_signal",
+      "any": [
+        "minute"
+      ],
+      "page": "/",
+      "quote": "per minute of audio"
+    },
+    {
+      "field": "pricing_signal",
+      "any": [
+        "USD",
+        "$"
+      ],
+      "quote": "USD 0.06 per minute",
+      "page": "/"
+    }
+  ],
+  "unknown": [
+    "problem",
+    "current_alternative",
+    "stage",
+    "unit_costs",
+    "market_size_expectation",
+    "competitor_hypotheses",
+    "revenue_goal",
+    "funding_status",
+    "traction_signal"
+  ],
+  "missing_required": [
+    "problem",
+    "current_alternative",
+    "stage",
+    "unit_costs",
+    "market_size_expectation",
+    "competitor_hypotheses",
+    "revenue_goal"
+  ],
+  "uncertain_required": [],
+  "forbidden": {
+    "unit_costs": [
+      "0.06"
+    ]
+  },
+  "review": "Check whether paraphrased facts and question wording preserve the meaning of the source."
+}

@@ -1,0 +1,64 @@
+{
+  "suggestions": [
+    {
+      "family": "direct",
+      "intent": "comparable providers",
+      "anchor_ids": ["solution", "candidate_0"]
+    },
+    {
+      "family": "direct",
+      "intent": "comparable providers",
+      "anchor_ids": ["solution", "candidate_1"]
+    },
+    {
+      "family": "pricing",
+      "intent": "plans and fees",
+      "anchor_ids": ["current_alternative", "geo_0"]
+    },
+    {
+      "family": "pricing",
+      "intent": "cost per unit",
+      "anchor_ids": ["problem", "geo_1"]
+    },
+    {
+      "family": "indirect",
+      "intent": "alternative workflows",
+      "anchor_ids": ["one_liner", "geo_2"]
+    },
+    {
+      "family": "indirect",
+      "intent": "substitutes and workarounds",
+      "anchor_ids": ["current_alternative", "audience"]
+    },
+    {
+      "family": "market",
+      "intent": "industry statistics market value",
+      "anchor_ids": ["audience", "geo_0"]
+    },
+    {
+      "family": "demand",
+      "intent": "buyer willingness to pay survey",
+      "anchor_ids": ["problem", "audience"]
+    },
+    {
+      "family": "category",
+      "intent": "industry terminology",
+      "anchor_ids": ["one_liner"]
+    },
+    {
+      "family": "category",
+      "intent": "buyer guide categories",
+      "anchor_ids": ["solution"]
+    },
+    {
+      "family": "direct",
+      "intent": "vendors for the same problem",
+      "anchor_ids": ["problem", "candidate_0", "candidate_1"]
+    },
+    {
+      "family": "pricing",
+      "intent": "official pricing",
+      "anchor_ids": ["current_alternative", "geo_2"]
+    }
+  ]
+}

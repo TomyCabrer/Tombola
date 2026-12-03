@@ -1,0 +1,167 @@
+{
+  "schema_version": "idea-profile/v1",
+  "id": "ai-devtool",
+  "status": "confirmed",
+  "website_url": null,
+  "fields": {
+    "name": {
+      "status": "known",
+      "value": "Meter Quill",
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-name",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T10:00:00Z"
+        }
+      ]
+    },
+    "solution": {
+      "status": "known",
+      "value": "LLM inference cost monitoring SDK",
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-solution",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T10:00:00Z"
+        }
+      ]
+    },
+    "problem": {
+      "status": "known",
+      "value": "unattributed model inference costs",
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-problem",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T10:00:00Z"
+        }
+      ]
+    },
+    "current_alternative": {
+      "status": "known",
+      "value": "manual token usage logs",
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-current_alternative",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T10:00:00Z"
+        }
+      ]
+    },
+    "business_model": {
+      "status": "known",
+      "value": "usage-based subscription",
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-business_model",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T10:00:00Z"
+        }
+      ]
+    },
+    "one_liner": {
+      "status": "unknown",
+      "value": null,
+      "provenance": []
+    },
+    "pricing_signal": {
+      "status": "unknown",
+      "value": null,
+      "provenance": []
+    },
+    "stage": {
+      "status": "known",
+      "value": "prototype",
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-stage",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T10:00:00Z"
+        }
+      ]
+    },
+    "unit_costs": {
+      "status": "unknown",
+      "value": [],
+      "provenance": []
+    },
+    "market_size_expectation": {
+      "status": "unknown",
+      "value": null,
+      "provenance": []
+    },
+    "competitor_hypotheses": {
+      "status": "unknown",
+      "value": [],
+      "provenance": []
+    },
+    "revenue_goal": {
+      "status": "unknown",
+      "value": null,
+      "provenance": []
+    },
+    "funding_status": {
+      "status": "unknown",
+      "value": null,
+      "provenance": []
+    },
+    "traction_signal": {
+      "status": "unknown",
+      "value": null,
+      "provenance": []
+    },
+    "differentiation": {
+      "status": "unknown",
+      "value": null,
+      "provenance": []
+    },
+    "target_customer": {
+      "status": "known",
+      "value": {
+        "description": "AI application developers",
+        "geography": [],
+        "segment": "developers"
+      },
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-target_customer",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T10:00:00Z"
+        }
+      ]
+    }
+  },
+  "unknowns": [
+    "one_liner",
+    "pricing_signal",
+    "unit_costs",
+    "market_size_expectation",
+    "competitor_hypotheses",
+    "revenue_goal",
+    "funding_status",
+    "traction_signal",
+    "differentiation"
+  ],
+  "confirmation": {
+    "confirmed_by_user": true,
+    "confirmed_at": "2026-12-03T10:00:00Z",
+    "playback": "LLM inference cost monitoring SDK for AI application developers.",
+    "corrections": []
+  },
+  "created_at": "2026-12-03T10:00:00Z",
+  "updated_at": "2026-12-03T10:00:00Z"
+}

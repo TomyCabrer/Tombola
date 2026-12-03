@@ -1,0 +1,44 @@
+/*
+ * Design tokens.
+ *
+ * One language for the hero and the copilot: near-black, white type,
+ * hairline rules, sharp corners, and violet only as a signal (the copilot
+ * is working, or asking about something). Host Grotesk for text, IBM Plex
+ * Mono for labels and numbers. Hero tokens mirror
+ * components/hero/engine/config.ts, which is the source of truth for the
+ * canvas; these exist so DOM pieces of the hero can match it.
+ */
+:root {
+  color-scheme: dark;
+
+  /* product UI */
+  --bg: #0b0b0f;
+  --bg-side: #09090c;
+  --panel: #111116;
+  --panel-2: #16161c;
+  --hover: #1a1a21;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --text: #ededf0;
+  --text-2: #9a9aa6;
+  --text-3: #5d5d69;
+  --accent: #ffffff;
+  --accent-ink: #0b0b0f;
+  --signal: #a796f2;
+  --signal-deep: #7c63e6;
+  --signal-soft: rgba(167, 150, 242, 0.12);
+  --bad: #f07a7a;
+  --radius: 4px;
+
+  --mono: var(--font-mono), "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --sans: var(--font-sans), "Host Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* hero — glyph field (greys with a few violet pops) */
+  --hero-bg: #0b0b0f;
+  --hero-charcoal: #24242c;
+  --hero-graphite: #4f4f5c;
+  --hero-ash: #8e8e9c;
+  --hero-silver: #c6c6d0;
+  --hero-violet: #7c63e6;
+  --hero-lilac: #a796f2;
+}

@@ -1,0 +1,10 @@
+{
+  "generated_at": "2026-12-03T08:25:41.506Z",
+  "provider": "lmstudio",
+  "model": "qwen3.5-9b-mlx",
+  "profile": "research/fixtures/idea-profile-v1.json",
+  "expansion_status": "validated",
+  "qwen_error": null,
+  "query_count": 9,
+  "llm_expansion_queries": 3
+}

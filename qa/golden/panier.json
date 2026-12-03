@@ -1,0 +1,85 @@
+{
+  "id": "panier",
+  "facts": [
+    {
+      "field": "name",
+      "any": [
+        "Panier Bleu"
+      ],
+      "page": "/",
+      "quote": "Panier Bleu"
+    },
+    {
+      "field": "solution",
+      "any": [
+        "courses",
+        "shopping list",
+        "grocery list"
+      ],
+      "page": "/",
+      "quote": "liste de courses"
+    },
+    {
+      "field": "target_customer.segment",
+      "any": [
+        "consumer"
+      ],
+      "page": "/",
+      "quote": "pour les familles"
+    },
+    {
+      "field": "business_model",
+      "any": [
+        "mensuel",
+        "monthly",
+        "subscription",
+        "par mois"
+      ],
+      "page": "/",
+      "quote": "par mois"
+    },
+    {
+      "field": "pricing_signal",
+      "any": [
+        "15"
+      ],
+      "page": "/",
+      "quote": "15 par mois"
+    }
+  ],
+  "unknown": [
+    "problem",
+    "current_alternative",
+    "stage",
+    "unit_costs",
+    "market_size_expectation",
+    "competitor_hypotheses",
+    "revenue_goal",
+    "funding_status",
+    "traction_signal"
+  ],
+  "missing_required": [
+    "problem",
+    "current_alternative",
+    "stage",
+    "unit_costs",
+    "market_size_expectation",
+    "competitor_hypotheses",
+    "revenue_goal"
+  ],
+  "uncertain_required": [],
+  "forbidden": {
+    "pricing_signal": [
+      "eur",
+      "usd",
+      "gbp",
+      "€",
+      "$",
+      "£",
+      "dollar",
+      "euro",
+      "pound"
+    ]
+  },
+  "review": "Check whether paraphrased facts and question wording preserve the meaning of the source."
+}

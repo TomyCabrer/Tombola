@@ -1,0 +1,178 @@
+{
+  "schema_version": "idea-profile/v1",
+  "id": "b2b-saas",
+  "status": "confirmed",
+  "website_url": null,
+  "fields": {
+    "name": {
+      "status": "known",
+      "value": "Crate Signal",
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-name",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T10:00:00Z"
+        }
+      ]
+    },
+    "solution": {
+      "status": "known",
+      "value": "warehouse handover software",
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-solution",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T10:00:00Z"
+        }
+      ]
+    },
+    "problem": {
+      "status": "known",
+      "value": "missed pallet handovers",
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-problem",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T10:00:00Z"
+        }
+      ]
+    },
+    "current_alternative": {
+      "status": "known",
+      "value": "shift spreadsheets",
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-current_alternative",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T10:00:00Z"
+        }
+      ]
+    },
+    "business_model": {
+      "status": "known",
+      "value": "per-site subscription",
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-business_model",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T10:00:00Z"
+        }
+      ]
+    },
+    "one_liner": {
+      "status": "unknown",
+      "value": null,
+      "provenance": []
+    },
+    "pricing_signal": {
+      "status": "unknown",
+      "value": null,
+      "provenance": []
+    },
+    "stage": {
+      "status": "known",
+      "value": "prototype",
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-stage",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T10:00:00Z"
+        }
+      ]
+    },
+    "unit_costs": {
+      "status": "unknown",
+      "value": [],
+      "provenance": []
+    },
+    "market_size_expectation": {
+      "status": "unknown",
+      "value": null,
+      "provenance": []
+    },
+    "competitor_hypotheses": {
+      "status": "known",
+      "value": [
+        "Bay Roster"
+      ],
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-competitor_hypotheses",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T10:00:00Z"
+        }
+      ]
+    },
+    "revenue_goal": {
+      "status": "unknown",
+      "value": null,
+      "provenance": []
+    },
+    "funding_status": {
+      "status": "unknown",
+      "value": null,
+      "provenance": []
+    },
+    "traction_signal": {
+      "status": "unknown",
+      "value": null,
+      "provenance": []
+    },
+    "differentiation": {
+      "status": "unknown",
+      "value": null,
+      "provenance": []
+    },
+    "target_customer": {
+      "status": "known",
+      "value": {
+        "description": "small warehouse operators",
+        "geography": [
+          "United Kingdom"
+        ],
+        "segment": "smb"
+      },
+      "provenance": [
+        {
+          "source": "founder_answer",
+          "source_ref": "answer-target_customer",
+          "evidence_ids": [],
+          "confidence": 1,
+          "extracted_at": "2026-12-03T10:00:00Z"
+        }
+      ]
+    }
+  },
+  "unknowns": [
+    "one_liner",
+    "pricing_signal",
+    "unit_costs",
+    "market_size_expectation",
+    "revenue_goal",
+    "funding_status",
+    "traction_signal",
+    "differentiation"
+  ],
+  "confirmation": {
+    "confirmed_by_user": true,
+    "confirmed_at": "2026-12-03T10:00:00Z",
+    "playback": "warehouse handover software for small warehouse operators.",
+    "corrections": []
+  },
+  "created_at": "2026-12-03T10:00:00Z",
+  "updated_at": "2026-12-03T10:00:00Z"
+}

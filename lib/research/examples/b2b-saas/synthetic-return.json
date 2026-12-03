@@ -1,0 +1,333 @@
+{
+  "schema_version": "keenable-return/v1",
+  "plan_id": "b34984208bd8dd4f",
+  "bundle_sha256": "bd46c9da6ffe9d895d7c38407ef08e47b2944f1180a2a72ed963970b4b72bc6d",
+  "searches": [
+    {
+      "query_id": "q01",
+      "family": "direct",
+      "query": "warehouse handover software small warehouse operators competing products",
+      "result_urls": [
+        "https://bay-roster.test/",
+        "https://pallet-page.test/",
+        "https://dock-note.test/",
+        "https://relay-shelf.test/"
+      ]
+    },
+    {
+      "query_id": "q02",
+      "family": "pricing",
+      "query": "Bay Roster official pricing",
+      "result_urls": [
+        "https://bay-roster.test/pricing",
+        "https://pallet-page.test/pricing",
+        "https://dock-note.test/pricing"
+      ]
+    },
+    {
+      "query_id": "q03",
+      "family": "indirect",
+      "query": "missed pallet handovers shift spreadsheets alternative workflows",
+      "result_urls": [
+        "https://quay-cards.test/"
+      ]
+    },
+    {
+      "query_id": "q04",
+      "family": "market",
+      "query": "warehouse handover software United Kingdom market size methodology",
+      "result_urls": [
+        "https://yard-census.test/study"
+      ]
+    },
+    {
+      "query_id": "q05",
+      "family": "demand",
+      "query": "missed pallet handovers small warehouse operators customer spending case study",
+      "result_urls": [
+        "https://blue-depot.test/accounts"
+      ]
+    },
+    {
+      "query_id": "q06",
+      "family": "category",
+      "query": "warehouse handover software small warehouse operators category terminology",
+      "result_urls": [
+        "https://yard-review.test/guide",
+        "https://depot-reader.test/guide"
+      ]
+    }
+  ],
+  "fetches": [
+    {
+      "query_id": "q01",
+      "url": "https://bay-roster.test/",
+      "status": "ok",
+      "text": "Bay Roster provides warehouse shift handovers for small operators.",
+      "publisher": "Bay Roster",
+      "accessed_at": "2026-12-03T11:00:00Z"
+    },
+    {
+      "query_id": "q01",
+      "url": "https://pallet-page.test/",
+      "status": "ok",
+      "text": "Pallet Page provides warehouse shift handovers for small operators.",
+      "publisher": "Pallet Page",
+      "accessed_at": "2026-12-03T11:00:00Z"
+    },
+    {
+      "query_id": "q01",
+      "url": "https://dock-note.test/",
+      "status": "ok",
+      "text": "Dock Note provides warehouse shift handovers for small operators.",
+      "publisher": "Dock Note",
+      "accessed_at": "2026-12-03T11:00:00Z"
+    },
+    {
+      "query_id": "q01",
+      "url": "https://relay-shelf.test/",
+      "status": "ok",
+      "text": "Relay Shelf provides warehouse shift handovers for small operators.",
+      "publisher": "Relay Shelf",
+      "accessed_at": "2026-12-03T11:00:00Z"
+    },
+    {
+      "query_id": "q02",
+      "url": "https://bay-roster.test/pricing",
+      "status": "ok",
+      "text": "Bay Roster Starter costs GBP 24 per warehouse per month.",
+      "publisher": "Bay Roster",
+      "accessed_at": "2026-12-03T11:00:00Z"
+    },
+    {
+      "query_id": "q02",
+      "url": "https://pallet-page.test/pricing",
+      "status": "ok",
+      "text": "Pallet Page Starter costs GBP 35 per warehouse per month.",
+      "publisher": "Pallet Page",
+      "accessed_at": "2026-12-03T11:00:00Z"
+    },
+    {
+      "query_id": "q02",
+      "url": "https://dock-note.test/pricing",
+      "status": "ok",
+      "text": "Dock Note Starter costs GBP 18 per warehouse per month.",
+      "publisher": "Dock Note",
+      "accessed_at": "2026-12-03T11:00:00Z"
+    },
+    {
+      "query_id": "q03",
+      "url": "https://quay-cards.test/",
+      "status": "ok",
+      "text": "Quay Cards sells shift cards. Warehouse teams use paper handovers between shifts.",
+      "publisher": "Quay Cards",
+      "accessed_at": "2026-12-03T11:00:00Z"
+    },
+    {
+      "query_id": "q04",
+      "url": "https://yard-census.test/study",
+      "status": "ok",
+      "text": "The Yard Census measured TAM for warehouse handover software in the United Kingdom for 2025 at GBP 12 million using a buyer census.",
+      "publisher": "Yard Census",
+      "accessed_at": "2026-12-03T11:00:00Z"
+    },
+    {
+      "query_id": "q05",
+      "url": "https://blue-depot.test/accounts",
+      "status": "ok",
+      "text": "Blue Depot paid for warehouse shift handover software last year.",
+      "publisher": "Blue Depot",
+      "accessed_at": "2026-12-03T11:00:00Z"
+    },
+    {
+      "query_id": "q06",
+      "url": "https://yard-review.test/guide",
+      "status": "ok",
+      "text": "Our catalogue calls these tools warehouse handover software.",
+      "publisher": "Yard Review",
+      "accessed_at": "2026-12-03T11:00:00Z"
+    },
+    {
+      "query_id": "q06",
+      "url": "https://depot-reader.test/guide",
+      "status": "ok",
+      "text": "Small operators describe shift tracking tools as warehouse handover software.",
+      "publisher": "Depot Reader",
+      "accessed_at": "2026-12-03T11:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "id": "o01",
+      "query_id": "q01",
+      "family": "direct",
+      "status": "verified",
+      "source_url": "https://bay-roster.test/",
+      "excerpt": "Bay Roster provides warehouse shift handovers for small operators.",
+      "data": {
+        "vendor": "Bay Roster",
+        "vendor_url": "https://bay-roster.test/",
+        "positioning": "warehouse shift handovers for small operators"
+      }
+    },
+    {
+      "id": "o02",
+      "query_id": "q01",
+      "family": "direct",
+      "status": "verified",
+      "source_url": "https://pallet-page.test/",
+      "excerpt": "Pallet Page provides warehouse shift handovers for small operators.",
+      "data": {
+        "vendor": "Pallet Page",
+        "vendor_url": "https://pallet-page.test/",
+        "positioning": "warehouse shift handovers for small operators"
+      }
+    },
+    {
+      "id": "o03",
+      "query_id": "q01",
+      "family": "direct",
+      "status": "verified",
+      "source_url": "https://dock-note.test/",
+      "excerpt": "Dock Note provides warehouse shift handovers for small operators.",
+      "data": {
+        "vendor": "Dock Note",
+        "vendor_url": "https://dock-note.test/",
+        "positioning": "warehouse shift handovers for small operators"
+      }
+    },
+    {
+      "id": "o04",
+      "query_id": "q01",
+      "family": "direct",
+      "status": "verified",
+      "source_url": "https://relay-shelf.test/",
+      "excerpt": "Relay Shelf provides warehouse shift handovers for small operators.",
+      "data": {
+        "vendor": "Relay Shelf",
+        "vendor_url": "https://relay-shelf.test/",
+        "positioning": "warehouse shift handovers for small operators"
+      }
+    },
+    {
+      "id": "o05",
+      "query_id": "q02",
+      "family": "pricing",
+      "status": "verified",
+      "source_url": "https://bay-roster.test/pricing",
+      "excerpt": "Bay Roster Starter costs GBP 24 per warehouse per month.",
+      "data": {
+        "vendor": "Bay Roster",
+        "vendor_url": "https://bay-roster.test/",
+        "tier": "Starter",
+        "amount": 24,
+        "currency": "GBP",
+        "unit": "warehouse",
+        "period": "month"
+      }
+    },
+    {
+      "id": "o06",
+      "query_id": "q02",
+      "family": "pricing",
+      "status": "verified",
+      "source_url": "https://pallet-page.test/pricing",
+      "excerpt": "Pallet Page Starter costs GBP 35 per warehouse per month.",
+      "data": {
+        "vendor": "Pallet Page",
+        "vendor_url": "https://pallet-page.test/",
+        "tier": "Starter",
+        "amount": 35,
+        "currency": "GBP",
+        "unit": "warehouse",
+        "period": "month"
+      }
+    },
+    {
+      "id": "o07",
+      "query_id": "q02",
+      "family": "pricing",
+      "status": "verified",
+      "source_url": "https://dock-note.test/pricing",
+      "excerpt": "Dock Note Starter costs GBP 18 per warehouse per month.",
+      "data": {
+        "vendor": "Dock Note",
+        "vendor_url": "https://dock-note.test/",
+        "tier": "Starter",
+        "amount": 18,
+        "currency": "GBP",
+        "unit": "warehouse",
+        "period": "month"
+      }
+    },
+    {
+      "id": "o08",
+      "query_id": "q03",
+      "family": "indirect",
+      "status": "verified",
+      "source_url": "https://quay-cards.test/",
+      "excerpt": "Quay Cards sells shift cards. Warehouse teams use paper handovers between shifts.",
+      "data": {
+        "vendor": "Quay Cards",
+        "vendor_url": "https://quay-cards.test/",
+        "substitute": "shift cards",
+        "workflow": "paper handovers between shifts"
+      }
+    },
+    {
+      "id": "o09",
+      "query_id": "q04",
+      "family": "market",
+      "status": "verified",
+      "source_url": "https://yard-census.test/study",
+      "excerpt": "The Yard Census measured TAM for warehouse handover software in the United Kingdom for 2025 at GBP 12 million using a buyer census.",
+      "data": {
+        "study": "Yard Census",
+        "metric": "TAM",
+        "value": 12,
+        "unit": "million",
+        "currency": "GBP",
+        "year": 2025,
+        "geography": "United Kingdom",
+        "category": "warehouse handover software",
+        "methodology": "buyer census",
+        "scope": "matched",
+        "original": true
+      }
+    },
+    {
+      "id": "o10",
+      "query_id": "q05",
+      "family": "demand",
+      "status": "verified",
+      "source_url": "https://blue-depot.test/accounts",
+      "excerpt": "Blue Depot paid for warehouse shift handover software last year.",
+      "data": {
+        "buyer_or_study": "Blue Depot",
+        "basis": "transaction"
+      }
+    },
+    {
+      "id": "o11",
+      "query_id": "q06",
+      "family": "category",
+      "status": "verified",
+      "source_url": "https://yard-review.test/guide",
+      "excerpt": "Our catalogue calls these tools warehouse handover software.",
+      "data": {
+        "term": "warehouse handover software"
+      }
+    },
+    {
+      "id": "o12",
+      "query_id": "q06",
+      "family": "category",
+      "status": "verified",
+      "source_url": "https://depot-reader.test/guide",
+      "excerpt": "Small operators describe shift tracking tools as warehouse handover software.",
+      "data": {
+        "term": "warehouse handover software"
+      }
+    }
+  ]
+}

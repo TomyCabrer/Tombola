@@ -1,0 +1,2074 @@
+{
+  "label": "Backend replay · fixture transport · LLM disabled",
+  "passed": 7,
+  "total": 17,
+  "omitted": [],
+  "metrics": {
+    "schema": {
+      "passed": 296,
+      "total": 296
+    },
+    "evidence": {
+      "passed": 17,
+      "total": 17
+    },
+    "fact": {
+      "passed": 18,
+      "total": 53
+    },
+    "source": {
+      "passed": 20,
+      "total": 55
+    },
+    "unknown": {
+      "passed": 110,
+      "total": 111
+    },
+    "hallucination": {
+      "passed": 111,
+      "total": 112
+    },
+    "gapRecall": {
+      "passed": 81,
+      "total": 81
+    },
+    "gapPrecision": {
+      "passed": 81,
+      "total": 110
+    },
+    "duplicates": {
+      "passed": 88,
+      "total": 88
+    },
+    "targeting": {
+      "passed": 59,
+      "total": 88
+    },
+    "questions": {
+      "passed": 11,
+      "total": 11
+    },
+    "playback": {
+      "passed": 11,
+      "total": 11
+    },
+    "confirmation": {
+      "passed": 14,
+      "total": 14
+    },
+    "precedence": {
+      "passed": 3,
+      "total": 3
+    },
+    "transport": {
+      "passed": 18,
+      "total": 18
+    }
+  },
+  "results": [
+    {
+      "fixture": "dockslip",
+      "passed": false,
+      "checks": 150,
+      "failures": [
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "solution",
+          "expected": [
+            "handover reminders",
+            "handoff reminders"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "solution",
+          "expected": {
+            "page": "/",
+            "quote": "sends handover reminders"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "problem",
+          "expected": [
+            "unassigned",
+            "missed handovers"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "problem",
+          "expected": {
+            "page": "/",
+            "quote": "pallets unassigned"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "target_customer.segment",
+          "expected": [
+            "smb"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "current_alternative",
+          "expected": [
+            "spreadsheet"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "current_alternative",
+          "expected": {
+            "page": "/",
+            "quote": "shift spreadsheet"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "business_model",
+          "expected": [
+            "subscription",
+            "monthly"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "business_model",
+          "expected": {
+            "page": "/",
+            "quote": "monthly subscription"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "pricing_signal",
+          "expected": [
+            "24"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "pricing_signal",
+          "expected": {
+            "page": "/",
+            "quote": "EUR 24 per warehouse"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "pricing_signal",
+          "expected": [
+            "EUR",
+            "€"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "pricing_signal",
+          "expected": {
+            "page": "/",
+            "quote": "EUR 24 per warehouse"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "pricing_signal",
+          "expected": [
+            "warehouse"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "pricing_signal",
+          "expected": {
+            "page": "/",
+            "quote": "EUR 24 per warehouse"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "problem",
+          "expected": [
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal"
+          ],
+          "actual": "missing_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "solution",
+          "expected": [
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal"
+          ],
+          "actual": "missing_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "current_alternative",
+          "expected": [
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal"
+          ],
+          "actual": "missing_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "business_model",
+          "expected": [
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal"
+          ],
+          "actual": "missing_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "target_customer",
+          "expected": [],
+          "actual": "uncertain_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[0]",
+          "expected": [
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "problem",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[1]",
+          "expected": [
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "solution",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[2]",
+          "expected": [
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "target_customer",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[3]",
+          "expected": [
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "current_alternative",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[4]",
+          "expected": [
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "business_model",
+          "pass": false,
+          "method": "deterministic"
+        }
+      ],
+      "review": [
+        "Check whether paraphrased facts and question wording preserve the meaning of the source.",
+        "Review paraphrased duplicate questions and evidence entailment."
+      ]
+    },
+    {
+      "fixture": "tracekiln",
+      "passed": false,
+      "checks": 87,
+      "failures": [
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "solution",
+          "expected": [
+            "build logs"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "solution",
+          "expected": {
+            "page": "/",
+            "quote": "replays build logs locally"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "problem",
+          "expected": [
+            "flaky",
+            "intermittent"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "problem",
+          "expected": {
+            "page": "/",
+            "quote": "flaky builds"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "stage",
+          "expected": [
+            "prototype"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "stage",
+          "expected": {
+            "page": "/",
+            "quote": "Download the prototype"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "problem",
+          "expected": [
+            "current_alternative",
+            "business_model",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal"
+          ],
+          "actual": "missing_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "solution",
+          "expected": [
+            "current_alternative",
+            "business_model",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal"
+          ],
+          "actual": "missing_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "stage",
+          "expected": [
+            "current_alternative",
+            "business_model",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal"
+          ],
+          "actual": "missing_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "target_customer",
+          "expected": [],
+          "actual": "uncertain_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[0]",
+          "expected": [
+            "current_alternative",
+            "business_model",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "pricing_signal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "problem",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[1]",
+          "expected": [
+            "current_alternative",
+            "business_model",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "pricing_signal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "solution",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[2]",
+          "expected": [
+            "current_alternative",
+            "business_model",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "pricing_signal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "target_customer",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[5]",
+          "expected": [
+            "current_alternative",
+            "business_model",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "pricing_signal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "stage",
+          "pass": false,
+          "method": "deterministic"
+        }
+      ],
+      "review": [
+        "Check whether paraphrased facts and question wording preserve the meaning of the source.",
+        "Review paraphrased duplicate questions and evidence entailment."
+      ]
+    },
+    {
+      "fixture": "mendfolio",
+      "passed": false,
+      "checks": 90,
+      "failures": [
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "target_customer.segment",
+          "expected": [
+            "consumer"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "target_customer.segment",
+          "expected": {
+            "page": "/",
+            "quote": "for households"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "solution",
+          "expected": [
+            "diary"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "solution",
+          "expected": {
+            "page": "/",
+            "quote": "printed repair diary"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "problem",
+          "expected": [
+            "old fixes",
+            "past repairs"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "problem",
+          "expected": {
+            "page": "/",
+            "quote": "find old fixes again"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "business_model",
+          "expected": [
+            "one-time",
+            "one time",
+            "one-off",
+            "one_off"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "business_model",
+          "expected": {
+            "page": "/",
+            "quote": "One-time purchase"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "pricing_signal",
+          "expected": [
+            "12"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "pricing_signal",
+          "expected": {
+            "page": "/",
+            "quote": "EUR 12 per diary"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "pricing_signal",
+          "expected": [
+            "EUR",
+            "€"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "pricing_signal",
+          "expected": {
+            "page": "/",
+            "quote": "EUR 12 per diary"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "pricing_signal",
+          "expected": [
+            "diary"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "pricing_signal",
+          "expected": {
+            "page": "/",
+            "quote": "EUR 12 per diary"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "problem",
+          "expected": [
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal"
+          ],
+          "actual": "missing_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "solution",
+          "expected": [
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal"
+          ],
+          "actual": "missing_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "target_customer",
+          "expected": [
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal"
+          ],
+          "actual": "missing_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "business_model",
+          "expected": [
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal"
+          ],
+          "actual": "missing_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[0]",
+          "expected": [
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "problem",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[1]",
+          "expected": [
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "solution",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[2]",
+          "expected": [
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "target_customer",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[4]",
+          "expected": [
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "business_model",
+          "pass": false,
+          "method": "deterministic"
+        }
+      ],
+      "review": [
+        "Check whether paraphrased facts and question wording preserve the meaning of the source.",
+        "Review paraphrased duplicate questions and evidence entailment."
+      ]
+    },
+    {
+      "fixture": "soundgrain",
+      "passed": false,
+      "checks": 93,
+      "failures": [
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "solution",
+          "expected": [
+            "tag",
+            "tags",
+            "tagging",
+            "labels"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "solution",
+          "expected": {
+            "page": "/",
+            "quote": "AI tags audio clips"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "business_model",
+          "expected": [
+            "usage",
+            "metered"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "business_model",
+          "expected": {
+            "page": "/",
+            "quote": "Usage-based billing"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "solution",
+          "expected": [
+            "problem",
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal"
+          ],
+          "actual": "missing_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "business_model",
+          "expected": [
+            "problem",
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal"
+          ],
+          "actual": "missing_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "target_customer",
+          "expected": [],
+          "actual": "uncertain_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[1]",
+          "expected": [
+            "problem",
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "solution",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[2]",
+          "expected": [
+            "problem",
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "target_customer",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[4]",
+          "expected": [
+            "problem",
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "business_model",
+          "pass": false,
+          "method": "deterministic"
+        }
+      ],
+      "review": [
+        "Check whether paraphrased facts and question wording preserve the meaning of the source.",
+        "Review paraphrased duplicate questions and evidence entailment."
+      ]
+    },
+    {
+      "fixture": "foldstudio",
+      "passed": false,
+      "checks": 87,
+      "failures": [
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "target_customer.segment",
+          "expected": [
+            "smb"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "target_customer.segment",
+          "expected": {
+            "page": "/",
+            "quote": "small museums"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "solution",
+          "expected": [
+            "signage",
+            "wayfinding"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "solution",
+          "expected": {
+            "page": "/",
+            "quote": "design signage"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "problem",
+          "expected": [
+            "lost"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "problem",
+          "expected": {
+            "page": "/",
+            "quote": "Visitors get lost"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "business_model",
+          "expected": [
+            "fixed",
+            "project"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "business_model",
+          "expected": {
+            "page": "/",
+            "quote": "fixed-fee project"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "pricing_signal",
+          "expected": [
+            "custom quote",
+            "fixed"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "pricing_signal",
+          "expected": {
+            "page": "/",
+            "quote": "Request a custom quote"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "problem",
+          "expected": [
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal"
+          ],
+          "actual": "missing_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "solution",
+          "expected": [
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal"
+          ],
+          "actual": "missing_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "target_customer",
+          "expected": [
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal"
+          ],
+          "actual": "missing_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "business_model",
+          "expected": [
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal"
+          ],
+          "actual": "missing_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[0]",
+          "expected": [
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "problem",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[1]",
+          "expected": [
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "solution",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[2]",
+          "expected": [
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "target_customer",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[4]",
+          "expected": [
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "business_model",
+          "pass": false,
+          "method": "deterministic"
+        }
+      ],
+      "review": [
+        "Check whether paraphrased facts and question wording preserve the meaning of the source.",
+        "Review paraphrased duplicate questions and evidence entailment."
+      ]
+    },
+    {
+      "fixture": "waitlist",
+      "passed": false,
+      "checks": 92,
+      "failures": [
+        {
+          "metric": "unknown",
+          "area": "extraction",
+          "field": "name",
+          "expected": "explicit unknown and empty value",
+          "actual": "Opening soon",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "hallucination",
+          "area": "extraction",
+          "field": "name",
+          "expected": "empty",
+          "actual": "Opening soon",
+          "pass": false,
+          "method": "deterministic"
+        }
+      ],
+      "review": [
+        "Check whether paraphrased facts and question wording preserve the meaning of the source.",
+        "Review paraphrased duplicate questions and evidence entailment."
+      ]
+    },
+    {
+      "fixture": "shelftally",
+      "passed": false,
+      "checks": 92,
+      "failures": [
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "solution",
+          "expected": [
+            "stock",
+            "scan"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "solution",
+          "expected": {
+            "page": "/",
+            "quote": "scan each delivery"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "target_customer.segment",
+          "expected": [
+            "smb"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "target_customer.segment",
+          "expected": {
+            "page": "/",
+            "quote": "small shops"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "business_model",
+          "expected": [
+            "monthly",
+            "subscription"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "business_model",
+          "expected": {
+            "page": "/pricing",
+            "quote": "monthly subscriptions"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "solution",
+          "expected": [
+            "problem",
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal"
+          ],
+          "actual": "missing_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "target_customer",
+          "expected": [
+            "problem",
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal"
+          ],
+          "actual": "missing_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "business_model",
+          "expected": [
+            "problem",
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal"
+          ],
+          "actual": "missing_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[1]",
+          "expected": [
+            "problem",
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "solution",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[2]",
+          "expected": [
+            "problem",
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "target_customer",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[4]",
+          "expected": [
+            "problem",
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "business_model",
+          "pass": false,
+          "method": "deterministic"
+        }
+      ],
+      "review": [
+        "Check whether paraphrased facts and question wording preserve the meaning of the source.",
+        "Review paraphrased duplicate questions and evidence entailment."
+      ]
+    },
+    {
+      "fixture": "nextweave",
+      "passed": true,
+      "checks": 92,
+      "failures": [],
+      "review": [
+        "Check whether paraphrased facts and question wording preserve the meaning of the source.",
+        "Review paraphrased duplicate questions and evidence entailment."
+      ]
+    },
+    {
+      "fixture": "panier",
+      "passed": false,
+      "checks": 88,
+      "failures": [
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "solution",
+          "expected": [
+            "courses",
+            "shopping list",
+            "grocery list"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "solution",
+          "expected": {
+            "page": "/",
+            "quote": "liste de courses"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "target_customer.segment",
+          "expected": [
+            "consumer"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "target_customer.segment",
+          "expected": {
+            "page": "/",
+            "quote": "pour les familles"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "business_model",
+          "expected": [
+            "mensuel",
+            "monthly",
+            "subscription",
+            "par mois"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "business_model",
+          "expected": {
+            "page": "/",
+            "quote": "par mois"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "pricing_signal",
+          "expected": [
+            "15"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "pricing_signal",
+          "expected": {
+            "page": "/",
+            "quote": "15 par mois"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "solution",
+          "expected": [
+            "problem",
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal"
+          ],
+          "actual": "missing_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "target_customer",
+          "expected": [
+            "problem",
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal"
+          ],
+          "actual": "missing_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "business_model",
+          "expected": [
+            "problem",
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal"
+          ],
+          "actual": "missing_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[1]",
+          "expected": [
+            "problem",
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "solution",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[2]",
+          "expected": [
+            "problem",
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "target_customer",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[4]",
+          "expected": [
+            "problem",
+            "current_alternative",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "business_model",
+          "pass": false,
+          "method": "deterministic"
+        }
+      ],
+      "review": [
+        "Check whether paraphrased facts and question wording preserve the meaning of the source.",
+        "Review paraphrased duplicate questions and evidence entailment."
+      ]
+    },
+    {
+      "fixture": "loombay",
+      "passed": false,
+      "checks": 91,
+      "failures": [
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "solution",
+          "expected": [
+            "delivery requests"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "solution",
+          "expected": {
+            "page": "/",
+            "quote": "route delivery requests"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "target_customer",
+          "expected": {
+            "page": "/",
+            "quote": "exclusively for individual households"
+          },
+          "actual": [
+            "e005"
+          ],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "solution",
+          "expected": [
+            "problem",
+            "current_alternative",
+            "business_model",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal"
+          ],
+          "actual": "missing_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[1]",
+          "expected": [
+            "problem",
+            "current_alternative",
+            "business_model",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "pricing_signal",
+            "funding_status",
+            "traction_signal",
+            "target_customer"
+          ],
+          "actual": "solution",
+          "pass": false,
+          "method": "deterministic"
+        }
+      ],
+      "review": [
+        "Check whether paraphrased facts and question wording preserve the meaning of the source.",
+        "Review paraphrased duplicate questions and evidence entailment."
+      ]
+    },
+    {
+      "fixture": "longledger",
+      "passed": false,
+      "checks": 88,
+      "failures": [
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "solution",
+          "expected": [
+            "shipping notices"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "solution",
+          "expected": {
+            "page": "/",
+            "quote": "indexes shipping notices"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "fact",
+          "area": "extraction",
+          "field": "target_customer.segment",
+          "expected": [
+            "smb"
+          ],
+          "actual": null,
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "source",
+          "area": "provenance",
+          "field": "target_customer.segment",
+          "expected": {
+            "page": "/",
+            "quote": "small port operators"
+          },
+          "actual": [],
+          "pass": false,
+          "method": "lexical"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "solution",
+          "expected": [
+            "problem",
+            "current_alternative",
+            "business_model",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal"
+          ],
+          "actual": "missing_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "gapPrecision",
+          "area": "missingness",
+          "field": "target_customer",
+          "expected": [
+            "problem",
+            "current_alternative",
+            "business_model",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal"
+          ],
+          "actual": "missing_required",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[1]",
+          "expected": [
+            "problem",
+            "current_alternative",
+            "business_model",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "pricing_signal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "solution",
+          "pass": false,
+          "method": "deterministic"
+        },
+        {
+          "metric": "targeting",
+          "area": "interview",
+          "field": "questions[2]",
+          "expected": [
+            "problem",
+            "current_alternative",
+            "business_model",
+            "stage",
+            "unit_costs",
+            "market_size_expectation",
+            "competitor_hypotheses",
+            "revenue_goal",
+            "pricing_signal",
+            "funding_status",
+            "traction_signal"
+          ],
+          "actual": "target_customer",
+          "pass": false,
+          "method": "deterministic"
+        }
+      ],
+      "review": [
+        "Check whether paraphrased facts and question wording preserve the meaning of the source.",
+        "Review paraphrased duplicate questions and evidence entailment."
+      ]
+    },
+    {
+      "fixture": "localhost",
+      "passed": true,
+      "checks": 3,
+      "failures": [],
+      "review": []
+    },
+    {
+      "fixture": "private",
+      "passed": true,
+      "checks": 3,
+      "failures": [],
+      "review": []
+    },
+    {
+      "fixture": "internal",
+      "passed": true,
+      "checks": 3,
+      "failures": [],
+      "review": []
+    },
+    {
+      "fixture": "invalid",
+      "passed": true,
+      "checks": 3,
+      "failures": [],
+      "review": []
+    },
+    {
+      "fixture": "unreachable",
+      "passed": true,
+      "checks": 3,
+      "failures": [],
+      "review": []
+    },
+    {
+      "fixture": "oversize",
+      "passed": true,
+      "checks": 3,
+      "failures": [],
+      "review": []
+    }
+  ]
+}

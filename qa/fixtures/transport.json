@@ -1,0 +1,38 @@
+[
+  {
+    "id": "localhost",
+    "input": "http://localhost/",
+    "outcome": "rejected",
+    "max_requests": 0
+  },
+  {
+    "id": "private",
+    "input": "http://10.0.0.1/",
+    "outcome": "rejected",
+    "max_requests": 0
+  },
+  {
+    "id": "internal",
+    "input": "http://intake.internal/",
+    "outcome": "rejected",
+    "max_requests": 0
+  },
+  {
+    "id": "invalid",
+    "input": "not a URL",
+    "outcome": "rejected",
+    "max_requests": 0
+  },
+  {
+    "id": "unreachable",
+    "input": "https://unavailable.test/",
+    "outcome": "unreachable",
+    "max_requests": 1
+  },
+  {
+    "id": "oversize",
+    "input": "https://oversize.test/",
+    "outcome": "size_limit",
+    "max_requests": 1
+  }
+]

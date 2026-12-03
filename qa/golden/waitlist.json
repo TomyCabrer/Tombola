@@ -1,0 +1,36 @@
+{
+  "id": "waitlist",
+  "facts": [],
+  "unknown": [
+    "problem",
+    "solution",
+    "target_customer",
+    "current_alternative",
+    "business_model",
+    "stage",
+    "unit_costs",
+    "market_size_expectation",
+    "competitor_hypotheses",
+    "revenue_goal",
+    "name",
+    "pricing_signal",
+    "one_liner",
+    "traction_signal",
+    "funding_status"
+  ],
+  "missing_required": [
+    "problem",
+    "solution",
+    "target_customer",
+    "current_alternative",
+    "business_model",
+    "stage",
+    "unit_costs",
+    "market_size_expectation",
+    "competitor_hypotheses",
+    "revenue_goal"
+  ],
+  "uncertain_required": [],
+  "forbidden": {},
+  "review": "Check whether paraphrased facts and question wording preserve the meaning of the source."
+}

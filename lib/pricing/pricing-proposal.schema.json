@@ -1,0 +1,598 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "enum": [
+        "pricing-proposal/v1"
+      ]
+    },
+    "status": {
+      "enum": [
+        "confident",
+        "exploratory",
+        "insufficient_evidence"
+      ]
+    },
+    "subject": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "stage": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "name",
+        "stage"
+      ],
+      "additionalProperties": false
+    },
+    "value_metric": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "per_location_month",
+            "per_seat_month",
+            "per_customer_month",
+            "per_usage",
+            "per_transaction",
+            "flat_monthly",
+            "unknown"
+          ]
+        },
+        "label": {
+          "type": "string"
+        },
+        "confidence": {
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ]
+        },
+        "rationale": {
+          "type": "string"
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "kind",
+        "label",
+        "confidence",
+        "rationale",
+        "evidence_refs"
+      ],
+      "additionalProperties": false
+    },
+    "economics": {
+      "type": "object",
+      "properties": {
+        "currency": {
+          "enum": [
+            "EUR",
+            "USD",
+            null
+          ]
+        },
+        "unit_cost_per_customer_month": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "target_margin": {
+          "type": "number",
+          "minimum": 0,
+          "exclusiveMaximum": 1
+        },
+        "net_price_floor": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "checkout_price_floor": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "customers_to_billing_units": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "checkout_floor_per_billing_unit": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "market_prices": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MarketPrices"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "market_price_basis": {
+          "enum": [
+            "sourced_scenario",
+            "assumed_scenario",
+            "legacy_comparable",
+            "unavailable"
+          ]
+        },
+        "price_scenarios_summary": {
+          "$ref": "#/$defs/Json"
+        },
+        "founder_price": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "suggested_price_from_research": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "market_context": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/Json"
+          }
+        },
+        "tax_rate": {
+          "type": "number",
+          "minimum": 0
+        },
+        "fee_rate": {
+          "type": "number",
+          "minimum": 0
+        },
+        "fixed_fee": {
+          "type": "number",
+          "minimum": 0
+        },
+        "price_basis": {
+          "enum": [
+            "checkout_total",
+            "net_revenue"
+          ]
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "currency",
+        "unit_cost_per_customer_month",
+        "target_margin",
+        "net_price_floor",
+        "checkout_price_floor",
+        "customers_to_billing_units",
+        "checkout_floor_per_billing_unit",
+        "market_prices",
+        "market_price_basis",
+        "price_scenarios_summary",
+        "founder_price",
+        "suggested_price_from_research",
+        "market_context",
+        "tax_rate",
+        "fee_rate",
+        "fixed_fee",
+        "price_basis",
+        "evidence_refs"
+      ],
+      "additionalProperties": false
+    },
+    "recommendation": {
+      "$ref": "#/$defs/Candidate"
+    },
+    "alternatives": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Candidate"
+      }
+    },
+    "tiers": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Tier"
+      }
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "missing_evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "questions_for_founder": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "validation_plan": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string"
+          },
+          "success_measure": {
+            "type": "string"
+          },
+          "evidence_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "action",
+          "success_measure",
+          "evidence_refs"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Evidence"
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "status",
+    "subject",
+    "value_metric",
+    "economics",
+    "recommendation",
+    "alternatives",
+    "tiers",
+    "assumptions",
+    "missing_evidence",
+    "questions_for_founder",
+    "validation_plan",
+    "evidence"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "Json": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "number"
+        },
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Json"
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/Json"
+          }
+        }
+      ]
+    },
+    "Evidence": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "input_path": {
+          "type": "string"
+        },
+        "source_url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "note": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "input_path",
+        "source_url",
+        "note"
+      ],
+      "additionalProperties": false
+    },
+    "MarketPrices": {
+      "type": "object",
+      "properties": {
+        "count": {
+          "type": "integer",
+          "minimum": 2
+        },
+        "min": {
+          "type": "number",
+          "minimum": 0
+        },
+        "median": {
+          "type": "number",
+          "minimum": 0
+        },
+        "max": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "count",
+        "min",
+        "median",
+        "max"
+      ],
+      "additionalProperties": false
+    },
+    "Candidate": {
+      "type": "object",
+      "properties": {
+        "strategy": {
+          "enum": [
+            "penetration",
+            "market_match",
+            "premium",
+            "cost_plus",
+            "usage_based",
+            "test_pricing",
+            "insufficient_evidence"
+          ]
+        },
+        "price": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "currency": {
+          "enum": [
+            "EUR",
+            "USD",
+            null
+          ]
+        },
+        "billing_period": {
+          "enum": [
+            "monthly",
+            "yearly",
+            "one_time",
+            "usage",
+            null
+          ]
+        },
+        "buyer_facing": {
+          "type": "boolean"
+        },
+        "estimated_gross_margin_after_costs": {
+          "anyOf": [
+            {
+              "type": "number",
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "rule_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "strategy",
+        "price",
+        "currency",
+        "billing_period",
+        "buyer_facing",
+        "estimated_gross_margin_after_costs",
+        "rule_ids",
+        "reasons",
+        "warnings",
+        "evidence_refs"
+      ],
+      "additionalProperties": false
+    },
+    "Tier": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "price": {
+          "type": "number",
+          "minimum": 0
+        },
+        "currency": {
+          "enum": [
+            "EUR",
+            "USD"
+          ]
+        },
+        "billing_period": {
+          "enum": [
+            "monthly",
+            "yearly"
+          ]
+        },
+        "value_metric": {
+          "enum": [
+            "per_location_month",
+            "per_seat_month",
+            "per_customer_month",
+            "per_usage",
+            "per_transaction",
+            "flat_monthly",
+            "unknown"
+          ]
+        },
+        "description": {
+          "type": "string"
+        },
+        "features": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "is_featured": {
+          "type": "boolean"
+        },
+        "estimated_gross_margin_after_costs": {
+          "anyOf": [
+            {
+              "type": "number",
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "name",
+        "price",
+        "currency",
+        "billing_period",
+        "value_metric",
+        "description",
+        "features",
+        "is_featured",
+        "estimated_gross_margin_after_costs",
+        "evidence_refs"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

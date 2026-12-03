@@ -1,0 +1,89 @@
+{
+  "id": "shelftally",
+  "facts": [
+    {
+      "field": "name",
+      "any": [
+        "Shelftally"
+      ],
+      "page": "/",
+      "quote": "Shelftally"
+    },
+    {
+      "field": "solution",
+      "any": [
+        "stock",
+        "scan"
+      ],
+      "page": "/",
+      "quote": "scan each delivery"
+    },
+    {
+      "field": "target_customer.segment",
+      "any": [
+        "smb"
+      ],
+      "page": "/",
+      "quote": "small shops"
+    },
+    {
+      "field": "business_model",
+      "any": [
+        "monthly",
+        "subscription"
+      ],
+      "page": "/pricing",
+      "quote": "monthly subscriptions"
+    },
+    {
+      "field": "pricing_signal",
+      "any": [
+        "Starter EUR 9 per shop",
+        "Starter €9 per shop"
+      ],
+      "page": "/pricing",
+      "quote": "Starter EUR 9 per shop"
+    },
+    {
+      "field": "pricing_signal",
+      "any": [
+        "Plus EUR 29 per shop",
+        "Plus €29 per shop"
+      ],
+      "page": "/pricing",
+      "quote": "Plus EUR 29 per shop"
+    },
+    {
+      "field": "pricing_signal",
+      "any": [
+        "monthly",
+        "month"
+      ],
+      "page": "/pricing",
+      "quote": "monthly subscriptions"
+    }
+  ],
+  "unknown": [
+    "problem",
+    "current_alternative",
+    "stage",
+    "unit_costs",
+    "market_size_expectation",
+    "competitor_hypotheses",
+    "revenue_goal",
+    "funding_status",
+    "traction_signal"
+  ],
+  "missing_required": [
+    "problem",
+    "current_alternative",
+    "stage",
+    "unit_costs",
+    "market_size_expectation",
+    "competitor_hypotheses",
+    "revenue_goal"
+  ],
+  "uncertain_required": [],
+  "forbidden": {},
+  "review": "Check whether paraphrased facts and question wording preserve the meaning of the source."
+}

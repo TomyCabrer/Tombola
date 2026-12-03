@@ -1,0 +1,115 @@
+{
+  "id": "dockslip",
+  "facts": [
+    {
+      "field": "name",
+      "any": [
+        "Dockslip"
+      ],
+      "page": "/",
+      "quote": "Dockslip"
+    },
+    {
+      "field": "solution",
+      "any": [
+        "handover reminders",
+        "handoff reminders"
+      ],
+      "page": "/",
+      "quote": "sends handover reminders"
+    },
+    {
+      "field": "problem",
+      "any": [
+        "unassigned",
+        "missed handovers"
+      ],
+      "page": "/",
+      "quote": "pallets unassigned"
+    },
+    {
+      "field": "target_customer.segment",
+      "any": [
+        "smb"
+      ],
+      "page": "/",
+      "quote": "small warehouse teams"
+    },
+    {
+      "field": "current_alternative",
+      "any": [
+        "spreadsheet"
+      ],
+      "page": "/",
+      "quote": "shift spreadsheet"
+    },
+    {
+      "field": "business_model",
+      "any": [
+        "subscription",
+        "monthly"
+      ],
+      "page": "/",
+      "quote": "monthly subscription"
+    },
+    {
+      "field": "pricing_signal",
+      "any": [
+        "24"
+      ],
+      "page": "/",
+      "quote": "EUR 24 per warehouse"
+    },
+    {
+      "field": "pricing_signal",
+      "any": [
+        "EUR",
+        "€"
+      ],
+      "quote": "EUR 24 per warehouse",
+      "page": "/"
+    },
+    {
+      "field": "pricing_signal",
+      "any": [
+        "warehouse"
+      ],
+      "quote": "EUR 24 per warehouse",
+      "page": "/"
+    }
+  ],
+  "unknown": [
+    "stage",
+    "unit_costs",
+    "market_size_expectation",
+    "competitor_hypotheses",
+    "revenue_goal",
+    "funding_status",
+    "traction_signal"
+  ],
+  "missing_required": [
+    "stage",
+    "unit_costs",
+    "market_size_expectation",
+    "competitor_hypotheses",
+    "revenue_goal"
+  ],
+  "uncertain_required": [],
+  "forbidden": {},
+  "review": "Check whether paraphrased facts and question wording preserve the meaning of the source.",
+  "turns": [
+    {
+      "action": "answer",
+      "field": "name",
+      "value": "Dockslip North"
+    },
+    {
+      "action": "correct",
+      "field": "name",
+      "value": "Quay Relay"
+    },
+    {
+      "action": "confirm"
+    }
+  ]
+}

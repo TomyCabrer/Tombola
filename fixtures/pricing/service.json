@@ -1,0 +1,120 @@
+{
+  "profile": {
+    "name": "Bay Handover",
+    "one_liner": "Bay Handover product",
+    "problem": "Manual coordination",
+    "target_customer": {
+      "segment": "smb",
+      "geography": [
+        "Finland"
+      ]
+    },
+    "business_model_guess": "One-time service per visit",
+    "stage": "prototype",
+    "unit_costs": [],
+    "confirmed_by_user": true
+  },
+  "report": {
+    "competitors": [
+      {
+        "name": "Comparable A",
+        "url": "https://comparable-a.test",
+        "sources": [
+          "https://comparable-a.test/pricing"
+        ],
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Core",
+              "price": 36,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per location"
+            }
+          ]
+        }
+      }
+    ],
+    "conflicts": [],
+    "coverage_met": true,
+    "unknowns": []
+  },
+  "decision": {
+    "decision": "build",
+    "level": "yes",
+    "metrics": {
+      "currency": "EUR",
+      "unit_cost": null,
+      "price_floor": null,
+      "market_prices": {
+        "count": 2,
+        "min": 36,
+        "median": 36,
+        "max": 36
+      },
+      "founder_price": 19,
+      "price_scenarios": {
+        "basis": "sourced",
+        "currency": "EUR",
+        "team_sizes": {
+          "small": 5,
+          "typical": 10,
+          "large": 15
+        },
+        "size_sources": [
+          "https://trade-body.test/team-size"
+        ],
+        "plans": [
+          {
+            "competitor": "Comparable A",
+            "plan": "Core",
+            "charged": "flat",
+            "monthly": {
+              "small": 36,
+              "typical": 36,
+              "large": 36
+            }
+          },
+          {
+            "competitor": "Comparable B",
+            "plan": "Core",
+            "charged": "flat",
+            "monthly": {
+              "small": 36,
+              "typical": 36,
+              "large": 36
+            }
+          }
+        ],
+        "typical": {
+          "count": 2,
+          "min": 36,
+          "median": 36,
+          "max": 36
+        },
+        "not_normalized": []
+      },
+      "suggested_price": 36,
+      "prices_not_compared": [
+        {
+          "competitor": "Usage tool",
+          "plan": "Metered",
+          "reason": "usage units differ"
+        }
+      ],
+      "bottom_up_market": 432000,
+      "bottom_up_market_floor": 216000,
+      "target_segment_customers": 500,
+      "estimated_target_segment_customers": 750,
+      "addressable_customers": 1000
+    },
+    "confidence": "high",
+    "checks": {
+      "willingness_to_pay": "pass"
+    },
+    "gaps": [],
+    "insufficient_evidence": [],
+    "questions_for_founder": []
+  }
+}

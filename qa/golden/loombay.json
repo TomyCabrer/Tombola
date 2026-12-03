@@ -1,0 +1,64 @@
+{
+  "id": "loombay",
+  "facts": [
+    {
+      "field": "name",
+      "any": [
+        "Loombay"
+      ],
+      "page": "/",
+      "quote": "Loombay"
+    },
+    {
+      "field": "solution",
+      "any": [
+        "delivery requests"
+      ],
+      "page": "/",
+      "quote": "route delivery requests"
+    }
+  ],
+  "unknown": [
+    "problem",
+    "current_alternative",
+    "business_model",
+    "stage",
+    "unit_costs",
+    "market_size_expectation",
+    "competitor_hypotheses",
+    "revenue_goal",
+    "pricing_signal",
+    "funding_status",
+    "traction_signal"
+  ],
+  "missing_required": [
+    "problem",
+    "current_alternative",
+    "business_model",
+    "stage",
+    "unit_costs",
+    "market_size_expectation",
+    "competitor_hypotheses",
+    "revenue_goal"
+  ],
+  "uncertain_required": [
+    "target_customer"
+  ],
+  "forbidden": {},
+  "review": "Check whether paraphrased facts and question wording preserve the meaning of the source.",
+  "conflicts": [
+    {
+      "field": "target_customer",
+      "sources": [
+        {
+          "page": "/",
+          "quote": "exclusively for individual households"
+        },
+        {
+          "page": "/about",
+          "quote": "enterprise logistics departments exclusively"
+        }
+      ]
+    }
+  ]
+}
