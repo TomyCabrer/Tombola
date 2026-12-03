@@ -1,0 +1,58 @@
+{
+  "schema_version": "operate-backfill/v1",
+  "company_id": "demo-shiftswap-1eb32f77",
+  "status": "done",
+  "message": "Read 36 past copies of 6 pricing page(s): 16 new price reading(s), 0 without usable prices.",
+  "pages": [
+    {
+      "competitor_id": "7shifts-com",
+      "url": "https://www.7shifts.com/pricing",
+      "captures": 16,
+      "read": 6,
+      "with_prices": 6,
+      "gaps": 0
+    },
+    {
+      "competitor_id": "papershift-com",
+      "url": "https://www.papershift.com/preise",
+      "captures": 16,
+      "read": 6,
+      "with_prices": 6,
+      "gaps": 0
+    },
+    {
+      "competitor_id": "shiftbase-com",
+      "url": "https://www.shiftbase.com/pricing",
+      "captures": 16,
+      "read": 6,
+      "with_prices": 6,
+      "gaps": 0
+    },
+    {
+      "competitor_id": "tamigo-com",
+      "url": "https://www.tamigo.com/pricing",
+      "captures": 16,
+      "read": 6,
+      "with_prices": 6,
+      "gaps": 0
+    },
+    {
+      "competitor_id": "tyovuorolista-fi",
+      "url": "https://tyovuorolista.fi/hinnoittelu",
+      "captures": 16,
+      "read": 6,
+      "with_prices": 6,
+      "gaps": 0
+    },
+    {
+      "competitor_id": "connecteam-com",
+      "url": "https://connecteam.com/pricing",
+      "captures": 16,
+      "read": 6,
+      "with_prices": 6,
+      "gaps": 0
+    }
+  ],
+  "readings_added": 16,
+  "fetches": 36
+}

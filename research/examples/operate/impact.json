@@ -1,0 +1,192 @@
+{
+  "schema_version": "operate-impact/v1",
+  "company_id": "demo-shiftswap-1eb32f77",
+  "currency": "EUR",
+  "entries": [
+    {
+      "marker": {
+        "at": "2026-11-13T10:12:32.022Z",
+        "kind": "competitor_change",
+        "label": "Työvuorolista raised its price: 22 → 24 EUR",
+        "competitor_id": "tyovuorolista-fi",
+        "from": 22,
+        "to": 24
+      },
+      "window_days": 7,
+      "before": {
+        "days": 7,
+        "orders": 13,
+        "orders_per_day": 1.86,
+        "new_revenue_per_day": 39,
+        "our_position_pct": -0.32
+      },
+      "after": {
+        "days": 7,
+        "orders": 15,
+        "orders_per_day": 2.14,
+        "new_revenue_per_day": 45,
+        "our_position_pct": -0.32
+      },
+      "orders_change_pct": 0.15,
+      "revenue_change_pct": 0.15,
+      "confidence": "ok",
+      "followed_by": [],
+      "summary": "Työvuorolista raised its price: 22 → 24 EUR. New customers per day went from 1.86 to 2.14 (+15%) and what they paid per day from 39 to 45 EUR (+15%). Compared: 7 days before, 7 after."
+    },
+    {
+      "marker": {
+        "at": "2026-11-06T10:12:32.022Z",
+        "kind": "own_price",
+        "label": "Our price: 22 → 21 EUR",
+        "competitor_id": null,
+        "from": 22,
+        "to": 21
+      },
+      "window_days": 7,
+      "before": {
+        "days": 3,
+        "orders": 6,
+        "orders_per_day": 2,
+        "new_revenue_per_day": 44,
+        "our_position_pct": -0.29
+      },
+      "after": {
+        "days": 7,
+        "orders": 13,
+        "orders_per_day": 1.86,
+        "new_revenue_per_day": 39,
+        "our_position_pct": -0.32
+      },
+      "orders_change_pct": -0.07,
+      "revenue_change_pct": -0.11,
+      "confidence": "ok",
+      "followed_by": [
+        {
+          "at": "2026-11-13T10:12:32.022Z",
+          "kind": "competitor_change",
+          "label": "Työvuorolista raised its price: 22 → 24 EUR",
+          "competitor_id": "tyovuorolista-fi",
+          "from": 22,
+          "to": 24
+        }
+      ],
+      "summary": "Our price: 22 → 21 EUR. New customers per day went from 2 to 1.86 (-7%) and what they paid per day from 44 to 39 EUR (-11%). Compared: 3 days before, 7 after."
+    },
+    {
+      "marker": {
+        "at": "2026-11-03T10:12:32.022Z",
+        "kind": "own_price",
+        "label": "Our price: 19 → 22 EUR",
+        "competitor_id": null,
+        "from": 19,
+        "to": 22
+      },
+      "window_days": 7,
+      "before": {
+        "days": 7,
+        "orders": 24,
+        "orders_per_day": 3.43,
+        "new_revenue_per_day": 65.14,
+        "our_position_pct": -0.39
+      },
+      "after": {
+        "days": 3,
+        "orders": 6,
+        "orders_per_day": 2,
+        "new_revenue_per_day": 44,
+        "our_position_pct": -0.32
+      },
+      "orders_change_pct": -0.42,
+      "revenue_change_pct": -0.32,
+      "confidence": "ok",
+      "followed_by": [
+        {
+          "at": "2026-11-13T10:12:32.022Z",
+          "kind": "competitor_change",
+          "label": "Työvuorolista raised its price: 22 → 24 EUR",
+          "competitor_id": "tyovuorolista-fi",
+          "from": 22,
+          "to": 24
+        }
+      ],
+      "summary": "Our price: 19 → 22 EUR. New customers per day went from 3.43 to 2 (-42%) and what they paid per day from 65.14 to 44 EUR (-32%). Compared: 7 days before, 3 after."
+    },
+    {
+      "marker": {
+        "at": "2026-10-26T10:12:32.022Z",
+        "kind": "competitor_change",
+        "label": "Shiftbase raised its price: 27 → 30 EUR",
+        "competitor_id": "shiftbase-com",
+        "from": 27,
+        "to": 30
+      },
+      "window_days": 7,
+      "before": {
+        "days": 7,
+        "orders": 28,
+        "orders_per_day": 4,
+        "new_revenue_per_day": 76,
+        "our_position_pct": -0.39
+      },
+      "after": {
+        "days": 7,
+        "orders": 24,
+        "orders_per_day": 3.43,
+        "new_revenue_per_day": 65.14,
+        "our_position_pct": -0.39
+      },
+      "orders_change_pct": -0.14,
+      "revenue_change_pct": -0.14,
+      "confidence": "ok",
+      "followed_by": [
+        {
+          "at": "2026-11-03T10:12:32.022Z",
+          "kind": "own_price",
+          "label": "Our price: 19 → 22 EUR",
+          "competitor_id": null,
+          "from": 19,
+          "to": 22
+        },
+        {
+          "at": "2026-11-06T10:12:32.022Z",
+          "kind": "own_price",
+          "label": "Our price: 22 → 21 EUR",
+          "competitor_id": null,
+          "from": 22,
+          "to": 21
+        }
+      ],
+      "summary": "Shiftbase raised its price: 27 → 30 EUR. New customers per day went from 4 to 3.43 (-14%) and what they paid per day from 76 to 65.14 EUR (-14%). Compared: 7 days before, 7 after."
+    },
+    {
+      "marker": {
+        "at": "2026-10-19T10:12:32.022Z",
+        "kind": "competitor_change",
+        "label": "7shifts raised its price: 36.35 → 40.9 EUR",
+        "competitor_id": "7shifts-com",
+        "from": 36.35,
+        "to": 40.9
+      },
+      "window_days": 7,
+      "before": {
+        "days": 7,
+        "orders": 29,
+        "orders_per_day": 4.14,
+        "new_revenue_per_day": 78.71,
+        "our_position_pct": -0.39
+      },
+      "after": {
+        "days": 7,
+        "orders": 28,
+        "orders_per_day": 4,
+        "new_revenue_per_day": 76,
+        "our_position_pct": -0.39
+      },
+      "orders_change_pct": -0.03,
+      "revenue_change_pct": -0.03,
+      "confidence": "ok",
+      "followed_by": [],
+      "summary": "7shifts raised its price: 36.35 → 40.9 EUR. New customers per day went from 4.14 to 4 (-3%) and what they paid per day from 78.71 to 76 EUR (-3%). Compared: 7 days before, 7 after."
+    }
+  ]
+}

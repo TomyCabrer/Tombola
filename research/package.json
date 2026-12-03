@@ -1,0 +1,33 @@
+{
+  "name": "@founder-copilot/research",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Block B: research plan, Keenable agent loop, MarketReport and build decision",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts",
+    "smoke:keenable": "tsx scripts/smoke-keenable.ts",
+    "research": "tsx src/cli.ts",
+    "serve": "tsx src/serve.ts",
+    "handoff": "tsx src/handoff-cli.ts",
+    "operate": "tsx src/operate/serve.ts",
+    "operate:onboard": "tsx src/operate/onboard-cli.ts",
+    "operate:examples": "tsx scripts/operate-examples.ts",
+    "smoke:operate": "tsx scripts/smoke-operate.ts"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.16.0",
+    "keenable": "^0.5.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,1209 @@
+{
+  "schema_version": "operate-snapshot/v1",
+  "company_id": "demo-shiftswap-1eb32f77",
+  "name": "ShiftSwap",
+  "currency": "EUR",
+  "mode": "demo",
+  "as_of": "2026-12-03T10:12:32.106Z",
+  "frozen": false,
+  "products": [
+    {
+      "product_id": "prod_demo00001",
+      "name": "ShiftSwap — Standard",
+      "tier_name": "Standard",
+      "billing_period": "monthly",
+      "price": 18,
+      "currency": "EUR",
+      "buy_url": "https://creem.example/demo/product/prod_demo00001",
+      "primary": true,
+      "price_since": "2026-12-03T10:12:32.095Z"
+    }
+  ],
+  "market": {
+    "prices": {
+      "count": 6,
+      "min": 24,
+      "median": 25.68,
+      "max": 86.4
+    },
+    "our_price": 18,
+    "our_position_pct": -0.3,
+    "floor": 14.94,
+    "target": 18.23
+  },
+  "competitors": [
+    {
+      "competitor_id": "7shifts-com",
+      "name": "7shifts",
+      "url": "https://www.7shifts.com",
+      "pricing_url": "https://www.7shifts.com/pricing",
+      "status": "tracked",
+      "overlap": "direct",
+      "watched_tier": "Essentials (billed monthly)",
+      "watched_price": 45.45,
+      "previous_price": 40.9,
+      "change_pct": 0.11,
+      "changed_at": "2026-12-03T10:12:32.102Z",
+      "read_at": "2026-12-03T10:12:32.102Z",
+      "last_checked_at": "2026-12-03T10:12:32.102Z",
+      "needs_review": false,
+      "monitored": true,
+      "tiers": [
+        {
+          "name": "Free",
+          "price": 0,
+          "currency": "USD",
+          "billing_period": "monthly",
+          "unit": "per location",
+          "verified": true
+        },
+        {
+          "name": "Essentials (billed monthly)",
+          "price": 49.99,
+          "currency": "USD",
+          "billing_period": "monthly",
+          "unit": "per location",
+          "verified": true
+        },
+        {
+          "name": "Essentials (billed annually)",
+          "price": 49.99,
+          "currency": "USD",
+          "billing_period": "monthly",
+          "unit": "per location",
+          "verified": true
+        },
+        {
+          "name": "Pro (billed monthly)",
+          "price": 89.99,
+          "currency": "USD",
+          "billing_period": "monthly",
+          "unit": "per location",
+          "verified": true
+        },
+        {
+          "name": "Pro (billed annually)",
+          "price": 79.99,
+          "currency": "USD",
+          "billing_period": "monthly",
+          "unit": "per location",
+          "verified": true
+        },
+        {
+          "name": "Premium (billed monthly)",
+          "price": 149.99,
+          "currency": "USD",
+          "billing_period": "monthly",
+          "unit": "per location",
+          "verified": true
+        },
+        {
+          "name": "Premium (billed annually)",
+          "price": 134.99,
+          "currency": "USD",
+          "billing_period": "monthly",
+          "unit": "per location",
+          "verified": true
+        }
+      ],
+      "source": {
+        "type": "demo",
+        "url": "https://www.7shifts.com/pricing"
+      }
+    },
+    {
+      "competitor_id": "deputy-com",
+      "name": "Deputy",
+      "url": "https://www.deputy.com",
+      "pricing_url": "https://www.deputy.com/pricing",
+      "status": "tracked",
+      "overlap": "direct",
+      "watched_tier": null,
+      "watched_price": null,
+      "previous_price": null,
+      "change_pct": null,
+      "changed_at": null,
+      "read_at": "2026-10-04T10:12:32.022Z",
+      "last_checked_at": "2026-12-03T10:12:32.102Z",
+      "needs_review": false,
+      "monitored": true,
+      "tiers": [
+        {
+          "name": "Lite",
+          "price": 5,
+          "currency": "USD",
+          "billing_period": "monthly",
+          "unit": "per user",
+          "verified": true
+        },
+        {
+          "name": "Core",
+          "price": 6.5,
+          "currency": "USD",
+          "billing_period": "monthly",
+          "unit": "per user",
+          "verified": true
+        },
+        {
+          "name": "Pro",
+          "price": 9,
+          "currency": "USD",
+          "billing_period": "monthly",
+          "unit": "per user",
+          "verified": true
+        },
+        {
+          "name": "Messaging+ add-on",
+          "price": 1.95,
+          "currency": "USD",
+          "billing_period": "monthly",
+          "unit": "per user",
+          "verified": true
+        }
+      ],
+      "source": {
+        "type": "demo",
+        "url": "https://www.deputy.com/pricing"
+      }
+    },
+    {
+      "competitor_id": "planday-com",
+      "name": "Planday",
+      "url": "https://www.planday.com",
+      "pricing_url": "https://www.planday.com/pricing/",
+      "status": "tracked",
+      "overlap": "direct",
+      "watched_tier": null,
+      "watched_price": null,
+      "previous_price": null,
+      "change_pct": null,
+      "changed_at": null,
+      "read_at": "2026-10-04T10:12:32.022Z",
+      "last_checked_at": "2026-12-03T10:12:32.102Z",
+      "needs_review": false,
+      "monitored": true,
+      "tiers": [
+        {
+          "name": "Starter",
+          "price": 2.99,
+          "currency": "USD",
+          "billing_period": "monthly",
+          "unit": "per user",
+          "verified": true
+        }
+      ],
+      "source": {
+        "type": "demo",
+        "url": "https://www.planday.com/pricing/"
+      }
+    },
+    {
+      "competitor_id": "papershift-com",
+      "name": "Papershift",
+      "url": "https://www.papershift.com",
+      "pricing_url": "https://www.papershift.com/preise",
+      "status": "tracked",
+      "overlap": "direct",
+      "watched_tier": "Premium (16 Mitarbeiter)",
+      "watched_price": 86.4,
+      "previous_price": null,
+      "change_pct": null,
+      "changed_at": null,
+      "read_at": "2026-10-04T10:12:32.022Z",
+      "last_checked_at": "2026-12-03T10:12:32.102Z",
+      "needs_review": false,
+      "monitored": true,
+      "tiers": [
+        {
+          "name": "Core (16 Mitarbeiter)",
+          "price": 57.6,
+          "currency": "EUR",
+          "billing_period": "monthly",
+          "unit": "per account",
+          "verified": true
+        },
+        {
+          "name": "Premium (16 Mitarbeiter)",
+          "price": 86.4,
+          "currency": "EUR",
+          "billing_period": "monthly",
+          "unit": "per account",
+          "verified": true
+        },
+        {
+          "name": "Professional (16 Mitarbeiter)",
+          "price": 129.6,
+          "currency": "EUR",
+          "billing_period": "monthly",
+          "unit": "per account",
+          "verified": true
+        }
+      ],
+      "source": {
+        "type": "demo",
+        "url": "https://www.papershift.com/preise"
+      }
+    },
+    {
+      "competitor_id": "caspeco-com",
+      "name": "Caspeco",
+      "url": "https://caspeco.com",
+      "pricing_url": null,
+      "status": "tracked",
+      "overlap": "direct",
+      "watched_tier": null,
+      "watched_price": null,
+      "previous_price": null,
+      "change_pct": null,
+      "changed_at": null,
+      "read_at": null,
+      "last_checked_at": null,
+      "needs_review": false,
+      "monitored": false,
+      "tiers": [],
+      "source": null
+    },
+    {
+      "competitor_id": "shiftbase-com",
+      "name": "Shiftbase",
+      "url": "https://www.shiftbase.com",
+      "pricing_url": "https://www.shiftbase.com/pricing",
+      "status": "tracked",
+      "overlap": "direct",
+      "watched_tier": "Basic (billed monthly)",
+      "watched_price": 24,
+      "previous_price": 30,
+      "change_pct": -0.2,
+      "changed_at": "2026-12-03T10:12:32.093Z",
+      "read_at": "2026-12-03T10:12:32.093Z",
+      "last_checked_at": "2026-12-03T10:12:32.102Z",
+      "needs_review": false,
+      "monitored": true,
+      "tiers": [
+        {
+          "name": "Free",
+          "price": 0,
+          "currency": "EUR",
+          "billing_period": "monthly",
+          "unit": "per account",
+          "verified": true
+        },
+        {
+          "name": "Basic (billed monthly)",
+          "price": 24,
+          "currency": "EUR",
+          "billing_period": "monthly",
+          "unit": "per account",
+          "verified": true
+        },
+        {
+          "name": "Premium (billed monthly)",
+          "price": 75,
+          "currency": "EUR",
+          "billing_period": "monthly",
+          "unit": "per account",
+          "verified": true
+        }
+      ],
+      "source": {
+        "type": "demo",
+        "url": "https://www.shiftbase.com/pricing"
+      }
+    },
+    {
+      "competitor_id": "quinyx-com",
+      "name": "Quinyx",
+      "url": "https://www.quinyx.com",
+      "pricing_url": null,
+      "status": "tracked",
+      "overlap": "adjacent",
+      "watched_tier": null,
+      "watched_price": null,
+      "previous_price": null,
+      "change_pct": null,
+      "changed_at": null,
+      "read_at": null,
+      "last_checked_at": null,
+      "needs_review": false,
+      "monitored": false,
+      "tiers": [],
+      "source": null
+    },
+    {
+      "competitor_id": "tamigo-com",
+      "name": "tamigo",
+      "url": "https://www.tamigo.com",
+      "pricing_url": "https://www.tamigo.com/pricing",
+      "status": "tracked",
+      "overlap": "adjacent",
+      "watched_tier": "Standard",
+      "watched_price": 25,
+      "previous_price": 30,
+      "change_pct": -0.17,
+      "changed_at": "2026-12-03T10:12:32.093Z",
+      "read_at": "2026-12-03T10:12:32.093Z",
+      "last_checked_at": "2026-12-03T10:12:32.102Z",
+      "needs_review": false,
+      "monitored": true,
+      "tiers": [
+        {
+          "name": "Essential",
+          "price": 15,
+          "currency": "EUR",
+          "billing_period": "monthly",
+          "unit": "per location",
+          "verified": true
+        },
+        {
+          "name": "Standard",
+          "price": 25,
+          "currency": "EUR",
+          "billing_period": "monthly",
+          "unit": "per location",
+          "verified": true
+        },
+        {
+          "name": "Advanced / Premium",
+          "price": null,
+          "currency": "EUR",
+          "billing_period": "monthly",
+          "unit": "per location",
+          "verified": false
+        }
+      ],
+      "source": {
+        "type": "demo",
+        "url": "https://www.tamigo.com/pricing"
+      }
+    },
+    {
+      "competitor_id": "tyovuorolista-fi",
+      "name": "Työvuorolista",
+      "url": "https://www.tyovuorolista.fi",
+      "pricing_url": "https://tyovuorolista.fi/hinnoittelu",
+      "status": "tracked",
+      "overlap": "direct",
+      "watched_tier": "Tiimi 10 (billed monthly)",
+      "watched_price": 24,
+      "previous_price": 22,
+      "change_pct": 0.09,
+      "changed_at": "2026-12-03T10:12:32.093Z",
+      "read_at": "2026-12-03T10:12:32.093Z",
+      "last_checked_at": "2026-12-03T10:12:32.102Z",
+      "needs_review": false,
+      "monitored": true,
+      "tiers": [
+        {
+          "name": "Mini",
+          "price": 0,
+          "currency": "EUR",
+          "billing_period": "monthly",
+          "unit": "per account",
+          "verified": true
+        },
+        {
+          "name": "Tiimi 10 (billed monthly)",
+          "price": 24,
+          "currency": "EUR",
+          "billing_period": "monthly",
+          "unit": "per account",
+          "verified": true
+        },
+        {
+          "name": "Tiimi 10 (billed annually)",
+          "price": 24,
+          "currency": "EUR",
+          "billing_period": "yearly",
+          "unit": "per account",
+          "verified": true
+        },
+        {
+          "name": "Tiimi 25 (billed monthly)",
+          "price": 49,
+          "currency": "EUR",
+          "billing_period": "monthly",
+          "unit": "per account",
+          "verified": true
+        },
+        {
+          "name": "Tiimi 25 (billed annually)",
+          "price": 441,
+          "currency": "EUR",
+          "billing_period": "yearly",
+          "unit": "per account",
+          "verified": true
+        },
+        {
+          "name": "Tiimi 50 (billed monthly)",
+          "price": 119,
+          "currency": "EUR",
+          "billing_period": "monthly",
+          "unit": "per account",
+          "verified": true
+        },
+        {
+          "name": "Tiimi 100 (billed monthly)",
+          "price": 249,
+          "currency": "EUR",
+          "billing_period": "monthly",
+          "unit": "per account",
+          "verified": true
+        }
+      ],
+      "source": {
+        "type": "demo",
+        "url": "https://tyovuorolista.fi/hinnoittelu"
+      }
+    },
+    {
+      "competitor_id": "connecteam-com",
+      "name": "Connecteam",
+      "url": "https://connecteam.com",
+      "pricing_url": "https://connecteam.com/pricing",
+      "status": "tracked",
+      "overlap": "direct",
+      "watched_tier": "Basic (billed monthly)",
+      "watched_price": 26.36,
+      "previous_price": 31.82,
+      "change_pct": -0.17,
+      "changed_at": "2026-12-03T10:12:32.093Z",
+      "read_at": "2026-12-03T10:12:32.093Z",
+      "last_checked_at": "2026-12-03T10:12:32.102Z",
+      "needs_review": false,
+      "monitored": true,
+      "tiers": [
+        {
+          "name": "Basic (billed monthly)",
+          "price": 29,
+          "currency": "USD",
+          "billing_period": "monthly",
+          "unit": "per account",
+          "verified": true
+        },
+        {
+          "name": "Basic (billed annually)",
+          "price": 29,
+          "currency": "USD",
+          "billing_period": "yearly",
+          "unit": "per account",
+          "verified": true
+        },
+        {
+          "name": "Advanced (billed monthly)",
+          "price": 59,
+          "currency": "USD",
+          "billing_period": "monthly",
+          "unit": "per account",
+          "verified": true
+        },
+        {
+          "name": "Advanced (billed annually)",
+          "price": 588,
+          "currency": "USD",
+          "billing_period": "yearly",
+          "unit": "per account",
+          "verified": true
+        },
+        {
+          "name": "Expert (billed monthly)",
+          "price": 119,
+          "currency": "USD",
+          "billing_period": "monthly",
+          "unit": "per account",
+          "verified": true
+        }
+      ],
+      "source": {
+        "type": "demo",
+        "url": "https://connecteam.com/pricing"
+      }
+    },
+    {
+      "competitor_id": "rotapilot-example",
+      "name": "RotaPilot",
+      "url": "https://rotapilot.example",
+      "pricing_url": "https://rotapilot.example/pricing",
+      "status": "candidate",
+      "overlap": "unknown",
+      "watched_tier": null,
+      "watched_price": null,
+      "previous_price": null,
+      "change_pct": null,
+      "changed_at": null,
+      "read_at": null,
+      "last_checked_at": null,
+      "needs_review": false,
+      "monitored": false,
+      "tiers": [],
+      "source": null
+    }
+  ],
+  "sales": {
+    "today": {
+      "orders": 2,
+      "renewals": 1,
+      "gross": 61,
+      "net_estimate": 57.42,
+      "refunds": 0
+    },
+    "last_7d": {
+      "orders": 10,
+      "renewals": 20,
+      "gross": 590,
+      "net_estimate": 554.99,
+      "refunds": 0
+    },
+    "last_30d": {
+      "orders": 67,
+      "renewals": 96,
+      "gross": 3237,
+      "net_estimate": 3045.56,
+      "refunds": 0
+    },
+    "active_subscriptions": 161,
+    "mrr": 3174,
+    "orders_per_day_7d": 1.43,
+    "trend_pct": -0.6
+  },
+  "proposals": [
+    {
+      "proposal_id": "prop_bc13837b",
+      "product_id": "prod_demo00001",
+      "created_at": "2026-12-03T10:12:32.093Z",
+      "updated_at": "2026-12-03T10:12:32.095Z",
+      "status": "applied",
+      "mode": "approve",
+      "current_price": 21,
+      "proposed_price": 18,
+      "currency": "EUR",
+      "change_pct": -0.14,
+      "rules": [
+        {
+          "rule": "market_moved",
+          "reason": "The market median of 6 comparable plans is 25.68. The price is set to sit 29% under it, which is 18.23; it is 21.",
+          "sources": [
+            "https://www.7shifts.com/pricing",
+            "https://www.papershift.com/preise",
+            "https://www.shiftbase.com/pricing",
+            "https://www.tamigo.com/pricing",
+            "https://tyovuorolista.fi/hinnoittelu",
+            "https://connecteam.com/pricing"
+          ]
+        }
+      ],
+      "metrics": {
+        "floor": 14.94,
+        "market": {
+          "count": 6,
+          "min": 24,
+          "median": 25.68,
+          "max": 86.4
+        },
+        "target": 18.23,
+        "orders_per_day_recent": 1.86,
+        "orders_per_day_before": 2
+      },
+      "guardrails_applied": [],
+      "decided_by": "founder",
+      "applied": {
+        "at": "2026-12-03T10:12:32.095Z",
+        "price_id": "pprice_demo000hb",
+        "previous_price_id": "pprice_demo0009l",
+        "subscriptions_on_older_prices": 161
+      },
+      "error": null
+    },
+    {
+      "proposal_id": "prop_e816656c",
+      "product_id": "prod_demo00001",
+      "created_at": "2026-11-09T10:12:32.022Z",
+      "updated_at": "2026-11-09T10:12:32.022Z",
+      "status": "rejected",
+      "mode": "approve",
+      "current_price": 21,
+      "proposed_price": 22,
+      "currency": "EUR",
+      "change_pct": 0.05,
+      "rules": [
+        {
+          "rule": "demand_strong",
+          "reason": "New customers per day rose from 2 to 3 and the price is still under its target of 21.95.",
+          "sources": []
+        }
+      ],
+      "metrics": {
+        "floor": 14.94,
+        "market": {
+          "count": 6,
+          "min": 22,
+          "median": 30.91,
+          "max": 86.4
+        },
+        "target": 21.95,
+        "orders_per_day_recent": 3,
+        "orders_per_day_before": 2
+      },
+      "guardrails_applied": [],
+      "decided_by": "founder",
+      "applied": null,
+      "error": null
+    },
+    {
+      "proposal_id": "prop_df2aaee2",
+      "product_id": "prod_demo00001",
+      "created_at": "2026-11-06T10:12:32.022Z",
+      "updated_at": "2026-11-06T10:12:32.022Z",
+      "status": "applied",
+      "mode": "approve",
+      "current_price": 22,
+      "proposed_price": 21,
+      "currency": "EUR",
+      "change_pct": -0.05,
+      "rules": [
+        {
+          "rule": "demand_drop_after_raise",
+          "reason": "Since the price went from 19 to 22, new customers per day fell from 3.43 to 2. Taking back half of the raise.",
+          "sources": []
+        }
+      ],
+      "metrics": {
+        "floor": 14.94,
+        "market": {
+          "count": 6,
+          "min": 22,
+          "median": 30.91,
+          "max": 86.4
+        },
+        "target": 21.95,
+        "orders_per_day_recent": 2,
+        "orders_per_day_before": 3.43
+      },
+      "guardrails_applied": [],
+      "decided_by": "founder",
+      "applied": {
+        "at": "2026-11-06T10:12:32.022Z",
+        "price_id": "pprice_demo0009l",
+        "previous_price_id": "pprice_demo0008x",
+        "subscriptions_on_older_prices": 108
+      },
+      "error": null
+    },
+    {
+      "proposal_id": "prop_dfa69b6b",
+      "product_id": "prod_demo00001",
+      "created_at": "2026-11-03T10:12:32.022Z",
+      "updated_at": "2026-11-03T10:12:32.022Z",
+      "status": "applied",
+      "mode": "approve",
+      "current_price": 19,
+      "proposed_price": 22,
+      "currency": "EUR",
+      "change_pct": 0.16,
+      "rules": [
+        {
+          "rule": "manual",
+          "reason": "The founder raised the price to see what the market bears.",
+          "sources": []
+        }
+      ],
+      "metrics": {
+        "floor": 14.94,
+        "market": {
+          "count": 6,
+          "min": 22,
+          "median": 30.91,
+          "max": 86.4
+        },
+        "target": null,
+        "orders_per_day_recent": null,
+        "orders_per_day_before": null
+      },
+      "guardrails_applied": [],
+      "decided_by": "founder",
+      "applied": {
+        "at": "2026-11-03T10:12:32.022Z",
+        "price_id": "pprice_demo0008x",
+        "previous_price_id": "pprice_demo00002",
+        "subscriptions_on_older_prices": 104
+      },
+      "error": null
+    }
+  ],
+  "events": [
+    {
+      "id": "rec_mx7ebq3u_gk",
+      "at": "2026-12-03T10:12:32.106Z",
+      "kind": "note",
+      "agent": "founder",
+      "title": "Added to what the scout watches: Minimum wage changes for restaurant staff in Finland",
+      "detail": "market-watch",
+      "url": null
+    },
+    {
+      "id": "rec_mx7ebq3r_gf",
+      "at": "2026-12-03T10:12:32.102Z",
+      "kind": "competitor_change",
+      "agent": "scout",
+      "title": "7shifts raised Essentials (billed monthly): 40.9 → 45.45 EUR (+11%)",
+      "detail": null,
+      "url": "https://www.7shifts.com/pricing"
+    },
+    {
+      "id": "rec_mx7ebq3p_gd",
+      "at": "2026-12-03T10:12:32.101Z",
+      "kind": "note",
+      "agent": "founder",
+      "title": "Keenable monitors switched on.",
+      "detail": "settings",
+      "url": null
+    },
+    {
+      "id": "rec_mx7ebq3o_gc",
+      "at": "2026-12-03T10:12:32.100Z",
+      "kind": "note",
+      "agent": "system",
+      "title": "The plan is active: the agent team is on.",
+      "detail": "plan",
+      "url": null
+    },
+    {
+      "id": "rec_mx7ebq3l_ga",
+      "at": "2026-12-03T10:12:32.097Z",
+      "kind": "competitor_appeared",
+      "agent": "scout",
+      "title": "New competitor: RotaPilot",
+      "detail": "Sells shift swapping to small restaurants at a flat price per location, as we do.",
+      "url": "https://rotapilot.example/"
+    },
+    {
+      "id": "rec_mx7ebq3j_g8",
+      "at": "2026-12-03T10:12:32.095Z",
+      "kind": "own_price",
+      "agent": "founder",
+      "title": "Our price: 21 → 18 EUR",
+      "detail": "New price version in Creem, approved by the founder. 161 subscriber(s) keep the old price.",
+      "url": null
+    },
+    {
+      "id": "rec_mx7ebq3h_g0",
+      "at": "2026-12-03T10:12:32.093Z",
+      "kind": "competitor_change",
+      "agent": "scout",
+      "title": "Shiftbase cut Basic (billed monthly): 30 → 24 EUR (-20%)",
+      "detail": null,
+      "url": "https://www.shiftbase.com/pricing"
+    },
+    {
+      "id": "rec_mx7ebq3h_g2",
+      "at": "2026-12-03T10:12:32.093Z",
+      "kind": "competitor_change",
+      "agent": "scout",
+      "title": "tamigo cut Standard: 30 → 25 EUR (-17%)",
+      "detail": null,
+      "url": "https://www.tamigo.com/pricing"
+    },
+    {
+      "id": "rec_mx7ebq3h_g5",
+      "at": "2026-12-03T10:12:32.093Z",
+      "kind": "competitor_change",
+      "agent": "scout",
+      "title": "Connecteam cut Basic (billed monthly): 31.82 → 26.36 EUR (-17%)",
+      "detail": null,
+      "url": "https://connecteam.com/pricing"
+    },
+    {
+      "id": "rec_mx7ebq3h_g6",
+      "at": "2026-12-03T10:12:32.093Z",
+      "kind": "proposal",
+      "agent": "pricer",
+      "title": "Proposed price: 21 → 18 EUR (-14%)",
+      "detail": "The market median of 6 comparable plans is 25.68. The price is set to sit 29% under it, which is 18.23; it is 21.",
+      "url": null
+    },
+    {
+      "id": "rec_mx7ebq3f_fs",
+      "at": "2026-12-03T10:12:32.091Z",
+      "kind": "note",
+      "agent": "scout",
+      "title": "Filled in 16 past price reading(s) for 6 competitor page(s) from Keenable Time Machine.",
+      "detail": "time-machine",
+      "url": null
+    },
+    {
+      "id": "rec_mx7ebq3s_gh",
+      "at": "2026-12-03T10:12:32.072Z",
+      "kind": "market_signal",
+      "agent": "scout",
+      "title": "Carriers announce another business SMS fee rise for January (demo)",
+      "detail": "Business messaging gets dearer again in the new year. (made up for the demo)",
+      "url": "https://news.example/sms-fees-january"
+    },
+    {
+      "id": "rec_mx7ebq3s_gi",
+      "at": "2026-12-03T10:12:32.072Z",
+      "kind": "market_signal",
+      "agent": "scout",
+      "title": "RotaPilot: shift swaps for small restaurants, flat price per location (demo)",
+      "detail": "RotaPilot lets café and restaurant staff swap shifts from their phones. One flat price per location, no per-user fees. A made-up company for the demo.",
+      "url": "https://rotapilot.example/"
+    },
+    {
+      "id": "sales_2026-12-03",
+      "at": "2026-12-03T10:12:28.922Z",
+      "kind": "sale",
+      "agent": "analyst",
+      "title": "3 payments on 2026-12-03: 61 EUR",
+      "detail": null,
+      "url": null
+    },
+    {
+      "id": "sales_2026-12-02",
+      "at": "2026-12-02T20:15:38.073Z",
+      "kind": "sale",
+      "agent": "analyst",
+      "title": "5 payments on 2026-12-02: 95 EUR",
+      "detail": null,
+      "url": null
+    },
+    {
+      "id": "sales_2026-12-01",
+      "at": "2026-12-01T23:30:08.645Z",
+      "kind": "sale",
+      "agent": "analyst",
+      "title": "6 payments on 2026-12-01: 116 EUR",
+      "detail": null,
+      "url": null
+    },
+    {
+      "id": "rec_mx4jg0pi_et",
+      "at": "2026-11-30T20:20:47.204Z",
+      "kind": "subscription",
+      "agent": "analyst",
+      "title": "A subscription was cancelled",
+      "detail": null,
+      "url": null
+    },
+    {
+      "id": "rec_mx4jg0pi_eu",
+      "at": "2026-11-30T18:38:07.868Z",
+      "kind": "subscription",
+      "agent": "analyst",
+      "title": "A subscription was cancelled",
+      "detail": null,
+      "url": null
+    },
+    {
+      "id": "sales_2026-11-30",
+      "at": "2026-11-30T17:00:47.234Z",
+      "kind": "sale",
+      "agent": "analyst",
+      "title": "4 payments on 2026-11-30: 80 EUR",
+      "detail": null,
+      "url": null
+    },
+    {
+      "id": "sales_2026-11-29",
+      "at": "2026-11-29T11:52:58.495Z",
+      "kind": "sale",
+      "agent": "analyst",
+      "title": "2 payments on 2026-11-29: 40 EUR",
+      "detail": null,
+      "url": null
+    },
+    {
+      "id": "sales_2026-11-28",
+      "at": "2026-11-28T15:07:12.170Z",
+      "kind": "sale",
+      "agent": "analyst",
+      "title": "4 payments on 2026-11-28: 78 EUR",
+      "detail": null,
+      "url": null
+    },
+    {
+      "id": "sales_2026-11-27",
+      "at": "2026-11-27T13:43:35.860Z",
+      "kind": "sale",
+      "agent": "analyst",
+      "title": "3 payments on 2026-11-27: 59 EUR",
+      "detail": null,
+      "url": null
+    },
+    {
+      "id": "sales_2026-11-26",
+      "at": "2026-11-26T14:50:48.964Z",
+      "kind": "sale",
+      "agent": "analyst",
+      "title": "4 payments on 2026-11-26: 80 EUR",
+      "detail": null,
+      "url": null
+    },
+    {
+      "id": "sales_2026-11-25",
+      "at": "2026-11-25T23:16:16.713Z",
+      "kind": "sale",
+      "agent": "analyst",
+      "title": "6 payments on 2026-11-25: 122 EUR",
+      "detail": null,
+      "url": null
+    },
+    {
+      "id": "rec_mwxe8rdi_dy",
+      "at": "2026-11-25T21:39:22.696Z",
+      "kind": "subscription",
+      "agent": "analyst",
+      "title": "A subscription was cancelled",
+      "detail": null,
+      "url": null
+    },
+    {
+      "id": "sales_2026-11-24",
+      "at": "2026-11-24T22:28:09.492Z",
+      "kind": "sale",
+      "agent": "analyst",
+      "title": "10 payments on 2026-11-24: 200 EUR",
+      "detail": null,
+      "url": null
+    },
+    {
+      "id": "rec_mwujd21i_dc",
+      "at": "2026-11-24T08:43:40.343Z",
+      "kind": "subscription",
+      "agent": "analyst",
+      "title": "A subscription was cancelled",
+      "detail": null,
+      "url": null
+    },
+    {
+      "id": "sales_2026-11-23",
+      "at": "2026-11-23T22:05:23.679Z",
+      "kind": "sale",
+      "agent": "analyst",
+      "title": "7 payments on 2026-11-23: 143 EUR",
+      "detail": null,
+      "url": null
+    },
+    {
+      "id": "rec_mwt3x7di_cw",
+      "at": "2026-11-23T09:08:45.436Z",
+      "kind": "subscription",
+      "agent": "analyst",
+      "title": "A subscription was cancelled",
+      "detail": null,
+      "url": null
+    },
+    {
+      "id": "sales_2026-11-22",
+      "at": "2026-11-22T22:46:54.146Z",
+      "kind": "sale",
+      "agent": "analyst",
+      "title": "4 payments on 2026-11-22: 76 EUR",
+      "detail": null,
+      "url": null
+    }
+  ],
+  "topics": [
+    {
+      "topic_id": "price-increases-for-business-sms-and-push-notifi",
+      "query": "Price increases for business SMS and push notification delivery in Europe",
+      "area": "costs",
+      "why": "Every shift swap sends notifications: dearer messages raise what one customer costs to serve, for us and for every competitor.",
+      "added_by": "scout",
+      "added_at": "2026-10-04T10:12:32.022Z",
+      "status": "active",
+      "monitored": true,
+      "signals": 4,
+      "last_signal_at": "2026-12-03T10:12:32.072Z"
+    },
+    {
+      "topic_id": "restaurant-and-cafe-closures-or-bankruptcies-in-",
+      "query": "Restaurant and café closures or bankruptcies in Finland",
+      "area": "demand",
+      "why": "Our customers are small restaurants: fewer of them means fewer buyers.",
+      "added_by": "scout",
+      "added_at": "2026-10-04T10:12:32.022Z",
+      "status": "active",
+      "monitored": true,
+      "signals": 1,
+      "last_signal_at": "2026-10-31T10:12:32.021Z"
+    },
+    {
+      "topic_id": "changes-to-working-time-or-shift-change-rules-fo",
+      "query": "Changes to working time or shift change rules for hospitality staff in Finland",
+      "area": "rules",
+      "why": "A rule on how shifts may be changed alters what the product has to do.",
+      "added_by": "scout",
+      "added_at": "2026-10-04T10:12:32.022Z",
+      "status": "active",
+      "monitored": true,
+      "signals": 0,
+      "last_signal_at": null
+    },
+    {
+      "topic_id": "a-new-shift-scheduling-or-shift-swap-app-for-res",
+      "query": "A new shift scheduling or shift swap app for restaurants launching",
+      "area": "competitors",
+      "why": "A newcomer is a competitor the research could not know about.",
+      "added_by": "scout",
+      "added_at": "2026-10-04T10:12:32.022Z",
+      "status": "active",
+      "monitored": true,
+      "signals": 1,
+      "last_signal_at": "2026-12-03T10:12:32.072Z"
+    },
+    {
+      "topic_id": "minimum-wage-changes-for-restaurant-staff-in-fin",
+      "query": "Minimum wage changes for restaurant staff in Finland",
+      "area": "rules",
+      "why": "Dearer staff makes owners watch every shift.",
+      "added_by": "founder",
+      "added_at": "2026-12-03T10:12:32.106Z",
+      "status": "active",
+      "monitored": false,
+      "signals": 0,
+      "last_signal_at": null
+    }
+  ],
+  "signals": [
+    {
+      "id": "rec_mx7ebq3s_gh",
+      "at": "2026-12-03T10:12:32.072Z",
+      "topic_id": "price-increases-for-business-sms-and-push-notifi",
+      "area": "costs",
+      "title": "Carriers announce another business SMS fee rise for January (demo)",
+      "url": "https://news.example/sms-fees-january",
+      "summary": "Business messaging gets dearer again in the new year. (made up for the demo)",
+      "importance": 5,
+      "source": "demo",
+      "hint": "check_unit_cost"
+    },
+    {
+      "id": "rec_mx7ebq3s_gi",
+      "at": "2026-12-03T10:12:32.072Z",
+      "topic_id": "a-new-shift-scheduling-or-shift-swap-app-for-res",
+      "area": "competitors",
+      "title": "RotaPilot: shift swaps for small restaurants, flat price per location (demo)",
+      "url": "https://rotapilot.example/",
+      "summary": "RotaPilot lets café and restaurant staff swap shifts from their phones. One flat price per location, no per-user fees. A made-up company for the demo.",
+      "importance": 4,
+      "source": "demo",
+      "hint": "recheck_competitors"
+    },
+    {
+      "id": "rec_mwbymzdi_9o",
+      "at": "2026-11-11T10:12:32.021Z",
+      "topic_id": "price-increases-for-business-sms-and-push-notifi",
+      "area": "costs",
+      "title": "Carriers add a surcharge on business SMS and push delivery (demo)",
+      "url": "https://news.example/carrier-surcharge",
+      "summary": "A second rise in two months for businesses that send notifications. (made up for the demo)",
+      "importance": 4,
+      "source": "demo",
+      "hint": "check_unit_cost"
+    },
+    {
+      "id": "rec_mvw8sm1i_6q",
+      "at": "2026-10-31T10:12:32.021Z",
+      "topic_id": "restaurant-and-cafe-closures-or-bankruptcies-in-",
+      "area": "demand",
+      "title": "Restaurant bankruptcies in Finland at a five-year high (demo)",
+      "url": "https://news.example/restaurant-bankruptcies",
+      "summary": "More small restaurants closed this quarter than in any since 2021. (made up for the demo)",
+      "importance": 4,
+      "source": "demo",
+      "hint": "watch_demand"
+    },
+    {
+      "id": "rec_mvdo2jdi_3r",
+      "at": "2026-10-18T10:12:32.021Z",
+      "topic_id": "price-increases-for-business-sms-and-push-notifi",
+      "area": "costs",
+      "title": "Messaging platforms pass the carrier fee rise on to app makers (demo)",
+      "url": "https://news.example/platforms-pass-on-fees",
+      "summary": "Notification providers say app makers will pay more per message. (made up for the demo)",
+      "importance": 4,
+      "source": "demo",
+      "hint": "check_unit_cost"
+    },
+    {
+      "id": "rec_mvc8mopi_3d",
+      "at": "2026-10-17T10:12:32.021Z",
+      "topic_id": "price-increases-for-business-sms-and-push-notifi",
+      "area": "costs",
+      "title": "European carriers raise business SMS fees from next month (demo)",
+      "url": "https://news.example/sms-fees-rise",
+      "summary": "Mobile carriers in several EU countries will charge more for business SMS. (made up for the demo)",
+      "importance": 5,
+      "source": "demo",
+      "hint": "check_unit_cost"
+    }
+  ],
+  "jobs": {
+    "sales": {
+      "last_run_at": "2026-12-03T10:12:32.092Z",
+      "last_status": "ok",
+      "detail": "2 new payments (2 new customers)."
+    },
+    "watch": {
+      "last_run_at": "2026-12-03T10:12:32.103Z",
+      "last_status": "ok",
+      "detail": "Keenable monitors watch 8 of 8 pricing pages (8 new). Read 8 of 8 pricing pages; 1 price change."
+    },
+    "signals": {
+      "last_run_at": "2026-12-03T10:12:32.104Z",
+      "last_status": "ok",
+      "detail": "Watching 4 things that could move this market, 4 with a Keenable monitor. 2 new signals: Carriers announce another business SMS fee rise for January (demo); RotaPilot: shift swaps for small restaurants, flat price per location (demo)."
+    },
+    "discover": {
+      "last_run_at": "2026-12-03T10:12:32.104Z",
+      "last_status": "ok",
+      "detail": "3 searches, 6 results: no competitor that is not already on the list."
+    },
+    "pricing": {
+      "last_run_at": "2026-12-03T10:12:32.093Z",
+      "last_status": "ok",
+      "detail": "Proposed 21 → 18 EUR (market_moved)."
+    },
+    "backfill": {
+      "last_run_at": "2026-12-03T10:12:32.091Z",
+      "last_status": "ok",
+      "detail": "Read 36 past copies of 6 pricing page(s): 16 new price reading(s), 0 without usable prices."
+    }
+  },
+  "progress": null,
+  "settings": {
+    "pricing_mode": "approve",
+    "guardrails": {
+      "min_price": 14.94,
+      "max_price": null,
+      "max_step_pct": 0.15,
+      "cooldown_hours": 24
+    },
+    "position_pct": -0.29,
+    "target_margin": 0.7,
+    "watch_interval_minutes": 60,
+    "sales_interval_minutes": 2,
+    "keenable_monitors": true
+  },
+  "capabilities": {
+    "time_machine": "ok",
+    "page_monitors": "ok",
+    "webhooks": "off",
+    "llm": "ok"
+  },
+  "plan": {
+    "offered": true,
+    "required": false,
+    "status": "active",
+    "price": 29,
+    "currency": "EUR",
+    "checkout_url": null,
+    "since": "2026-12-03T10:12:32.100Z"
+  },
+  "creem": {
+    "env": "demo",
+    "store_id": null,
+    "claim_url": null,
+    "own_sandbox": false
+  },
+  "landing": null
+}

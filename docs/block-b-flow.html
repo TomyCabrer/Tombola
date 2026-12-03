@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Block B · how it works</title>
+<!--
+  Flow chart of block B in the style of docs/roadmap.jpg.
+  Open the file to play the animation. Click to pause.
+  Add ?static to the URL for the still picture (all steps shown).
+  Add ?capture to drive it frame by frame: window.seek(seconds), window.DURATION.
+-->
+<style>
+  html, body { margin: 0; background: #fff; }
+  body { display: flex; justify-content: center; }
+  svg { display: block; width: 100vw; max-width: 1680px; height: auto;
+        font-family: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  .cap { font-family: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif; color: #1e1e1e; }
+  .cap .k { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #6b6b6b; margin-bottom: 8px; }
+  .cap h3 { font-size: 22px; font-weight: 600; margin: 0 0 10px; line-height: 1.2; }
+  .cap p { font-size: 15.5px; line-height: 1.45; margin: 0 0 10px; color: #333; }
+</style>
+</head>
+<body>
+<svg id="stage" viewBox="0 0 1680 1000" width="1680" height="1000" role="img"
+     aria-label="Flow chart: how block B researches an idea and decides whether to keep building"></svg>
+<script>
+const NS = 'http://www.w3.org/2000/svg';
+const C = { ink: '#1e1e1e', red: '#e5484d', green: '#3fc24f', darkred: '#9c1c1c', grey: '#6b6b6b',
+            pass: '#2b9a3e', fail: '#d93036' };
+const svg = document.getElementById('stage');
+const el = (n, a = {}, parent = svg) => {
+  const e = document.createElementNS(NS, n);
+  for (const k in a) e.setAttribute(k, a[k]);
+  parent.appendChild(e);
+  return e;
+};
+const txt = (x, y, s, o = {}, parent = svg) => {
+  const e = el('text', { x, y, 'font-size': o.size || 13, 'font-weight': o.weight || 400,
+    fill: o.fill || C.ink, 'text-anchor': o.anchor || 'start' }, parent);
+  e.textContent = s;
+  return e;
+};
+
+/* ---------- canvas: white board with a dot grid ---------- */
+const defs = el('defs');
+const pat = el('pattern', { id: 'dots', width: 24, height: 24, patternUnits: 'userSpaceOnUse' }, defs);
+el('circle', { cx: 12, cy: 12, r: 1.1, fill: '#d2d2d2' }, pat);
+for (const k of ['ink', 'red', 'green', 'darkred']) {
+  const m = el('marker', { id: 'h-' + k, viewBox: '-13 -8 15 16', markerWidth: 15, markerHeight: 16,
+    refX: 0, refY: 0, orient: 'auto-start-reverse', markerUnits: 'userSpaceOnUse' }, defs);
+  el('path', { d: 'M-10 -6 L0 0 L-10 6', fill: 'none', stroke: C[k], 'stroke-width': 1.9,
+    'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, m);
+}
+el('rect', { x: 0, y: 0, width: 1680, height: 1000, fill: '#fff' });
+el('rect', { x: 0, y: 0, width: 1680, height: 1000, fill: 'url(#dots)' });
+
+/* ---------- the two blocks of the roadmap ---------- */
+el('rect', { x: 70, y: 30, width: 620, height: 160, rx: 5, fill: 'rgba(229,72,77,.11)', stroke: C.red, 'stroke-width': 2 });
+el('rect', { x: 70, y: 210, width: 1160, height: 590, rx: 5, fill: 'rgba(63,194,79,.10)', stroke: C.green, 'stroke-width': 2 });
+txt(674, 52, 'A · Founder input', { weight: 600, fill: '#c9353b', anchor: 'end' });
+txt(1214, 236, 'B · Research and decision', { weight: 600, fill: '#2b9a3e', anchor: 'end' });
+
+const gArrows = el('g'), gBoxes = el('g'), gNotes = el('g');
+
+/* ---------- boxes ---------- */
+const BW = 200, BH = 92;
+const boxes = {
+  ask:     { x: 130,  y: 64,  t: 'We ask questions',     s: 'only what is missing',         tag: 'LLM' },
+  give:    { x: 410,  y: 64,  t: 'Provide data',         s: 'founder confirms the profile' },
+  plan:    { x: 130,  y: 258, t: 'Plan the searches',    s: 'profile → research plan',      tag: 'LLM' },
+  agent:   { x: 130,  y: 396, t: 'Research agent',       s: 'picks, reads, records facts',  tag: 'LLM' },
+  keen:    { x: 410,  y: 396, t: 'Keenable',             s: 'search · pages · prices',      tag: 'WEB' },
+  gates:   { x: 130,  y: 534, t: 'Four gates',           s: 'unsourced facts rejected',     tag: 'CODE' },
+  report:  { x: 130,  y: 672, t: 'Market report',        s: 'facts unchanged',              tag: 'CODE' },
+  sheet:   { x: 410,  y: 672, t: 'Fact sheet',           s: 'labels only, no maths',        tag: 'LLM' },
+  checks:  { x: 690,  y: 672, t: 'Six checks',           s: 'fixed rules',                  tag: 'CODE' },
+  verdict: { x: 970,  y: 672, t: 'Do we keep building?', s: '',                             tag: 'CODE' },
+  prop:    { x: 970,  y: 850, t: 'Binding proposition',  s: 'plan + pricing · block C',     tag: 'LLM' },
+  build:   { x: 1420, y: 850, w: 220, t: 'Build the interface and', t2: 'payment wall with Creem' },
+};
+function pill(x, y, label, parent) {
+  const w = { LLM: 34, CODE: 44, WEB: 38 }[label];
+  const dark = label === 'LLM';
+  const a = { x, y, width: w, height: 16, rx: 8, fill: dark ? C.ink : '#fff', stroke: C.ink, 'stroke-width': 1.2 };
+  if (label === 'WEB') a['stroke-dasharray'] = '3 2.4';
+  el('rect', a, parent);
+  const t = txt(x + w / 2, y + 11.6, label, { size: 9.5, weight: 700, fill: dark ? '#fff' : C.ink, anchor: 'middle' }, parent);
+  t.setAttribute('letter-spacing', '.6');
+  return w;
+}
+for (const id in boxes) {
+  const b = boxes[id], w = b.w || BW, h = b.h || BH, cx = b.x + w / 2;
+  b.g = el('g', {}, gBoxes);
+  b.sh = el('rect', { x: b.x + 5, y: b.y + 6, width: w, height: h, rx: 6, fill: C.ink, opacity: 0 }, b.g);
+  b.hi = el('rect', { x: b.x, y: b.y, width: w, height: h, rx: 6, fill: '#fff', opacity: 0 }, b.g);
+  b.r = el('rect', { x: b.x, y: b.y, width: w, height: h, rx: 6, fill: C.ink, 'fill-opacity': .09, stroke: C.ink, 'stroke-width': 2 }, b.g);
+  if (b.tag) pill(b.x + 10, b.y + 10, b.tag, b.g);
+  if (b.t2) {
+    txt(cx, b.y + 42, b.t, { size: 16, anchor: 'middle' }, b.g);
+    txt(cx, b.y + 63, b.t2, { size: 16, anchor: 'middle' }, b.g);
+  } else {
+    txt(cx, b.y + 52, b.t, { size: 16.5, anchor: 'middle' }, b.g);
+    b.sub = txt(cx, b.y + 72, b.s, { size: 12.5, fill: '#5a5a5a', anchor: 'middle' }, b.g);
+  }
+}
+
+/* ---------- arrows: straight runs with rounded corners, open heads ---------- */
+function rpath(p, r = 12) {
+  let d = `M${p[0][0]} ${p[0][1]}`;
+  for (let i = 1; i < p.length - 1; i++) {
+    const [x0, y0] = p[i - 1], [x1, y1] = p[i], [x2, y2] = p[i + 1];
+    const d1 = Math.hypot(x1 - x0, y1 - y0), d2 = Math.hypot(x2 - x1, y2 - y1);
+    const rr = Math.min(r, d1 / 2, d2 / 2);
+    d += ` L${x1 - (x1 - x0) / d1 * rr} ${y1 - (y1 - y0) / d1 * rr}`;
+    d += ` Q${x1} ${y1} ${x1 + (x2 - x1) / d2 * rr} ${y1 + (y2 - y1) / d2 * rr}`;
+  }
+  const l = p[p.length - 1];
+  return d + ` L${l[0]} ${l[1]}`;
+}
+const arrows = {
+  a_ag:   { c: 'ink',     pts: [[330, 110], [410, 110]], both: true },
+  a_in:   { c: 'ink',     pts: [[230, 156], [230, 258]] },
+  a_pa:   { c: 'red',     pts: [[230, 350], [230, 396]] },
+  a_ak:   { c: 'red',     pts: [[330, 430], [410, 430]], both: true },
+  a_agt:  { c: 'red',     pts: [[230, 488], [230, 534]] },
+  a_rej:  { c: 'red',     pts: [[330, 580], [370, 580], [370, 466], [330, 466]], dash: true },
+  a_gr:   { c: 'red',     pts: [[230, 626], [230, 672]] },
+  a_rs:   { c: 'red',     pts: [[330, 718], [410, 718]] },
+  a_sc:   { c: 'red',     pts: [[610, 718], [690, 718]] },
+  a_cv:   { c: 'red',     pts: [[890, 718], [970, 718]] },
+  a_loop: { c: 'red',     pts: [[1170, 718], [1290, 718], [1290, 110], [610, 110]] },
+  a_yes:  { c: 'green',   pts: [[1070, 764], [1070, 850]] },
+  a_cd:   { c: 'darkred', pts: [[1170, 896], [1420, 896]] },
+};
+for (const id in arrows) {
+  const a = arrows[id];
+  const at = { d: rpath(a.pts), fill: 'none', stroke: C[a.c], 'stroke-width': 1.9, 'stroke-linecap': 'round',
+    'marker-end': `url(#h-${a.c})` };
+  if (a.both) at['marker-start'] = `url(#h-${a.c})`;
+  if (a.dash) at['stroke-dasharray'] = '6 5';
+  a.path = el('path', at, gArrows);
+}
+
+/* ---------- notes written next to the boxes ---------- */
+const notes = {};
+const note = (id) => (notes[id] = el('g', {}, gNotes));
+txt(244, 240, 'confirmed idea profile', { size: 12.5, fill: C.grey }, note('n_profile'));
+
+note('n_keen');
+txt(632, 424, 'budget: 40 units per idea', {}, notes.n_keen);
+txt(632, 443, '1 unit per search or page read', { fill: C.grey }, notes.n_keen);
+const counter = txt(632, 468, '', { weight: 600 }, notes.n_keen);
+
+txt(382, 513, 'rejected, with the reason', { size: 12.5, fill: '#c9353b' }, note('n_rej'));
+
+const GATES = [
+  ['Source', 'the URL came from Keenable'],
+  ['Price', 'the number is on the cited page'],
+  ['Quote', 'the words are on the cited page'],
+  ['Empty space', 'only after 4 searches'],
+];
+GATES.forEach(([k, v], i) => {
+  const t = txt(392, 549 + 19 * i, '', {}, note('g' + i));
+  const n = el('tspan', { fill: C.grey }, t); n.textContent = (i + 1) + '  ';
+  const b = el('tspan', { 'font-weight': 600 }, t); b.textContent = k + ': ';
+  const r = el('tspan', {}, t); r.textContent = v;
+});
+
+const CHECKS = [
+  ['Market', 'pass'], ['Competition', 'weak'], ['Differentiation', 'fail, fixable'],
+  ['Unit economics', 'pass'], ['Willingness to pay', 'pass'], ['Founder fit', 'unknown'],
+];
+note('n_checks');
+const results = CHECKS.map(([k, v], i) => {
+  txt(692, 531 + 19 * i, k, {}, notes.n_checks);
+  const colour = v === 'pass' ? C.pass : v.startsWith('fail') ? C.fail : C.grey;
+  return txt(838, 531 + 19 * i, v, { weight: 600, fill: colour }, notes.n_checks);
+});
+const checkSum = txt(692, 652, '', { size: 12.5, fill: C.grey }, notes.n_checks);
+
+note('n_verdict');
+txt(972, 633, 'Yes = nothing fails and', {}, notes.n_verdict);
+txt(972, 652, 'at least 3 checks pass', {}, notes.n_verdict);
+
+note('n_loop');
+const loopRows = [
+  'Not yet → what to change',
+  'Can’t tell yet → open questions',
+  'No → pivots',
+].map((s, i) => txt(1308, 612 + 19 * i, s, {}, notes.n_loop));
+txt(1308, 675, 'back to the founder · up to 3 rounds', { size: 12.5, fill: C.grey }, notes.n_loop);
+
+txt(1084, 829, 'Yes', { size: 16 }, note('n_yes'));
+
+/* ---------- title, key and caption on the right ---------- */
+txt(1330, 66, 'How block B decides', { size: 23, weight: 600 });
+txt(1330, 88, 'the green block of the roadmap, opened up', { fill: C.grey });
+[['LLM', 'the model chooses, reads and labels'],
+ ['CODE', 'code counts, checks and decides'],
+ ['WEB', 'Keenable, the only web source']].forEach(([k, v], i) => {
+  pill(1330, 110 + 25 * i, k, svg);
+  txt(1384, 122 + 25 * i, v, {});
+});
+const fo = el('foreignObject', { x: 1330, y: 214, width: 322, height: 350 });
+const cap = document.createElement('div');
+cap.className = 'cap';
+fo.appendChild(cap);
+
+const token = el('circle', { r: 6.5, fill: C.red, stroke: '#fff', 'stroke-width': 2.5, opacity: 0 });
+
+/* ---------- timeline (seconds) ---------- */
+const DURATION = 37;
+const R2 = 27.6;            // round 2 starts
+const LIT = {               // when each part is first reached
+  ask: 0, give: 0, a_ag: 0,
+  a_in: 2.0, n_profile: 2.0, plan: 2.8,
+  a_pa: 5.0, agent: 5.5, a_ak: 5.9, keen: 5.9, n_keen: 5.9,
+  a_agt: 9.2, gates: 9.7, g0: 10.0, g1: 10.4, g2: 10.8, g3: 11.2, a_rej: 11.7, n_rej: 11.7,
+  a_gr: 13.6, report: 14.1,
+  a_rs: 16.0, sheet: 16.5,
+  a_sc: 18.4, checks: 18.9, n_checks: 18.9,
+  a_cv: 22.4, verdict: 22.9, n_verdict: 22.9,
+  a_loop: 24.6, n_loop: 24.6,
+  a_yes: 31.4, n_yes: 31.4, prop: 32.0, a_cd: 33.2, build: 33.9,
+};
+const RESULT_AT = [19.2, 19.55, 19.9, 20.25, 20.6, 20.95];
+const ACT = [               // box, from, to: the step being worked on
+  ['ask', 0, 2.0], ['give', 0, 2.0], ['plan', 2.8, 5.0],
+  ['agent', 5.5, 9.2], ['keen', 5.9, 9.1],
+  ['gates', 9.7, 11.7], ['agent', 12.5, 12.9], ['gates', 13.3, 13.6],
+  ['report', 14.1, 16.0], ['sheet', 16.5, 18.4], ['checks', 18.9, 22.4],
+  ['verdict', 22.9, 24.6], ['give', 26.2, R2],
+  ['verdict', 30.0, 31.4], ['prop', 32.0, 33.2], ['build', 33.9, 35.4],
+];
+const MOVES = [             // arrow, from, to, backwards
+  ['a_in', 2.0, 2.8], ['a_pa', 5.0, 5.5],
+  ['a_ak', 5.9, 6.4], ['a_ak', 6.4, 6.9, 1], ['a_ak', 7.0, 7.5], ['a_ak', 7.5, 8.0, 1], ['a_ak', 8.1, 8.6], ['a_ak', 8.6, 9.1, 1],
+  ['a_agt', 9.2, 9.7], ['a_rej', 11.7, 12.5], ['a_agt', 12.9, 13.3],
+  ['a_gr', 13.6, 14.1], ['a_rs', 16.0, 16.5], ['a_sc', 18.4, 18.9], ['a_cv', 22.4, 22.9],
+  ['a_loop', 24.6, 26.2],
+  ['a_yes', 31.4, 32.0], ['a_cd', 33.2, 33.9],
+];
+// Round 2: the same path again, quickly.
+[['a_ag', 'ask', 1], ['a_in', 'plan'], ['a_pa', 'agent'], ['a_agt', 'gates'], ['a_gr', 'report'],
+ ['a_rs', 'sheet'], ['a_sc', 'checks'], ['a_cv', 'verdict']].forEach(([arrow, box, back], i) => {
+  const t0 = R2 + .3 * i;
+  MOVES.push([arrow, t0, t0 + .3, back]);
+  if (box !== 'verdict') ACT.push([box, t0 + .3, t0 + .6]);
+});
+const CAPS = [
+  [0,    'Block A', 'The founder confirms', 'We ask only for what is missing. Nothing reaches block B until the founder confirms the idea profile.'],
+  [2.6,  'Step 1 of 7 · model', 'Plan the searches', 'The model turns the confirmed profile into a research plan: likely competitors, the first searches, the facts the decision needs.'],
+  [5.3,  'Step 2 of 7 · model + Keenable', 'Research', 'The model picks the next search or page, reads what Keenable returns and records facts. It has 40 units to spend per idea.'],
+  [9.5,  'Step 3 of 7 · code', 'Four gates', 'A fact is kept only if its source, its price or its quote is in what Keenable returned in this run. A rejected record goes back with the reason.'],
+  [13.9, 'Step 4 of 7 · code', 'Market report', 'Competitors, prices, market size and demand, each with its source. Duplicates are merged. Prices and figures are never rewritten.'],
+  [16.3, 'Step 5 of 7 · model', 'Fact sheet', 'The model labels the evidence: direct or adjacent rival, clear or partial gap, which plans compare. It gives no score and does no maths.'],
+  [18.7, 'Step 6 of 7 · code', 'Six checks', 'Fixed rules work out the price floor, the market price and the share of the market the goal needs. Shown: ShiftSwap, round 1.'],
+  [22.7, 'Step 7 of 7 · code', 'Verdict: not yet', '3 of 6 checks pass and the one that fails can be fixed. The model never sees the verdict.'],
+  [24.8, 'Round 1 ends', 'Back to the founder', 'With the change that would get the idea to a yes, and the questions that are still open.'],
+  [R2,   'Round 2', 'Block B runs again', 'The founder updates the profile. Competitors are checked again against the new difference.'],
+  [30.0, 'Verdict: yes', 'On to block C', 'Nothing fails and at least 3 checks pass. Only a yes moves on, and it carries its weak points with it as risks.'],
+];
+const STATIC_CAP = ['One run', 'Model reads, code decides',
+  '6 to 8 minutes, about $1 of Claude usage and 40 to 55 Keenable requests.',
+  'The model never scores the idea and never sees the verdict. The same fact sheet always gives the same answer.'];
+
+/* ---------- drawing one moment ---------- */
+const DIM = .2;
+const clamp = (x) => Math.max(0, Math.min(1, x));
+const ease = (x) => (x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2);
+const fadeIn = (t, at, d = .35) => ease(clamp((t - at) / d));
+const litOf = (id, t) => (t === null ? 1 : id in LIT ? fadeIn(t, LIT[id]) : 0);
+function activeOf(id, t) {
+  if (t === null) return 0;
+  let a = 0;
+  for (const [k, t0, t1] of ACT) if (k === id) a = Math.max(a, Math.min(clamp((t - t0) / .18), clamp((t1 - t) / .25)));
+  return a;
+}
+let capShown = -2;
+function setCap(i, alpha) {
+  if (i !== capShown) {
+    capShown = i;
+    const c = i < 0 ? STATIC_CAP : CAPS[i].slice(1);
+    cap.innerHTML = '';
+    const k = document.createElement('div'); k.className = 'k'; k.textContent = c[0]; cap.appendChild(k);
+    const h = document.createElement('h3'); h.textContent = c[1]; cap.appendChild(h);
+    for (const s of c.slice(2)) { const p = document.createElement('p'); p.textContent = s; cap.appendChild(p); }
+  }
+  cap.style.opacity = alpha;
+}
+function render(t) {        // t in seconds, or null for the still picture
+  for (const id in boxes) {
+    const b = boxes[id], a = activeOf(id, t);
+    b.g.setAttribute('opacity', DIM + (1 - DIM) * litOf(id, t));
+    b.r.setAttribute('stroke-width', 2 + 1.6 * a);
+    b.r.setAttribute('fill-opacity', .09 * (1 - a));
+    b.hi.setAttribute('opacity', a);
+    b.sh.setAttribute('opacity', .14 * a);
+  }
+  for (const id in arrows) arrows[id].path.setAttribute('opacity', DIM + (1 - DIM) * litOf(id, t));
+  for (const id in notes) notes[id].setAttribute('opacity', litOf(id, t));
+
+  // Keenable units spent
+  counter.textContent = t === null ? '' : `used so far: ${t < 6.4 ? 0 : t < 7.5 ? 8 : t < 8.6 ? 16 : 24} / 40`;
+
+  // results of the six checks: only in round 1 of the animation
+  results.forEach((r, i) => r.setAttribute('opacity', t === null ? 0 : fadeIn(t, RESULT_AT[i]) * (1 - fadeIn(t, R2))));
+  if (t === null) { checkSum.textContent = 'each one: pass, weak, fail or unknown'; checkSum.setAttribute('opacity', 1); }
+  else { checkSum.textContent = '3 of 6 pass · ShiftSwap, round 1'; checkSum.setAttribute('opacity', fadeIn(t, 21.4) * (1 - fadeIn(t, R2))); }
+
+  // the verdict itself
+  const v = boxes.verdict.sub;
+  if (t === null) { v.textContent = 'one of four verdicts'; v.setAttribute('fill', '#5a5a5a'); v.setAttribute('font-weight', 400); v.setAttribute('opacity', 1); }
+  else {
+    const yes = t >= 30.1;
+    v.textContent = yes ? 'Yes' : 'Not yet';
+    v.setAttribute('fill', yes ? C.pass : C.fail);
+    v.setAttribute('font-weight', 700);
+    v.setAttribute('font-size', 15);
+    v.setAttribute('opacity', yes ? fadeIn(t, 30.1) : fadeIn(t, 23.1) * (1 - fadeIn(t, R2)));
+  }
+  loopRows[0].setAttribute('font-weight', t !== null && t >= 24.6 && t < R2 ? 700 : 400);
+
+  // the dot that travels along the arrows
+  let mv = null;
+  if (t !== null) for (const m of MOVES) if (t >= m[1] && t < m[2]) mv = m;
+  if (mv) {
+    const a = arrows[mv[0]], p = ease((t - mv[1]) / (mv[2] - mv[1]));
+    const pt = a.path.getPointAtLength((mv[3] ? 1 - p : p) * a.path.getTotalLength());
+    token.setAttribute('cx', pt.x); token.setAttribute('cy', pt.y);
+    token.setAttribute('fill', C[a.c]); token.setAttribute('opacity', 1);
+  } else token.setAttribute('opacity', 0);
+
+  // caption
+  if (t === null) setCap(-1, 1);
+  else {
+    let i = 0;
+    for (let j = 0; j < CAPS.length; j++) if (t >= CAPS[j][0]) i = j;
+    setCap(i, fadeIn(t, CAPS[i][0], .3));
+  }
+}
+
+/* ---------- modes ---------- */
+const q = location.search;
+window.DURATION = DURATION;
+window.seek = render;
+if (q.includes('static')) render(null);
+else if (q.includes('capture')) render(0);
+else {
+  let t = 0, last = null, paused = false;
+  addEventListener('click', () => { paused = !paused; });
+  const tick = (ts) => {
+    if (last !== null && !paused) t = (t + (ts - last) / 1000) % DURATION;
+    last = ts;
+    render(t);
+    requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>

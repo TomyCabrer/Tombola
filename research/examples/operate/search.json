@@ -1,0 +1,38 @@
+{
+  "schema_version": "operate-search/v1",
+  "query": "shift scheduling software pricing",
+  "as_of": null,
+  "results": [
+    {
+      "title": "RotaPilot pricing",
+      "url": "https://rotapilot.example/pricing",
+      "snippet": "Plans and prices of RotaPilot. (demo result for \"shift scheduling software pricing\")",
+      "published_at": null
+    },
+    {
+      "title": "7shifts pricing",
+      "url": "https://www.7shifts.com/pricing",
+      "snippet": "Plans and prices of 7shifts. (demo result for \"shift scheduling software pricing\")",
+      "published_at": null
+    },
+    {
+      "title": "Deputy pricing",
+      "url": "https://www.deputy.com/pricing",
+      "snippet": "Plans and prices of Deputy. (demo result for \"shift scheduling software pricing\")",
+      "published_at": null
+    },
+    {
+      "title": "Planday pricing",
+      "url": "https://www.planday.com/pricing/",
+      "snippet": "Plans and prices of Planday. (demo result for \"shift scheduling software pricing\")",
+      "published_at": null
+    },
+    {
+      "title": "Papershift pricing",
+      "url": "https://www.papershift.com/preise",
+      "snippet": "Plans and prices of Papershift. (demo result for \"shift scheduling software pricing\")",
+      "published_at": null
+    }
+  ],
+  "pages": []
+}

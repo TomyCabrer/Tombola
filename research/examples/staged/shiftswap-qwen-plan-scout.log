@@ -1,0 +1,125 @@
+
+== plan
+
+== research
+
+-- scout: up to 34 units, open: competitors, pricing, founder's difference, customer pain, substitutes, paying customers, market size, customer size, distribution, regulation, category wording
+  search [competitors, program]: Shift scheduling where staff swap shifts among themselves Owners of independent cafes competing products -> 8 results, 8 new
+  search [pricing, program]: 7shifts official pricing -> 8 results, 8 new
+  search [substitutes, program]: Owners of small cafes build the weekly rota in spreadsheets and group chats and Spreadsheets and WhatsApp groups alternative workflows -> 8 results, 8 new
+  search [market size, program]: Shift scheduling where staff swap shifts among themselves Finland market size methodology -> 8 results, 8 new
+  search [competitors, program]: Shift scheduling where staff swap shifts among themselves 7shifts comparable providers -> 8 results, 8 new
+  search [paying customers, program]: Owners of small cafes build the weekly rota in spreadsheets and group chats and Owners of independent cafes customer spending case study -> 8 results, 6 new
+  search [category wording, program]: Shift scheduling where staff swap shifts among themselves Owners of independent cafes category terminology -> 8 results, 5 new
+  search [pricing, program]: Owners of small cafes build the weekly rota in spreadsheets and group chats and Sweden cost per unit -> 8 results, 4 new
+  search [substitutes, program]: Shift scheduling for independent cafes where staff swap shifts among themselves and the owner Germany alternative workflows -> 8 results, 6 new
+  search [founder's difference, program]: shift swap app where staff trade shifts among themselves and the manager just approves, for cafes and restaurants -> 8 results, 8 new
+  search [founder's difference, program]: työvuorojen vaihto sovelluksessa työntekijät vaihtavat vuoroja keskenään ja esihenkilö vain hyväksyy kahvila ravintola -> 8 results, 8 new
+  search [founder's difference, program]: app där personalen byter pass sinsemellan och chefen bara godkänner för café och restaurang -> 8 results, 6 new
+  search [founder's difference, program]: Schichttausch App Mitarbeiter tauschen Schichten untereinander Chef genehmigt nur Café Gastronomie -> 8 results, 8 new
+  search [founder's difference, program]: free scheduling app for small cafes with shift trading and manager approval -> 8 results, 6 new
+  search [founder's difference, program]: kostenlose Dienstplan App für kleine Cafés mit Schichttausch und Freigabe -> 8 results, 6 new
+  search [substitutes, program]: free cafe staff rota template Google Sheets shift swaps WhatsApp group -> 8 results, 7 new
+  search [competitors, program]: työvuorosuunnittelu sovellus kahvila ja ravintola pienyritys -> 8 results, 7 new
+  search [market size, program]: Tilastokeskus kahviloiden ja baarien yritysten lukumäärä ja henkilöstö toimialoittain -> 8 results, 8 new
+  search [competitors, program]: staff scheduling app for small cafes where employees trade shifts and the manager approves -> 8 results, 2 new
+  search [founder's difference, program]: shift scheduling startup for restaurants shut down or pivoted away from small independents -> 8 results, 8 new
+  search [competitors, program]: schemaläggning app för café och restaurang personal -> 8 results, 6 new
+  search [competitors, program]: Dienstplan App für Gastronomie und Cafés kleine Betriebe -> 8 results, 7 new
+  search [substitutes, program]: Dienstplan Vorlage Excel Café kostenlos Schichttausch -> 8 results, 8 new
+  search [market size, program]: SCB antal företag kaféer SNI 56 storleksklass anställda -> 8 results, 8 new
+  + competitor: Tuntivo
+  + competitor: ShiftQ
+  + competitor: tyovuorolista.fi
+  + competitor: Vendion
+  + competitor: Tidlog
+  + competitor: Mittpass
+  + competitor: Shifton
+  + competitor: Plaana
+  + competitor: Shiftfy
+  + competitor: Timepio
+  + competitor: InShift
+  + competitor: Kairos Dienstplan
+  + competitor: XoAlpha
+  + competitor: Dayswaps
+  + competitor: ShiftPriority
+  + competitor: Horella
+  read 3 page(s): price passages, word for word
+  search [market size]: Statistisches Bundesamt Anzahl Unternehmen Cafés WZ 56.30 Ausschank von Getränken Beschäftigte -> 8 results, 8 new
+  search [market size]: Tilastokeskus kahvilat ja kahvibaarit yritysten lukumäärä henkilöstö 56301 -> 8 results, 6 new
+  + competitor: 7shifts
+  + competitor: Deputy
+  + competitor: Planday
+  + customer_count: 11614 Cafés (Unternehmen) in Germany (industry_body)
+  + customer_count: 141777 Restaurants, Gaststätten, Imbissstuben, Cafés, Eissalons (WZ 56.10) enterprises in Germany (e
+  + customer_count: 29716 Restauranger, catering och barer (SNI 56) active companies in Sweden (estimate)
+  + customer_count: 1015 Kahvilat ja kahvibaarit (TOL 56302) enterprises in Finland (estimate)
+  + customer_count: 3796 Kahvila-ravintolat (TOL 56102) establishments, Tilastokeskus register in Finland (estimate)
+  + signal: Finnish vendor Tuntivo already lets staff swap shifts among themselves with supervisor approval, whi
+  + signal: Swedish vendor Mittpass sells shift swaps between colleagues with one-click manager approval to café
+  + signal: German vendor Shiftfy markets in-app staff-to-staff shift swaps with one-click manager approval for 
+  + signal: A rota guide says a spreadsheet is free and often enough for a small business with a fixed team, str
+  + signal: A café rota template publisher says most small cafés plan the rota on paper, a whiteboard or a group
+  + signal: A bar owner on Reddit describes handling swaps with Sling for scheduling and swaps and GroupMe for c
+  + signal: A glossary names the practice 'shift swapping': employees trading shifts amongst themselves, requiri
+  + signal: Finnish review publisher People Managing People calls the category 'työntekijöiden työvuorosuunnitte
+  search [market size]: antal kaféer i Sverige SCB caféverksamhet SNI 56.302 företag -> 8 results, 4 new
+  search [customer size]: durchschnittliche Anzahl Beschäftigte je Café Unternehmen Deutschland -> 8 results, 6 new
+  search [market size]: employee scheduling software market size Europe billion report -> 8 results, 8 new
+  + market_size: TAM 2550000000 USD (2024)
+  + competitor: gastromatic
+  + competitor: Personalappen
+  + competitor: Schichtwerk
+  + competitor: Weekola
+  + competitor: Shiftrio
+  + competitor: AcznTeams
+  + unknown: Count of cafés specifically in Sweden: SCB's SNI 2025 puts cafés under restaurants (56.110), so only
+  + unknown: Typical number of employees at a café in Finland, Sweden and Germany. No page with a quotable averag
+  + unknown: An up-to-date official count of cafés in Finland. The only count recorded (TOL 56302: 1,015 enterpri
+  + unknown: Non-vendor statements of what small cafés in FI/SE/DE pay for scheduling software each month. None f
+   scout done: 32 of 34 units, 43 records, 8 turns (stopped: tool_use)
+
+== report
+
+== decision
+
+Wrote examples/staged/shiftswap-qwen-plan-scout.json
+
+Evidence, by kind:
+  competitors          strong  covered        25 recorded, 5 asked for
+  pricing              strong  covered        prices for 7 of 25 competitors, 3 asked for
+  founder's difference medium  covered        19 of 25 products checked for it, 7 searches for who already offers it
+  customer pain        medium  covered        2 facts from 1 independent site and 1 vendor site
+  substitutes          medium  covered        2 facts from 0 independent sites and 2 vendor sites
+  paying customers     weak    open           nothing recorded; vendors charge for it, but no source shows a customer paying
+  market size          medium  covered        target customers counted in 1 of 3 geographies, only a broader count in Sweden, 1 published market figure
+  customer size        none    open           no source states how big a typical customer is
+  distribution         none    open           nothing recorded
+  regulation           none    open           nothing recorded
+  category wording     weak    open           2 facts from 1 independent site and 1 vendor site
+  research stopped: depth (stages: scout)
+
+Claims:
+  C1 under_evidenced  Owners of independent cafes in Finland, Sweden and Germany handle shift swap requests often enough, at least w
+  C2 contradicted     No affordable product sold to independent cafes in Finland, Sweden or Germany already lets staff arrange shift
+  C3 contradicted     Independent cafes stay with spreadsheets and WhatsApp because existing scheduling tools are too expensive, too
+  C4 no_evidence      Independent cafes pay or would pay a monthly per-location price well above the EUR 3.50 hosting and SMS cost, 
+  C5 no_evidence      There are enough independent cafes with employees in Finland, Sweden and Germany for about 300 to 500 paying l
+  C6 no_evidence      Independent cafes can be reached at low cost through channels they already use, such as POS system app marketp
+  C7 no_evidence      Working time and rota rules in Finland, Sweden and Germany allow staff-initiated swaps with owner approval and
+  C8 not_searchable   Cafe owners in these three countries would buy a scheduling tool from this founder, an early-stage newcomer, r
+
+  market              pass
+  competition         weak
+  differentiation     fail
+  unit_economics      pass
+  willingness_to_pay  pass
+  founder_fit         unknown
+  [fail] What you name as the difference, "Staff arrange shift swaps among themselves and the owner only approves them", is already offered by Tuntivo, ShiftQ, Vendion, Tidlog and 12 more, and the evidence shows no gap to move into.
+      advice: It would take a different customer or a different problem, not an adjustment to this idea.
+  [weak] 24 direct competitors, 2 of them established or funded (7shifts, gastromatic), and the evidence shows no clear gap they leave open.
+      advice: Expect to win customers from them one at a time: start with the narrowest segment where you can be the obvious choice.
+  [unknown] The profile does not say what edge the founder has.
+      advice: Say what gives you an edge, or bring in someone who has it.
+
+Verdict: no, passed 3 of 6 checks -> iterate (weak_idea) | confidence medium | coverage not met: 0 of 1 accounts of a buyer paying, from a source that is not a vendor; 1 of 2 independent sources using the category's name | Keenable 32/109 units (49 requests) | checks: 43 records accepted, 0 rejected, 0 reader answers not matching their page | LLM 11 requests, 721k in / 35k out, about $1.53 (plan $0.19, research $0.98, report $0.11, decision $0.25)

@@ -1,0 +1,62 @@
+== plan
+== research
+  read 4 page(s): price passages, word for word
+  search: number of cafes enterprises Germany Destatis Cafés Anzahl Unternehmen -> 8 results
+  search: antal kaféer i Sverige företag statistik -> 8 results
+  search: kahviloiden määrä Suomessa yritykset tilasto -> 8 results
+  + competitor: 7shifts
+  + competitor: Deputy
+  + competitor: Planday
+  + competitor: Papershift
+  read 2 page(s): How many cafés (Cafés / Kaféer och konditorier) are counted, for which year, wha
+  search: Planday shift swap employees swap shifts manager approval -> 8 results
+  search: Papershift Schichttausch Mitarbeiter tauschen Schichten App -> 8 results
+  + competitor: Planday
+  + competitor: Papershift
+  + customer_count: 11614 Cafés (umsatzsteuerpflichtige Unternehmen im Gastgewerbe), Statistisches Bundesamt via DEHOGA 
+  + customer_count: 22500 Cafés in B2B address database in Germany (commercial_directory)
+  search: Tilastokeskus baarit ja kahvilat toimiala 56.30 yritysten lukumäärä -> 8 results
+  search: Caspeco personalplanering byta pass restaurang pris -> 8 results
+  search: SCB antal företag kaféer konditorier SNI 56 restauranger statistik Visita -> 8 results
+  + competitor: Caspeco
+  + signal: Caspeco (Swedish hospitality staff scheduling + POS) reports 280 employees and over 6,500 customers 
+  + signal: 7shifts says it is trusted by 55,000+ restaurants.
+  + customer_count: 29450 Companies in SNI 56 restaurant, catering and bar activities (SCB Företagsdatabas); cafés are i
+  + customer_count: 6675 Cafés, bakeries and konditorier listed in a directory in Sweden (commercial_directory)
+  read 2 page(s): How many enterprises are in 'Baarit ja kahvilat' (56.30) or 'Kahvilat ja kahviba
+  search: Quinyx pricing plans per user small business shift swap -> 8 results
+  search: employee scheduling software market size Europe report -> 8 results
+  + market_size: TAM 2890000000 USD (2026)
+  read 1 page(s): price passages, word for word
+  search: restaurant owners complain scheduling software too expensive per user shift swaps reddit -> 8 results
+  search: Suomessa on kahviloita noin kappaletta kahvilayritysten määrä Tilastokeskus -> 8 results
+  + competitor: Shiftbase
+  + signal: A small two-location 7shifts customer complains that prices keep rising and they pay for features th
+  + signal: A restaurant owner says an online scheduling tool at about $20/month is worth it, and that staff swa
+  + signal: Per-user pricing grows painful as teams get bigger; users note Deputy charges extra for group messag
+  + signal: A buyer's guide puts typical restaurant scheduling cost for independents at $30–70 per location per 
+  search: toimiala 56302 Kahvilat ja kahvibaarit yrityksiä Suomessa määrä -> 8 results
+  read 1 page(s): How many companies are listed in industry 5630 and in 56302 (Kahvilat) in Finlan
+  + customer_count: 1420 Baarit ja kahvilat (TOL 56.30, bars and cafés) enterprises, Statistics Finland via TEM Toimiala
+  + customer_count: 12900 Food service (ravitsemistoiminta, TOL 56) enterprises in Finland (official_statistic)
+  search: kahvilat luettelo Suomi kaikki kahvilat hakemisto määrä kahvilaa paikkakunnalla -> 8 results
+  + customer_count: 2662 Cafés in Finland mapped in OpenStreetMap (amenity=cafe), including chains in Finland (commercia
+  + unknown: Share of cafés that are independent rather than chain-owned in Finland, Sweden and Germany was not f
+  + unknown: No official count of cafés alone exists for Sweden (under SNI 2025, cafés share code 56.110 with res
+  + unknown: Quinyx's own pricing and how much of its product is localized for SMB cafés were not checked. Capter
+== report
+== decision
+Wrote out/round7.json
+  market              pass
+  competition         weak
+  differentiation     fail
+  unit_economics      pass
+  willingness_to_pay  pass
+  founder_fit         unknown
+  [fail, fixable] What you name as the difference, "Staff swap shifts among themselves and the owner only approves.", is already offered by 7shifts, Deputy, Planday, Papershift and 2 more, but the evidence hints at an opening they leave.
+      advice: Reposition onto the gap: Small venues complain that existing tools keep raising prices, charge for features they do not use, and add per-user costs as teams grow.
+  [weak] 6 direct competitors, 2 of them established or funded (7shifts, Caspeco), and the evidence shows no clear gap they leave open.
+      advice: Expect to win customers from them one at a time: start with the narrowest segment where you can be the obvious choice.
+  [unknown] The profile does not say what edge the founder has.
+      advice: Say what gives you an edge, or bring in someone who has it.
+Verdict: not_yet, passed 3 of 6 checks -> iterate (weak_idea) | coverage met | Keenable 24/40 units (44 requests) | checks: 25 records accepted, 0 rejected, 0 reader answers not matching their page | LLM 14 requests, 532k in / 20k out, about $0.94 (plan $0.06, research $0.71, report $0.05, decision $0.12)

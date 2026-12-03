@@ -1,0 +1,3682 @@
+{
+  "profile": {
+    "name": "ShiftSwap",
+    "one_liner": "Shift scheduling for independent cafes where staff swap shifts among themselves and the owner only approves.",
+    "problem": "Owners of small cafes build the weekly rota in spreadsheets and group chats, and lose hours every week to last-minute swap requests.",
+    "target_customer": {
+      "segment": "smb",
+      "geography": [
+        "Finland",
+        "Sweden",
+        "Germany"
+      ]
+    },
+    "current_alternative": "Spreadsheets and WhatsApp groups",
+    "business_model_guess": "Monthly subscription per location",
+    "unit_costs": [
+      {
+        "driver": "hosting and SMS notifications",
+        "cost_per_unit": 3.5,
+        "unit": "location per month",
+        "currency": "EUR"
+      }
+    ],
+    "founder_expectations": {
+      "market_size": "Tens of thousands of independent cafes in the Nordics and Germany",
+      "competitors": [
+        "7shifts",
+        "Deputy"
+      ],
+      "revenue_goal": "EUR 10k monthly recurring revenue within 12 months"
+    },
+    "stage": "prototype",
+    "round": 1,
+    "confirmed_by_user": true
+  },
+  "plan": {
+    "claims": [
+      {
+        "id": "C1",
+        "claim": "Owners of independent cafes in Finland, Sweden and Germany spend meaningful time every week handling last-minute shift swap requests through group chats and spreadsheets, and see it as a problem worth solving.",
+        "decision_check": "market",
+        "required_evidence": [
+          "cafe or restaurant owner complaints about shift swaps and rota changes in forums and owner communities",
+          "surveys of hospitality managers on time spent scheduling"
+        ],
+        "evidence_classes": [
+          "customer_pain",
+          "substitutes"
+        ],
+        "minimum_sources": 3,
+        "independent_sources_required": 2,
+        "searchable": true
+      },
+      {
+        "id": "C2",
+        "claim": "Peer-to-peer shift swapping with only owner approval is not already offered at a price and simplicity that fits a single independent cafe, especially by local vendors in Finland, Sweden and Germany.",
+        "decision_check": "differentiation",
+        "required_evidence": [
+          "feature pages of scheduling tools showing whether staff-to-staff swap with manager approval exists",
+          "which of those tools have free or low-cost plans for one location",
+          "local-language scheduling tools for hospitality"
+        ],
+        "evidence_classes": [
+          "differentiation",
+          "competitors",
+          "pricing"
+        ],
+        "minimum_sources": 4,
+        "independent_sources_required": 0,
+        "searchable": true
+      },
+      {
+        "id": "C3",
+        "claim": "Independent cafe owners turn down existing scheduling tools such as 7shifts, Deputy or Planday mainly because of price, per-user pricing, minimum seats or complexity, which a simple per-location product removes.",
+        "decision_check": "competition",
+        "required_evidence": [
+          "reviews of scheduling tools from small restaurant and cafe users citing price or complexity",
+          "competitor per-user pricing and minimums"
+        ],
+        "evidence_classes": [
+          "customer_pain",
+          "pricing"
+        ],
+        "minimum_sources": 3,
+        "independent_sources_required": 2,
+        "searchable": true
+      },
+      {
+        "id": "C4",
+        "claim": "Small cafes pay or would pay a monthly per-location price for scheduling well above the EUR 3.5 per location hosting and SMS cost, enough to reach EUR 10k MRR with a few hundred locations.",
+        "decision_check": "unit_economics",
+        "required_evidence": [
+          "competitor monthly prices for one location with 5-15 staff",
+          "non-vendor statements of what small restaurants pay for scheduling",
+          "customer numbers and revenue of scheduling vendors"
+        ],
+        "evidence_classes": [
+          "pricing",
+          "willingness_to_pay",
+          "customer_size"
+        ],
+        "minimum_sources": 3,
+        "independent_sources_required": 1,
+        "searchable": true
+      },
+      {
+        "id": "C5",
+        "claim": "There are tens of thousands of independent, single-site cafes with employees across Finland, Sweden and Germany.",
+        "decision_check": "market",
+        "required_evidence": [
+          "statistics office or business register counts of cafes per country",
+          "share of cafes that are independent and have employees",
+          "trade body figures"
+        ],
+        "evidence_classes": [
+          "market_size",
+          "customer_size"
+        ],
+        "minimum_sources": 3,
+        "independent_sources_required": 3,
+        "searchable": true
+      },
+      {
+        "id": "C6",
+        "claim": "Independent cafes can be reached at practical cost through POS app marketplaces, payroll partners, trade associations or comparison sites in the three countries.",
+        "decision_check": "market",
+        "required_evidence": [
+          "POS app marketplaces listing scheduling integrations",
+          "trade association partner programs",
+          "software comparison sites for hospitality"
+        ],
+        "evidence_classes": [
+          "distribution"
+        ],
+        "minimum_sources": 2,
+        "independent_sources_required": 1,
+        "searchable": true
+      },
+      {
+        "id": "C7",
+        "claim": "Working time rules and collective agreements in Finland, Sweden and Germany allow staff to swap published shifts among themselves with employer approval without blocking the product.",
+        "decision_check": "differentiation",
+        "required_evidence": [
+          "national working time law on notice of shift schedules and changes",
+          "hospitality collective agreement rules on rota changes",
+          "German time recording obligations"
+        ],
+        "evidence_classes": [
+          "regulation"
+        ],
+        "minimum_sources": 3,
+        "independent_sources_required": 2,
+        "searchable": true
+      },
+      {
+        "id": "C8",
+        "claim": "Independent cafe owners would switch from free WhatsApp and spreadsheets and buy this product from this founder.",
+        "decision_check": "founder_fit",
+        "required_evidence": [
+          "customer interviews and pilot sign-ups with cafe owners"
+        ],
+        "evidence_classes": [
+          "willingness_to_pay"
+        ],
+        "minimum_sources": 2,
+        "independent_sources_required": 2,
+        "searchable": false
+      }
+    ],
+    "competitor_hypotheses": [
+      {
+        "name": "7shifts",
+        "why": "Named by the founder; restaurant scheduling with shift trades and a free tier."
+      },
+      {
+        "name": "Deputy",
+        "why": "Named by the founder; per-user scheduling with shift swaps, used by hospitality."
+      },
+      {
+        "name": "Planday",
+        "why": "Danish hospitality scheduling strong in the Nordics and Germany, includes shift swaps."
+      },
+      {
+        "name": "Quinyx",
+        "why": "Swedish workforce management, mostly larger chains but present in hospitality."
+      },
+      {
+        "name": "Papershift",
+        "why": "German Dienstplan software targeting gastronomy with shift exchange."
+      },
+      {
+        "name": "Shiftbase",
+        "why": "European scheduling tool for hospitality SMBs active in Germany."
+      },
+      {
+        "name": "Caspeco / Personalkollen",
+        "why": "Swedish restaurant staff scheduling tools with local reach."
+      },
+      {
+        "name": "Connecteam / When I Work / Homebase / Sling",
+        "why": "Cheap or free SMB scheduling apps with shift swap features."
+      },
+      {
+        "name": "WhatsApp groups and Excel/Google Sheets templates",
+        "why": "The current free workaround named by the founder."
+      },
+      {
+        "name": "POS-bundled staff modules (e.g. Lightspeed, Zettle, SumUp, Kassensystem add-ons)",
+        "why": "Cafes may get scheduling bundled with their POS."
+      }
+    ],
+    "queries": [
+      {
+        "purpose": "competitors",
+        "evidence_class": "competitors",
+        "query": "shift scheduling app for small cafes where staff swap shifts",
+        "language": "en",
+        "intent": "discover",
+        "claim_ids": [
+          "C2"
+        ]
+      },
+      {
+        "purpose": "competitors",
+        "evidence_class": "competitors",
+        "query": "työvuorosuunnittelu sovellus kahvilalle ja ravintolalle",
+        "language": "fi",
+        "intent": "discover",
+        "claim_ids": [
+          "C2"
+        ]
+      },
+      {
+        "purpose": "competitors",
+        "evidence_class": "competitors",
+        "query": "schemaläggning app för café och restaurang personal",
+        "language": "sv",
+        "intent": "discover",
+        "claim_ids": [
+          "C2"
+        ]
+      },
+      {
+        "purpose": "competitors",
+        "evidence_class": "competitors",
+        "query": "Dienstplan App für Café und Gastronomie mit Schichttausch",
+        "language": "de",
+        "intent": "discover",
+        "claim_ids": [
+          "C2"
+        ]
+      },
+      {
+        "purpose": "competitors",
+        "evidence_class": "differentiation",
+        "query": "app where employees swap shifts with each other and manager just approves, free for small business",
+        "language": "en",
+        "intent": "falsify",
+        "claim_ids": [
+          "C2"
+        ]
+      },
+      {
+        "purpose": "competitors",
+        "evidence_class": "differentiation",
+        "query": "työntekijät vaihtavat työvuoroja keskenään sovelluksessa ja esihenkilö hyväksyy",
+        "language": "fi",
+        "intent": "falsify",
+        "claim_ids": [
+          "C2"
+        ]
+      },
+      {
+        "purpose": "competitors",
+        "evidence_class": "differentiation",
+        "query": "anställda byter pass sinsemellan i appen och chefen godkänner",
+        "language": "sv",
+        "intent": "falsify",
+        "claim_ids": [
+          "C2"
+        ]
+      },
+      {
+        "purpose": "competitors",
+        "evidence_class": "differentiation",
+        "query": "Mitarbeiter tauschen Schichten untereinander per App, Chef bestätigt nur",
+        "language": "de",
+        "intent": "falsify",
+        "claim_ids": [
+          "C2"
+        ]
+      },
+      {
+        "purpose": "competitors",
+        "evidence_class": "differentiation",
+        "query": "shift swap scheduling startup for restaurants shut down or pivoted",
+        "language": "en",
+        "intent": "falsify",
+        "claim_ids": [
+          "C2",
+          "C4"
+        ]
+      },
+      {
+        "purpose": "competitors",
+        "evidence_class": "substitutes",
+        "query": "cafe staff rota WhatsApp group shift swaps spreadsheet template",
+        "language": "en",
+        "intent": "discover",
+        "claim_ids": [
+          "C1",
+          "C8"
+        ]
+      },
+      {
+        "purpose": "competitors",
+        "evidence_class": "substitutes",
+        "query": "Dienstplan Vorlage Excel Café kostenlos WhatsApp Gruppe Schichttausch",
+        "language": "de",
+        "intent": "discover",
+        "claim_ids": [
+          "C1"
+        ]
+      },
+      {
+        "purpose": "competitors",
+        "evidence_class": "substitutes",
+        "query": "työvuorolista pohja excel kahvila ilmainen",
+        "language": "fi",
+        "intent": "discover",
+        "claim_ids": [
+          "C1"
+        ]
+      },
+      {
+        "purpose": "pricing",
+        "evidence_class": "pricing",
+        "query": "employee scheduling software pricing per location small restaurant free plan comparison",
+        "language": "en",
+        "intent": "discover",
+        "claim_ids": [
+          "C3",
+          "C4"
+        ]
+      },
+      {
+        "purpose": "pricing",
+        "evidence_class": "pricing",
+        "query": "Dienstplan Software Gastronomie Preise pro Monat pro Mitarbeiter Vergleich",
+        "language": "de",
+        "intent": "discover",
+        "claim_ids": [
+          "C3",
+          "C4"
+        ]
+      },
+      {
+        "purpose": "willingness_to_pay",
+        "evidence_class": "customer_pain",
+        "query": "cafe owner last minute shift swap requests rota headache forum",
+        "language": "en",
+        "intent": "confirm",
+        "claim_ids": [
+          "C1"
+        ]
+      },
+      {
+        "purpose": "willingness_to_pay",
+        "evidence_class": "customer_pain",
+        "query": "scheduling app reviews small restaurant too expensive per user complicated",
+        "language": "en",
+        "intent": "confirm",
+        "claim_ids": [
+          "C3"
+        ]
+      },
+      {
+        "purpose": "willingness_to_pay",
+        "evidence_class": "customer_pain",
+        "query": "Café Inhaber Dienstplan Schichttausch Aufwand Forum Erfahrungen",
+        "language": "de",
+        "intent": "confirm",
+        "claim_ids": [
+          "C1",
+          "C3"
+        ]
+      },
+      {
+        "purpose": "willingness_to_pay",
+        "evidence_class": "willingness_to_pay",
+        "query": "how much do small restaurants pay for staff scheduling software survey",
+        "language": "en",
+        "intent": "confirm",
+        "claim_ids": [
+          "C4"
+        ]
+      },
+      {
+        "purpose": "willingness_to_pay",
+        "evidence_class": "willingness_to_pay",
+        "query": "restaurant scheduling software company number of customers revenue funding",
+        "language": "en",
+        "intent": "discover",
+        "claim_ids": [
+          "C4"
+        ]
+      },
+      {
+        "purpose": "market_size",
+        "evidence_class": "market_size",
+        "query": "kahviloiden lukumäärä Suomessa Tilastokeskus toimiala kahvilat yritykset",
+        "language": "fi",
+        "intent": "confirm",
+        "claim_ids": [
+          "C5"
+        ]
+      },
+      {
+        "purpose": "market_size",
+        "evidence_class": "market_size",
+        "query": "antal kaféer i Sverige SCB företag SNI 56",
+        "language": "sv",
+        "intent": "confirm",
+        "claim_ids": [
+          "C5"
+        ]
+      },
+      {
+        "purpose": "market_size",
+        "evidence_class": "market_size",
+        "query": "Anzahl Cafés in Deutschland Statistisches Bundesamt Betriebe",
+        "language": "de",
+        "intent": "confirm",
+        "claim_ids": [
+          "C5"
+        ]
+      },
+      {
+        "purpose": "market_size",
+        "evidence_class": "market_size",
+        "query": "share of cafes that are independent single-site businesses with employees Europe",
+        "language": "en",
+        "intent": "falsify",
+        "claim_ids": [
+          "C5"
+        ]
+      },
+      {
+        "purpose": "pricing",
+        "evidence_class": "customer_size",
+        "query": "durchschnittliche Anzahl Beschäftigte pro Café Betrieb Gastronomie",
+        "language": "de",
+        "intent": "discover",
+        "claim_ids": [
+          "C4",
+          "C5"
+        ]
+      },
+      {
+        "purpose": "willingness_to_pay",
+        "evidence_class": "distribution",
+        "query": "POS app marketplace staff scheduling integration cafes Zettle SumUp Lightspeed",
+        "language": "en",
+        "intent": "discover",
+        "claim_ids": [
+          "C6"
+        ]
+      },
+      {
+        "purpose": "willingness_to_pay",
+        "evidence_class": "distribution",
+        "query": "DEHOGA Visita MaRa partner software Dienstplan Mitgliedervorteile",
+        "language": "en",
+        "intent": "discover",
+        "claim_ids": [
+          "C6"
+        ]
+      },
+      {
+        "purpose": "willingness_to_pay",
+        "evidence_class": "regulation",
+        "query": "työvuoroluettelo ilmoittaminen etukäteen ja muuttaminen työaikalaki",
+        "language": "fi",
+        "intent": "falsify",
+        "claim_ids": [
+          "C7"
+        ]
+      },
+      {
+        "purpose": "willingness_to_pay",
+        "evidence_class": "regulation",
+        "query": "ändring av arbetsschema varsel arbetstidslagen HRF kollektivavtal restaurang",
+        "language": "sv",
+        "intent": "falsify",
+        "claim_ids": [
+          "C7"
+        ]
+      },
+      {
+        "purpose": "willingness_to_pay",
+        "evidence_class": "regulation",
+        "query": "Dienstplanänderung Ankündigungsfrist Schichttausch Arbeitszeiterfassung Gastronomie Recht",
+        "language": "de",
+        "intent": "falsify",
+        "claim_ids": [
+          "C7"
+        ]
+      },
+      {
+        "purpose": "competitors",
+        "evidence_class": "category",
+        "query": "best employee scheduling software for restaurants and cafes comparison",
+        "language": "en",
+        "intent": "discover",
+        "claim_ids": []
+      }
+    ],
+    "competitor_queries": [
+      {
+        "evidence_class": "pricing",
+        "template": "{competitor} pricing per location minimum users",
+        "language": "en"
+      },
+      {
+        "evidence_class": "pricing",
+        "template": "{competitor} Preise Gastronomie pro Monat",
+        "language": "de"
+      },
+      {
+        "evidence_class": "differentiation",
+        "template": "{competitor} shift swap employees trade shifts manager approval free plan",
+        "language": "en"
+      },
+      {
+        "evidence_class": "customer_pain",
+        "template": "{competitor} reviews small cafe too expensive complicated",
+        "language": "en"
+      },
+      {
+        "evidence_class": "customer_pain",
+        "template": "{competitor} Erfahrungen Bewertung Café zu teuer",
+        "language": "de"
+      },
+      {
+        "evidence_class": "customer_pain",
+        "template": "{competitor} kokemuksia arvostelu ravintola",
+        "language": "fi"
+      }
+    ],
+    "facts_needed": [
+      "Monthly price for one location with 10 staff at the five closest competitors (7shifts, Deputy, Planday, Papershift, a local Nordic tool)",
+      "Whether each competitor's free or cheapest plan includes staff-to-staff shift swap with manager approval",
+      "Per-user vs per-location pricing and minimum seats of each competitor",
+      "Number of cafe businesses in Finland, Sweden and Germany from statistics offices",
+      "Share of those cafes that are independent single-site businesses with employees",
+      "Typical number of employees per cafe",
+      "Non-vendor evidence of what small hospitality businesses pay for scheduling",
+      "Customer counts or revenue of hospitality scheduling vendors",
+      "Notice rules for publishing and changing shift lists in each country",
+      "POS marketplaces and trade associations that list scheduling apps in each country",
+      "Number of paying locations needed for EUR 10k MRR at competitor price points"
+    ],
+    "stated_difference": "staff swap shifts among themselves and the owner only approves",
+    "difference_queries": [
+      "Staff swap shifts among themselves, owner only approves: rota app for independent cafes",
+      "Työntekijät vaihtavat vuoroja keskenään, omistaja vain hyväksyy: työvuorosovellus kahviloille",
+      "Personalen byter pass sinsemellan, ägaren godkänner bara: schemaapp för kaféer",
+      "Mitarbeiter tauschen Schichten selbst, Inhaber genehmigt nur: Dienstplan-App für Cafés",
+      "Free shift swap app for small cafes and restaurants with manager approval",
+      "Kostenlose Dienstplan App mit Schichttausch für kleine Gastronomie"
+    ],
+    "reasoning_summary": "The research first checks whether staff-to-staff shift swapping with owner approval is already offered, including by cheaper and local Finnish, Swedish and German tools, since 7shifts, Deputy and Planday appear to have similar features. It then tests whether cafe owners really feel the pain, why they reject existing tools, what they pay per location, how many independent cafes with staff exist in the three countries, how to reach them, and whether shift-change rules constrain the product. We assume the customer is a single-site independent cafe with a handful of employees, priced per location."
+  },
+  "report": {
+    "competitors": [
+      {
+        "name": "InShift",
+        "url": "https://inshift.app",
+        "positioning": "EN/DE rota app for cafes and shift teams where a colleague accepts a swap first and the manager then approves; free forever tier",
+        "target_customer": "Cafes, restaurants and shift teams",
+        "pricing": {
+          "model": "unknown",
+          "tiers": []
+        },
+        "sources": [
+          "https://inshift.app/en/rota-software",
+          "https://inshift.app/en/for-cafes",
+          "https://inshift.app/de/dienstplan-app",
+          "https://inshift.app/en/employee-scheduling-software"
+        ],
+        "offers_difference": {
+          "answer": "yes",
+          "quote": "“Coworker + manager” (a colleague accepts first, then the manager approves)",
+          "source": "https://inshift.app/en/rota-software",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Tuntivo",
+        "url": "https://tuntivo.fi",
+        "positioning": "Finnish shift planning for restaurants and SMBs with open shifts and staff-to-staff swaps approved by a supervisor",
+        "target_customer": "Finnish restaurants and shift-based SMBs",
+        "pricing": {
+          "model": "unknown",
+          "tiers": []
+        },
+        "sources": [
+          "https://tuntivo.fi/vuorosuunnittelu",
+          "https://tuntivo.fi/toimialat/ravintolat"
+        ],
+        "offers_difference": {
+          "answer": "yes",
+          "quote": "Työntekijät voivat myös vaihtaa vuoroja keskenään esihenkilön hyväksynnällä.",
+          "source": "https://tuntivo.fi/vuorosuunnittelu",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Personalkollen",
+        "url": "https://personalkollen.se",
+        "positioning": "Swedish restaurant scheduling and time system with employee-initiated shift swaps, optionally requiring manager approval",
+        "target_customer": "Swedish restaurants",
+        "pricing": {
+          "model": "unknown",
+          "tiers": []
+        },
+        "sources": [
+          "https://support.personalkollen.se/article/195-passbyte"
+        ],
+        "offers_difference": {
+          "answer": "yes",
+          "quote": "Om en anställd initierar ett passbyte kommer mottagaren att få en notis på sin startsida.",
+          "source": "https://support.personalkollen.se/article/195-passbyte",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Restaurangboken",
+        "url": "https://restaurangboken.se",
+        "positioning": "Swedish scheduling, time clock and electronic personalliggare for cafés and restaurants with manager-reviewed shift swaps",
+        "target_customer": "Swedish cafés and restaurants",
+        "pricing": {
+          "model": "unknown",
+          "tiers": []
+        },
+        "sources": [
+          "https://restaurangboken.se/schemalaggning-restaurang",
+          "https://restaurangboken.se"
+        ],
+        "offers_difference": {
+          "answer": "yes",
+          "quote": "När en anställd behöver byta ett pass kan personalens passbytesflöde användas för att föreslå en lösning. Chefen granskar bytet innan det godkänns",
+          "source": "https://restaurangboken.se/schemalaggning-restaurang",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Plaana",
+        "url": "https://plaana.de",
+        "positioning": "German Dienstplan software for gastronomy, hotels and cafés where staff swap shifts themselves with optional owner approval",
+        "target_customer": "German restaurants, hotels, cafés",
+        "pricing": {
+          "model": "unknown",
+          "tiers": []
+        },
+        "sources": [
+          "https://plaana.de/branchen/gastronomie"
+        ],
+        "offers_difference": {
+          "answer": "yes",
+          "quote": "Mit unserer App können Mitarbeiter Schichten untereinander tauschen. Du kannst einstellen, ob Tausche automatisch genehmigt werden oder ob du sie freigeben möchtest.",
+          "source": "https://plaana.de/branchen/gastronomie",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Shiftbase",
+        "url": "https://shiftbase.com",
+        "positioning": "European scheduling and time tracking for hospitality SMBs, free up to 15 employees in Germany; swaps arrive as one-tap approval requests",
+        "target_customer": "Gastronomy and cafés in Germany",
+        "pricing": {
+          "model": "unknown",
+          "tiers": []
+        },
+        "sources": [
+          "https://shiftbase.com/de/branchen/gastronomie/cafes",
+          "https://shiftbase.com/de/branchen/gastronomie"
+        ],
+        "offers_difference": {
+          "answer": "partly",
+          "quote": "Verfügbarkeit, Tausch und Urlaub kommen als Anfragen, die du mit einem Tipp genehmigst, statt als Nachrichten, die du dir merken musst.",
+          "covers": "swap requests approved by manager with one tap",
+          "source": "https://shiftbase.com/de/branchen/gastronomie/cafes",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Shiftfy",
+        "url": "https://shiftfy.de",
+        "positioning": "German gastronomy shift planning app where staff swap with colleagues and the manager confirms with one click",
+        "target_customer": "German gastronomy",
+        "pricing": {
+          "model": "unknown",
+          "tiers": []
+        },
+        "sources": [
+          "https://shiftfy.de/schichtplanung-gastronomie",
+          "https://shiftfy.de/blog/schichttausch"
+        ],
+        "offers_difference": {
+          "answer": "yes",
+          "quote": "Mitarbeitende tauschen eine Schicht in der App mit einer Kollegin oder einem Kollegen, und Sie bestätigen den Tausch mit einem Klick.",
+          "source": "https://shiftfy.de/schichtplanung-gastronomie",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Venheim",
+        "url": "https://venheim.com",
+        "positioning": "German Dienstplan app for small gastronomy, free for one location up to 5 active people, paid per location from Pro",
+        "target_customer": "Small German gastronomy businesses",
+        "pricing": {
+          "model": "unknown",
+          "tiers": []
+        },
+        "sources": [
+          "https://venheim.com/dienstplan-gastronomie"
+        ],
+        "offers_difference": {
+          "answer": "partly",
+          "quote": "Für einen Standort mit bis zu 5 aktiven Personen ist sie dauerhaft kostenlos, nicht nur zum Testen; ab Pro ist das Team unbegrenzt, bezahlt wird je Standort.",
+          "covers": "swap management in team app, per-location pricing",
+          "source": "https://venheim.com/dienstplan-gastronomie",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "hours24",
+        "url": "https://hours24.com",
+        "positioning": "Finnish-language shift lists and time tracking for restaurants, priced per employee with a monthly minimum",
+        "target_customer": "Restaurants in Finland",
+        "pricing": {
+          "model": "seat",
+          "tiers": [
+            {
+              "name": "Standard",
+              "price": 3,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per employee",
+              "notes": "minimi 29 € per month",
+              "base_fee": null
+            },
+            {
+              "name": "Pro",
+              "price": 5,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per employee",
+              "notes": "minimi 59 €; AI assistant and AI shifts"
+            }
+          ]
+        },
+        "sources": [
+          "https://hours24.com/fi/blog/restaurant-scheduling-time-tracking"
+        ],
+        "offers_difference": {
+          "answer": "partly",
+          "quote": "Ensimmäinen ottaja saa vuoron - esimies napauttaa vain hyväksy.",
+          "covers": "open shift picked up by staff, supervisor approves",
+          "source": "https://hours24.com/fi/blog/restaurant-scheduling-time-tracking",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Mittpass",
+        "url": "https://mittpass.se",
+        "positioning": "Swedish scheduling with shift swaps, personalliggare and HACCP for restaurants, cafés, pizzerias and bakeries",
+        "target_customer": "Swedish restaurants, cafés, pizzerias, bakeries",
+        "pricing": {
+          "model": "seat",
+          "tiers": [
+            {
+              "name": "Standard",
+              "price": 39,
+              "currency": "SEK",
+              "billing_period": "monthly",
+              "unit": "per active user"
+            }
+          ]
+        },
+        "sources": [
+          "https://mittpass.se/schemalagga-personal"
+        ]
+      },
+      {
+        "name": "PlanFast",
+        "url": "https://planfast.app",
+        "positioning": "German shift planning app for restaurants, cafés, bars and hotels with in-app shift swaps at a flat monthly price",
+        "target_customer": "German gastronomy",
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Standard",
+              "price": 79,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "14 Tage kostenlos testen"
+            }
+          ]
+        },
+        "sources": [
+          "https://planfast.app/schichtplanung-gastronomie.html"
+        ],
+        "offers_difference": {
+          "answer": "yes",
+          "quote": "Mitarbeitende geben Schichten frei oder tauschen – du bleibst in Kontrolle, alles läuft über die App.",
+          "source": "https://planfast.app/schichtplanung-gastronomie.html",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Kairos Dienstplan",
+        "url": "https://kairos-dienstplan.de",
+        "positioning": "German Dienstplan software for restaurants, cafés and hotels with a Tauschbörse and optional manual approval; free up to 3 employees",
+        "target_customer": "German gastronomy",
+        "pricing": {
+          "model": "unknown",
+          "tiers": []
+        },
+        "sources": [
+          "https://kairos-dienstplan.de/branchen/gastronomie"
+        ],
+        "offers_difference": {
+          "answer": "yes",
+          "quote": "Mitarbeiter bieten Schichten an, Kollegen übernehmen sie — optional mit automatischer oder manueller Genehmigung.",
+          "source": "https://kairos-dienstplan.de/branchen/gastronomie",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Smartplan",
+        "url": "https://smartplanapp.com",
+        "positioning": "Danish-origin restaurant scheduling app where staff swap shifts and the manager approves or is just notified",
+        "target_customer": "Restaurants and shift-based SMBs",
+        "pricing": {
+          "model": "unknown",
+          "tiers": []
+        },
+        "sources": [
+          "https://smartplanapp.com/sv/case/restaurant-havnaer",
+          "https://smartplanapp.com/de/schichttausch-online"
+        ],
+        "offers_difference": {
+          "answer": "yes",
+          "quote": "Med Smartplan kan medarbetarna byta pass och sedan behöver Anne eller Daniel bara godkänna bytet i appen.",
+          "source": "https://smartplanapp.com/sv/case/restaurant-havnaer",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Shifton",
+        "url": "https://shifton.com",
+        "positioning": "Scheduling app with a Swedish restaurant page, free for up to 10 people; staff arrange swaps, manager approves or rejects",
+        "target_customer": "Restaurants",
+        "pricing": {
+          "model": "unknown",
+          "tiers": []
+        },
+        "sources": [
+          "https://shifton.com/sv/industries/restaurang"
+        ],
+        "offers_difference": {
+          "answer": "yes",
+          "quote": "Personalen ordnar ersättare sinsemellan, chefen godkänner eller avslår",
+          "source": "https://shifton.com/sv/industries/restaurang",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Homebase",
+        "url": "https://joinhomebase.com",
+        "positioning": "Scheduling, time clock and team messaging for hourly small businesses, priced per location",
+        "target_customer": "Independent restaurants and small hourly businesses",
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Basic",
+              "price": 0,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "as reported by restauranttechcompare.com; one location up to 10 employees"
+            },
+            {
+              "name": "Essentials",
+              "price": 30,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "as reported by restauranttechcompare.com; unlimited employees"
+            }
+          ]
+        },
+        "sources": [
+          "https://restauranttechcompare.com/employee-scheduling/best",
+          "https://g2.com/articles/best-restaurant-scheduling-software"
+        ]
+      },
+      {
+        "name": "7shifts",
+        "url": "https://7shifts.com",
+        "positioning": "Restaurant scheduling, time clock and labor cost platform with a free Comp plan for one location under 15 staff",
+        "target_customer": "Restaurants, single to multi-location",
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Paid from (billed annually)",
+              "price": 39.99,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "as reported by spoton.com; free plan also available"
+            }
+          ]
+        },
+        "sources": [
+          "https://spoton.com/blog/best-restaurant-scheduling-software",
+          "https://restaurantsoftwarehub.com/restaurant-scheduling-software/best-restaurant-scheduling-software"
+        ]
+      },
+      {
+        "name": "tyovuorolista.fi",
+        "url": "https://tyovuorolista.fi",
+        "positioning": "Finnish browser-based shift planning for SMBs including restaurants and cafés, with a MaRa-TES compliance checker and lists emailed to staff",
+        "target_customer": "Finnish SMBs under 500 employees",
+        "pricing": {
+          "model": "unknown",
+          "tiers": []
+        },
+        "sources": [
+          "https://tyovuorolista.fi/ravintolat-ja-kahvilat",
+          "https://procountor.fi/store/tuotteet/tyovuorolista-fi",
+          "https://netvisor.fi/marketplace/integraatiot/tyovuorolista-fi"
+        ],
+        "offers_difference": {
+          "answer": "no",
+          "quote": null,
+          "source": "https://tyovuorolista.fi/ravintolat-ja-kahvilat"
+        }
+      },
+      {
+        "name": "Finago Maraplan",
+        "url": "https://finago.fi/ratkaisut/finago-maraplan",
+        "positioning": "Finnish shift planning for hospitality, retail and bakeries, used in about 3000 sites",
+        "target_customer": "Finnish hospitality and retail",
+        "pricing": {
+          "model": "unknown",
+          "tiers": []
+        },
+        "sources": [
+          "https://finago.fi/ratkaisut/finago-maraplan",
+          "https://kespro.com/palvelut/maraplan-pro"
+        ]
+      },
+      {
+        "name": "Din Personal",
+        "url": "https://dinpersonal.se",
+        "positioning": "Swedish mobile-first scheduling for pizzerias, cafés, street kitchens and restaurants with 2–15 employees",
+        "target_customer": "Swedish cafés and restaurants with 2–15 employees",
+        "pricing": {
+          "model": "unknown",
+          "tiers": []
+        },
+        "sources": [
+          "https://dinpersonal.se/schemaprogram-restaurang"
+        ]
+      },
+      {
+        "name": "Kvittia",
+        "url": "https://kvittia.se",
+        "positioning": "Swedish personalliggare, scheduling and time reporting where staff ask a colleague directly in the app to swap",
+        "target_customer": "Swedish SMBs subject to personalliggare",
+        "pricing": {
+          "model": "unknown",
+          "tiers": []
+        },
+        "sources": [
+          "https://kvittia.se/personalliggare"
+        ],
+        "offers_difference": {
+          "answer": "partly",
+          "quote": "Den som behöver byta ett pass frågar en kollega direkt i appen. Kollegan svarar ja eller nej",
+          "covers": "staff-to-staff swap request in app",
+          "source": "https://kvittia.se/personalliggare",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "TidLog",
+        "url": "https://tidlog.se",
+        "positioning": "Swedish personalliggare, scheduling and payroll app with open shifts and optional manager approval",
+        "target_customer": "Swedish restaurants and SMBs",
+        "pricing": {
+          "model": "unknown",
+          "tiers": []
+        },
+        "sources": [
+          "https://tidlog.se/schema",
+          "https://tidlog.se"
+        ],
+        "offers_difference": {
+          "answer": "partly",
+          "quote": "Utan chefsgodkännande får den som först tar passet det. Med godkännande kan flera",
+          "covers": "open shifts claimed by staff with optional manager approval",
+          "source": "https://tidlog.se/schema",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "XoAlpha",
+        "url": "https://xoalpha.com",
+        "positioning": "German Dienstplan and time tracking for gastronomy with a Tauschbörse, optionally requiring owner approval",
+        "target_customer": "German gastronomy",
+        "pricing": {
+          "model": "unknown",
+          "tiers": []
+        },
+        "sources": [
+          "https://xoalpha.com/produkte/personal"
+        ],
+        "offers_difference": {
+          "answer": "yes",
+          "quote": "Tauschbörse: Schichten tauschen, auf Wunsch nur mit Ihrer Genehmigung.",
+          "source": "https://xoalpha.com/produkte/personal",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Tiemdo",
+        "url": "https://tiemdo.com",
+        "positioning": "Online Dienstplan for shops and gastronomy where staff swap among themselves and the owner approves each request",
+        "target_customer": "Small German businesses",
+        "pricing": {
+          "model": "unknown",
+          "tiers": []
+        },
+        "sources": [
+          "https://tiemdo.com/de/excel"
+        ],
+        "offers_difference": {
+          "answer": "yes",
+          "quote": "| Tauschen | Alle schreiben Ihnen | Mitarbeiter tauschen selbst, Sie genehmigen |",
+          "source": "https://tiemdo.com/de/excel",
+          "evidence": "page"
+        }
+      }
+    ],
+    "market_size": [
+      {
+        "metric": "TAM",
+        "value": 2550000000,
+        "currency": "USD",
+        "year": 2024,
+        "scope": "Global employee scheduling and shift planning software market",
+        "source": "https://wiseguyreports.com/reports/employee-scheduling-and-shift-planning-software-market",
+        "quote": "The Employee Scheduling and Shift Planning Software Market Size was valued at 2,550 USD Million in 2024.",
+        "evidence": "page"
+      }
+    ],
+    "signals": [
+      {
+        "claim": "G2 names the category \"restaurant scheduling software\" and lists Homebase, Connecteam and 7shifts with free plans, Homebase best for independent restaurants on a budget.",
+        "source": "https://g2.com/articles/best-restaurant-scheduling-software",
+        "quote": "| Homebase | 4.5/5 | Yes | Independent restaurants managing hourly teams on a budget |",
+        "evidence": "page",
+        "kind": "category",
+        "claims": [
+          {
+            "id": "C2",
+            "stance": "contradicts"
+          }
+        ],
+        "publisher": "review_site",
+        "independent": true
+      },
+      {
+        "claim": "Finnish service union PAM describes staff agreeing shift swaps among themselves, or a planner/supervisor sorting them, as normal practice.",
+        "source": "https://pam.fi/artikkelit/tyovuorolista-kokoon-yhteistyolla",
+        "quote": "Työntekijät voivat sopia vaihdoista keskenään, tai sitten suunnitelmaa sumplii työvuorosuunnittelija tai esihenkilö.",
+        "evidence": "page",
+        "kind": "substitute",
+        "claims": [
+          {
+            "id": "C7",
+            "stance": "supports"
+          }
+        ],
+        "publisher": "industry_body",
+        "independent": true
+      },
+      {
+        "claim": "Free café rota templates for Excel/Google Sheets (up to 15 staff) are widely offered as the no-cost alternative to scheduling software.",
+        "source": "https://cafeqr.app/blog/free-staff-rota-template",
+        "quote": "The template opens in Excel, Google Sheets, Numbers or LibreOffice. It plans one week at a time, with up to 15 staff.",
+        "evidence": "page",
+        "kind": "substitute",
+        "publisher": "vendor",
+        "independent": false
+      },
+      {
+        "claim": "A small business owner on r/smallbusiness says they pay about $30/month for When I Work, where staff swap shifts themselves and the owner just approves, saving 4+ hours a week versus WhatsApp.",
+        "source": "https://reddit.com/r/smallbusiness/comments/1pnis78/i_thought_i_was_saving_money_sticking_with",
+        "quote": "I finally caved and got When I Work for like $30/month - sounds expensive but literally saves me 4+ hours a week. Staff can swap shifts themselves and I just get a notification to approve it",
+        "evidence": "page",
+        "kind": "payment",
+        "subject": "When I Work",
+        "claims": [
+          {
+            "id": "C4",
+            "stance": "supports"
+          },
+          {
+            "id": "C1",
+            "stance": "supports"
+          },
+          {
+            "id": "C2",
+            "stance": "contradicts"
+          }
+        ],
+        "publisher": "buyer_or_user",
+        "independent": true
+      },
+      {
+        "claim": "A 40-seat bistro owner (19 staff) found about $4,300 of overtime over three months from servers trading shifts in a group chat and telling the owner afterwards.",
+        "source": "https://reddit.com/r/Restaurant101/comments/1wt76qm/found_4300_dollars_of_overtime_last_quarter_from",
+        "quote": "It was all servers and line cooks trading shifts in a group chat and telling me after.",
+        "evidence": "page",
+        "kind": "pain",
+        "claims": [
+          {
+            "id": "C1",
+            "stance": "supports"
+          }
+        ],
+        "publisher": "buyer_or_user",
+        "independent": true
+      },
+      {
+        "claim": "A manager on r/managers says group texts and Google Sheets fail for shift swaps; a coffee-shop operator replies they use Breakroom where staff post and claim shifts.",
+        "source": "https://reddit.com/r/managers/comments/1pe5w96/is_there_a_way_to_handle_shift_swaps_without",
+        "quote": "Group texts don't work because they get messy and people mute them. Google sheets don't work because nobody's checking a spreadsheet on their",
+        "evidence": "page",
+        "kind": "pain",
+        "claims": [
+          {
+            "id": "C1",
+            "stance": "supports"
+          }
+        ],
+        "publisher": "buyer_or_user",
+        "independent": true
+      },
+      {
+        "claim": "Finnish scheduling tool tyovuorolista.fi is listed in the Finago Procountor accounting store, aimed at restaurants and cafés, showing accounting/payroll marketplaces as a channel.",
+        "source": "https://procountor.fi/store/tuotteet/tyovuorolista-fi",
+        "quote": "Tyovuorolista.fi on suomalainen, selainpohjainen työvuorosuunnitteluohjelmisto erityisesti alle 500 työntekijän yrityksille — ravintolat, kahvilat, kaupat, siivous ja muut vuorotyöalat.",
+        "evidence": "page",
+        "kind": "distribution",
+        "subject": "tyovuorolista.fi",
+        "claims": [
+          {
+            "id": "C6",
+            "stance": "supports"
+          }
+        ],
+        "publisher": "vendor",
+        "independent": false
+      },
+      {
+        "claim": "Wholesaler Kespro offers Mepco MaraPlan scheduling as a benefit to its foodservice customers in Finland, a wholesaler channel.",
+        "source": "https://kespro.com/palvelut/maraplan-pro",
+        "quote": "Kespron asiakkaana voit tehostaa työvuorosuunnitteluprosessia Mepco MaraPlanin avulla",
+        "evidence": "page",
+        "kind": "distribution",
+        "subject": "Finago Maraplan",
+        "claims": [
+          {
+            "id": "C6",
+            "stance": "supports"
+          }
+        ],
+        "publisher": "vendor",
+        "independent": false
+      },
+      {
+        "claim": "Finago says Maraplan is used in about 3000 sites in Finnish hospitality, retail and bakeries.",
+        "source": "https://finago.fi/ratkaisut/finago-maraplan",
+        "quote": "Käytössä noin 3000 toimipaikassa majoitus- ja ravitsemisalalla, kaupan alalla ja leipomoissa.",
+        "evidence": "page",
+        "kind": "traction",
+        "subject": "Finago Maraplan",
+        "claims": [
+          {
+            "id": "C4",
+            "stance": "supports"
+          }
+        ],
+        "publisher": "vendor",
+        "independent": false
+      },
+      {
+        "claim": "Restaurant Software Hub calls the category \"restaurant employee scheduling software\" and highlights 7shifts' free Comp plan for a single location under 15 staff.",
+        "source": "https://restaurantsoftwarehub.com/restaurant-scheduling-software/best-restaurant-scheduling-software",
+        "quote": "Genuinely usable free Comp plan for a single location under 15 staff",
+        "evidence": "page",
+        "kind": "category",
+        "subject": "7shifts",
+        "claims": [
+          {
+            "id": "C2",
+            "stance": "contradicts"
+          }
+        ],
+        "publisher": "directory",
+        "independent": true
+      },
+      {
+        "claim": "Across all three target countries, many local-language tools already advertise staff-to-staff swaps with owner approval, several with free tiers for small teams (Shiftbase free up to 15 in DE, Kairos free up to 3, Venheim free for 1 location up to 5); e.g. Kairos states it is free up to 3 employees.",
+        "source": "https://kairos-dienstplan.de/branchen/gastronomie",
+        "quote": "Erstellen Sie Ihren ersten Dienstplan in unter 2 Minuten. Dauerhaft kostenlos bis 3 Mitarbeiter.",
+        "evidence": "page",
+        "kind": "competitor_weakness",
+        "subject": "Kairos Dienstplan",
+        "claims": [
+          {
+            "id": "C2",
+            "stance": "contradicts"
+          }
+        ],
+        "publisher": "vendor",
+        "independent": false
+      }
+    ],
+    "conflicts": [],
+    "coverage_met": true,
+    "coverage": {
+      "competitors": 23,
+      "competitors_with_pricing": 5,
+      "market_size_figures": 1,
+      "space_declared_empty": false,
+      "met": true,
+      "gaps": [],
+      "substitutes": 2,
+      "buyer_payment_observations": 1,
+      "category_sources": 2
+    },
+    "unknowns": [
+      "A count of cafés alone in Finland (TOL 56302 Kahvilat ja kahvibaarit). Statistics Finland searches only turned up an old count of 56102 kahvila-ravintolat sites (3,796) and MaRa's restaurant total of 13,449. Try MaRa's ravintolayritysten-maara page or Statistics Finland's StatFin tables next.",
+      "How many employees a typical independent café has in Finland, Sweden or Germany, from a statistics office. Only a vendor example of 4 staff was found. Destatis WZ 56.10 gives totals for enterprises and employees, but no average per café.",
+      "Rules on giving notice of shift lists and changing them in each country (Finland's työaikalaki and MaRa TES, Sweden's arbetstidslag and the Visita/HRF agreement, Germany's ArbZG and time-recording duty). Not searched in the scout stage.",
+      "Pricing for Planday, Deputy, Quinyx, Papershift, Personalkollen, Caspeco, Shiftbase paid tiers, InShift and Plaana, read from their own pricing pages. Not read yet."
+    ],
+    "reasoning_summary": "The core feature of this idea, staff swapping shifts among themselves with the owner only approving, is already advertised by many local-language tools in Germany, Sweden and Finland (e.g. InShift, Plaana, Kairos, Tiemdo, Personalkollen, Tuntivo, Smartplan), plus US tools like Homebase and 7shifts. Several offer free tiers for small teams (Kairos up to 3, Venheim up to 5 at one location, Shifton up to 10, Shiftbase and 7shifts under 15), and published paid prices range from 39 SEK per active user (Mittpass) and €3–5 per employee (hours24) to a €79 flat fee (PlanFast) and $30–39.99 per location (Homebase, 7shifts). Owner pain from group-chat swaps is real, with one bistro reporting about $4,300 in overtime in a quarter, but free spreadsheet templates and group chats remain the no-cost substitute. Recorded café counts are roughly 11,600–22,500 in Germany and 6,675 cafés, bakeries and konditorier in Sweden, so differentiation and pricing against free tiers would be the key questions.",
+    "customer_counts": [
+      {
+        "segment": "Cafés (umsatzsteuerpflichtige Unternehmen, DEHOGA figures)",
+        "match": "target_segment",
+        "geography": "Germany",
+        "count": 11614,
+        "year": 2024,
+        "kind": "industry_body",
+        "source": "https://essen-trinken-blog.de/gastronomie-marktgroesse-umsaetze-in-deutschland-dehoga-zahlen-im-jahresvergleich-2026",
+        "quote": "2024 waren laut DEHOGA unter anderem rund **67.946 Restaurants**, **11.614 Cafés**, **5.063 Eissalons**",
+        "evidence": "page"
+      },
+      {
+        "segment": "Restaurants, Cafés, Eissalons und Imbissstuben (Umsatzsteuerstatistik)",
+        "match": "broader",
+        "geography": "Germany",
+        "count": 117805,
+        "year": 2023,
+        "kind": "official_statistic",
+        "source": "https://ihk.de/hannover/hauptnavigation/branchen/tourismus/hotellerie-und-gastronomie2/gastronomie-5405992",
+        "quote": "davon 117.805 (78,4 %) auf „Restaurants, Cafés, Eissalons und Imbissstuben“",
+        "evidence": "page"
+      },
+      {
+        "segment": "Cafés in address database",
+        "match": "target_segment",
+        "geography": "Germany",
+        "count": 22500,
+        "year": 2026,
+        "kind": "commercial_directory",
+        "source": "https://dieanalysten.com/statistik/cafes",
+        "quote": "Die Gesamtzahl der Cafés in Deutschland liegt damit bei mindestens 22.500.",
+        "evidence": "page"
+      },
+      {
+        "segment": "Restauranger och caféer (SNI 56) aktiebolag",
+        "match": "broader",
+        "geography": "Sweden",
+        "count": 20665,
+        "year": 2026,
+        "kind": "commercial_directory",
+        "source": "https://listbyran.se/statistik",
+        "quote": "| 56 | Restauranger och caféer | 20 665 | 3,1 % | 69,5 % |",
+        "evidence": "page"
+      },
+      {
+        "segment": "Kahvila-ravintolat (TOL 56102) toimipaikat",
+        "match": "broader",
+        "geography": "Finland",
+        "count": 3796,
+        "year": null,
+        "kind": "official_statistic",
+        "source": "https://theseus.fi/server/api/core/bitstreams/40051d96-5ba1-4c8c-a33b-219b063cf0bc/content",
+        "quote": "56102  Kahvila-ravintolat 3796",
+        "evidence": "page"
+      },
+      {
+        "segment": "Ravintolat (restaurant enterprises, MaRa-backed industry site)",
+        "match": "broader",
+        "geography": "Finland",
+        "count": 13449,
+        "year": 2024,
+        "kind": "industry_body",
+        "source": "https://mahdollisuuksienala.fi/tyollistavyys",
+        "quote": "Vuonna 2024 Suomessa oli 13 449 ravintolaa, joilla oli yhteensä 17038 toimipaikkaa.",
+        "evidence": "page"
+      },
+      {
+        "segment": "Kaféer, bagerier och konditorier listed",
+        "match": "target_segment",
+        "geography": "Sweden",
+        "count": 6675,
+        "year": null,
+        "kind": "commercial_directory",
+        "source": "https://svenskafik.se",
+        "quote": "Svenskafik samlar 6 675 kaféer, bagerier och konditorier i 1 090 orter över hela Sverige.",
+        "evidence": "page"
+      }
+    ],
+    "addressable_customers": {
+      "total": 22085,
+      "target_segment_total": 18289,
+      "by_geography": [
+        {
+          "segment": "Kahvila-ravintolat (TOL 56102) toimipaikat",
+          "match": "broader",
+          "geography": "Finland",
+          "count": 3796,
+          "year": null,
+          "kind": "official_statistic",
+          "source": "https://theseus.fi/server/api/core/bitstreams/40051d96-5ba1-4c8c-a33b-219b063cf0bc/content",
+          "quote": "56102  Kahvila-ravintolat 3796",
+          "evidence": "page"
+        },
+        {
+          "segment": "Kaféer, bagerier och konditorier listed",
+          "match": "target_segment",
+          "geography": "Sweden",
+          "count": 6675,
+          "year": null,
+          "kind": "commercial_directory",
+          "source": "https://svenskafik.se",
+          "quote": "Svenskafik samlar 6 675 kaféer, bagerier och konditorier i 1 090 orter över hela Sverige.",
+          "evidence": "page"
+        },
+        {
+          "segment": "Cafés (umsatzsteuerpflichtige Unternehmen, DEHOGA figures)",
+          "match": "target_segment",
+          "geography": "Germany",
+          "count": 11614,
+          "year": 2024,
+          "kind": "industry_body",
+          "source": "https://essen-trinken-blog.de/gastronomie-marktgroesse-umsaetze-in-deutschland-dehoga-zahlen-im-jahresvergleich-2026",
+          "quote": "2024 waren laut DEHOGA unter anderem rund **67.946 Restaurants**, **11.614 Cafés**, **5.063 Eissalons**",
+          "evidence": "page"
+        }
+      ],
+      "broader_geographies": [
+        "Finland"
+      ],
+      "missing_geographies": [],
+      "method": "One count per geography. A count of the target segment is used where there is one: an official statistic before an industry body before a commercial directory before an estimate, then the most recent, then the lower count. Where every count is of a broader population, the smallest of them is used and the geography is listed as broader."
+    },
+    "customer_sizes": [
+      {
+        "what": "employees at a small café (vendor pricing example)",
+        "geography": "Sweden",
+        "people": 4,
+        "low": null,
+        "high": null,
+        "kind": "estimate",
+        "source": "https://mittpass.se/llms-full.txt",
+        "quote": "betalar ett litet café eller en pizzeria med 4 anställda endast 156 kr/månad för samtliga moduler",
+        "evidence": "page"
+      }
+    ],
+    "open_questions": [
+      {
+        "id": "U1",
+        "fact": "A count of cafés alone in Finland (TOL 56302 Kahvilat ja kahvibaarit). Statistics Finland searches only turned up an old count of 56102 kahvila-ravintolat sites (3,796) and MaRa's restaurant total of 13,449. Try MaRa's ravintolayritysten-maara page or Statistics Finland's StatFin tables next.",
+        "evidence_class": "market_size",
+        "searchable": true
+      },
+      {
+        "id": "U2",
+        "fact": "How many employees a typical independent café has in Finland, Sweden or Germany, from a statistics office. Only a vendor example of 4 staff was found. Destatis WZ 56.10 gives totals for enterprises and employees, but no average per café.",
+        "evidence_class": "customer_size",
+        "searchable": true
+      },
+      {
+        "id": "U3",
+        "fact": "Rules on giving notice of shift lists and changing them in each country (Finland's työaikalaki and MaRa TES, Sweden's arbetstidslag and the Visita/HRF agreement, Germany's ArbZG and time-recording duty). Not searched in the scout stage.",
+        "evidence_class": "regulation",
+        "searchable": true
+      },
+      {
+        "id": "U4",
+        "fact": "Pricing for Planday, Deputy, Quinyx, Papershift, Personalkollen, Caspeco, Shiftbase paid tiers, InShift and Plaana, read from their own pricing pages. Not read yet.",
+        "evidence_class": "pricing",
+        "searchable": true
+      }
+    ],
+    "stated_difference": "staff swap shifts among themselves and the owner only approves",
+    "difference_searches": [
+      {
+        "query": "Staff swap shifts among themselves, owner only approves: rota app for independent cafes",
+        "results": 8
+      },
+      {
+        "query": "Työntekijät vaihtavat vuoroja keskenään, omistaja vain hyväksyy: työvuorosovellus kahviloille",
+        "results": 8
+      },
+      {
+        "query": "Personalen byter pass sinsemellan, ägaren godkänner bara: schemaapp för kaféer",
+        "results": 8
+      },
+      {
+        "query": "Mitarbeiter tauschen Schichten selbst, Inhaber genehmigt nur: Dienstplan-App für Cafés",
+        "results": 8
+      },
+      {
+        "query": "Free shift swap app for small cafes and restaurants with manager approval",
+        "results": 8
+      },
+      {
+        "query": "Kostenlose Dienstplan App mit Schichttausch für kleine Gastronomie",
+        "results": 8
+      }
+    ],
+    "evidence_coverage": {
+      "classes": [
+        {
+          "evidence_class": "competitors",
+          "level": "strong",
+          "facts": 23,
+          "sources": 28,
+          "independent_sources": 7,
+          "note": "23 recorded, 5 asked for",
+          "status": "covered",
+          "searches": 4
+        },
+        {
+          "evidence_class": "pricing",
+          "level": "strong",
+          "facts": 5,
+          "sources": 7,
+          "independent_sources": 4,
+          "note": "prices for 5 of 23 competitors, 3 asked for",
+          "status": "covered",
+          "searches": 0
+        },
+        {
+          "evidence_class": "differentiation",
+          "level": "medium",
+          "facts": 18,
+          "sources": 18,
+          "independent_sources": 0,
+          "note": "18 of 23 products checked for it, 7 searches for who already offers it",
+          "status": "covered",
+          "searches": 7
+        },
+        {
+          "evidence_class": "customer_pain",
+          "level": "medium",
+          "facts": 3,
+          "sources": 2,
+          "independent_sources": 1,
+          "note": "3 facts from 1 independent site and 1 vendor site",
+          "status": "covered",
+          "searches": 1
+        },
+        {
+          "evidence_class": "substitutes",
+          "level": "strong",
+          "facts": 2,
+          "sources": 2,
+          "independent_sources": 1,
+          "note": "2 facts from 1 independent site and 1 vendor site",
+          "status": "covered",
+          "searches": 2
+        },
+        {
+          "evidence_class": "willingness_to_pay",
+          "level": "medium",
+          "facts": 2,
+          "sources": 2,
+          "independent_sources": 1,
+          "note": "2 facts from 1 independent site and 1 vendor site",
+          "status": "covered",
+          "searches": 0
+        },
+        {
+          "evidence_class": "market_size",
+          "level": "medium",
+          "facts": 8,
+          "sources": 8,
+          "independent_sources": 8,
+          "note": "target customers counted in 2 of 3 geographies, only a broader count in Finland, 1 published market figure",
+          "status": "covered",
+          "searches": 7
+        },
+        {
+          "evidence_class": "customer_size",
+          "level": "weak",
+          "facts": 1,
+          "sources": 1,
+          "independent_sources": 0,
+          "note": "1 sourced size of a typical customer",
+          "status": "open",
+          "searches": 1
+        },
+        {
+          "evidence_class": "distribution",
+          "level": "medium",
+          "facts": 2,
+          "sources": 2,
+          "independent_sources": 0,
+          "note": "2 facts from 0 independent sites and 2 vendor sites",
+          "status": "covered",
+          "searches": 0
+        },
+        {
+          "evidence_class": "regulation",
+          "level": "unknown",
+          "facts": 0,
+          "sources": 0,
+          "independent_sources": 0,
+          "note": "nothing recorded",
+          "status": "open",
+          "searches": 0
+        },
+        {
+          "evidence_class": "category",
+          "level": "medium",
+          "facts": 2,
+          "sources": 2,
+          "independent_sources": 2,
+          "note": "2 facts from 2 independent sites",
+          "status": "covered",
+          "searches": 1
+        }
+      ],
+      "open": [
+        "customer_size",
+        "regulation"
+      ],
+      "stop_reason": "depth",
+      "stages": [
+        "scout"
+      ]
+    },
+    "claims": [
+      {
+        "id": "C1",
+        "claim": "Owners of independent cafes in Finland, Sweden and Germany spend meaningful time every week handling last-minute shift swap requests through group chats and spreadsheets, and see it as a problem worth solving.",
+        "decision_check": "market",
+        "required_evidence": [
+          "cafe or restaurant owner complaints about shift swaps and rota changes in forums and owner communities",
+          "surveys of hospitality managers on time spent scheduling"
+        ],
+        "evidence_classes": [
+          "customer_pain",
+          "substitutes"
+        ],
+        "minimum_sources": 3,
+        "independent_sources_required": 2,
+        "searchable": true,
+        "status": "under_evidenced",
+        "supporting": 3,
+        "contradicting": 0,
+        "independent_sources": 1,
+        "missing": "1 of 2 independent sources",
+        "sources": [
+          "https://reddit.com/r/smallbusiness/comments/1pnis78/i_thought_i_was_saving_money_sticking_with",
+          "https://reddit.com/r/Restaurant101/comments/1wt76qm/found_4300_dollars_of_overtime_last_quarter_from",
+          "https://reddit.com/r/managers/comments/1pe5w96/is_there_a_way_to_handle_shift_swaps_without"
+        ]
+      },
+      {
+        "id": "C2",
+        "claim": "Peer-to-peer shift swapping with only owner approval is not already offered at a price and simplicity that fits a single independent cafe, especially by local vendors in Finland, Sweden and Germany.",
+        "decision_check": "differentiation",
+        "required_evidence": [
+          "feature pages of scheduling tools showing whether staff-to-staff swap with manager approval exists",
+          "which of those tools have free or low-cost plans for one location",
+          "local-language scheduling tools for hospitality"
+        ],
+        "evidence_classes": [
+          "differentiation",
+          "competitors",
+          "pricing"
+        ],
+        "minimum_sources": 4,
+        "independent_sources_required": 0,
+        "searchable": true,
+        "status": "contradicted",
+        "supporting": 0,
+        "contradicting": 4,
+        "independent_sources": 0,
+        "missing": "",
+        "sources": [
+          "https://g2.com/articles/best-restaurant-scheduling-software",
+          "https://reddit.com/r/smallbusiness/comments/1pnis78/i_thought_i_was_saving_money_sticking_with",
+          "https://restaurantsoftwarehub.com/restaurant-scheduling-software/best-restaurant-scheduling-software",
+          "https://kairos-dienstplan.de/branchen/gastronomie"
+        ]
+      },
+      {
+        "id": "C3",
+        "claim": "Independent cafe owners turn down existing scheduling tools such as 7shifts, Deputy or Planday mainly because of price, per-user pricing, minimum seats or complexity, which a simple per-location product removes.",
+        "decision_check": "competition",
+        "required_evidence": [
+          "reviews of scheduling tools from small restaurant and cafe users citing price or complexity",
+          "competitor per-user pricing and minimums"
+        ],
+        "evidence_classes": [
+          "customer_pain",
+          "pricing"
+        ],
+        "minimum_sources": 3,
+        "independent_sources_required": 2,
+        "searchable": true,
+        "status": "no_evidence",
+        "supporting": 0,
+        "contradicting": 0,
+        "independent_sources": 0,
+        "missing": "nothing was recorded for or against it",
+        "sources": []
+      },
+      {
+        "id": "C4",
+        "claim": "Small cafes pay or would pay a monthly per-location price for scheduling well above the EUR 3.5 per location hosting and SMS cost, enough to reach EUR 10k MRR with a few hundred locations.",
+        "decision_check": "unit_economics",
+        "required_evidence": [
+          "competitor monthly prices for one location with 5-15 staff",
+          "non-vendor statements of what small restaurants pay for scheduling",
+          "customer numbers and revenue of scheduling vendors"
+        ],
+        "evidence_classes": [
+          "pricing",
+          "willingness_to_pay",
+          "customer_size"
+        ],
+        "minimum_sources": 3,
+        "independent_sources_required": 1,
+        "searchable": true,
+        "status": "under_evidenced",
+        "supporting": 2,
+        "contradicting": 0,
+        "independent_sources": 1,
+        "missing": "2 of 3 sources",
+        "sources": [
+          "https://reddit.com/r/smallbusiness/comments/1pnis78/i_thought_i_was_saving_money_sticking_with",
+          "https://finago.fi/ratkaisut/finago-maraplan"
+        ]
+      },
+      {
+        "id": "C5",
+        "claim": "There are tens of thousands of independent, single-site cafes with employees across Finland, Sweden and Germany.",
+        "decision_check": "market",
+        "required_evidence": [
+          "statistics office or business register counts of cafes per country",
+          "share of cafes that are independent and have employees",
+          "trade body figures"
+        ],
+        "evidence_classes": [
+          "market_size",
+          "customer_size"
+        ],
+        "minimum_sources": 3,
+        "independent_sources_required": 3,
+        "searchable": true,
+        "status": "no_evidence",
+        "supporting": 0,
+        "contradicting": 0,
+        "independent_sources": 0,
+        "missing": "nothing was recorded for or against it",
+        "sources": []
+      },
+      {
+        "id": "C6",
+        "claim": "Independent cafes can be reached at practical cost through POS app marketplaces, payroll partners, trade associations or comparison sites in the three countries.",
+        "decision_check": "market",
+        "required_evidence": [
+          "POS app marketplaces listing scheduling integrations",
+          "trade association partner programs",
+          "software comparison sites for hospitality"
+        ],
+        "evidence_classes": [
+          "distribution"
+        ],
+        "minimum_sources": 2,
+        "independent_sources_required": 1,
+        "searchable": true,
+        "status": "under_evidenced",
+        "supporting": 2,
+        "contradicting": 0,
+        "independent_sources": 0,
+        "missing": "0 of 1 independent source",
+        "sources": [
+          "https://procountor.fi/store/tuotteet/tyovuorolista-fi",
+          "https://kespro.com/palvelut/maraplan-pro"
+        ]
+      },
+      {
+        "id": "C7",
+        "claim": "Working time rules and collective agreements in Finland, Sweden and Germany allow staff to swap published shifts among themselves with employer approval without blocking the product.",
+        "decision_check": "differentiation",
+        "required_evidence": [
+          "national working time law on notice of shift schedules and changes",
+          "hospitality collective agreement rules on rota changes",
+          "German time recording obligations"
+        ],
+        "evidence_classes": [
+          "regulation"
+        ],
+        "minimum_sources": 3,
+        "independent_sources_required": 2,
+        "searchable": true,
+        "status": "under_evidenced",
+        "supporting": 1,
+        "contradicting": 0,
+        "independent_sources": 1,
+        "missing": "1 of 3 sources, 1 of 2 independent sources",
+        "sources": [
+          "https://pam.fi/artikkelit/tyovuorolista-kokoon-yhteistyolla"
+        ]
+      },
+      {
+        "id": "C8",
+        "claim": "Independent cafe owners would switch from free WhatsApp and spreadsheets and buy this product from this founder.",
+        "decision_check": "founder_fit",
+        "required_evidence": [
+          "customer interviews and pilot sign-ups with cafe owners"
+        ],
+        "evidence_classes": [
+          "willingness_to_pay"
+        ],
+        "minimum_sources": 2,
+        "independent_sources_required": 2,
+        "searchable": false,
+        "status": "not_searchable",
+        "supporting": 0,
+        "contradicting": 0,
+        "independent_sources": 0,
+        "missing": "no web page can settle it: it has to be tested with customers",
+        "sources": []
+      }
+    ]
+  },
+  "decision": {
+    "decision": "iterate",
+    "iterate_reason": "weak_idea",
+    "scores": {
+      "market": 5,
+      "competition": 3,
+      "differentiation": 1,
+      "unit_economics": 5,
+      "willingness_to_pay": 5,
+      "founder_fit": 3
+    },
+    "justifications": [
+      {
+        "dimension": "market",
+        "text": "The only market figure is the global scheduling software market (USD 2.55bn in 2024), with no growth rate; the report counts about 22,000 cafés across the three countries, and the EUR 10k monthly goal is the founder's.",
+        "sources": [
+          "https://wiseguyreports.com/reports/employee-scheduling-and-shift-planning-software-market",
+          "https://essen-trinken-blog.de/gastronomie-marktgroesse-umsaetze-in-deutschland-dehoga-zahlen-im-jahresvergleich-2026",
+          "https://svenskafik.se",
+          "https://theseus.fi/server/api/core/bitstreams/40051d96-5ba1-4c8c-a33b-219b063cf0bc/content"
+        ]
+      },
+      {
+        "dimension": "competition",
+        "text": "23 direct competitors, 1 of them established or funded (Finago Maraplan), and the evidence shows no clear gap they leave open.",
+        "sources": [
+          "https://kairos-dienstplan.de/branchen/gastronomie",
+          "https://shiftbase.com/de/branchen/gastronomie/cafes",
+          "https://venheim.com/dienstplan-gastronomie",
+          "https://inshift.app/en/for-cafes",
+          "https://inshift.app/en/rota-software",
+          "https://tuntivo.fi/vuorosuunnittelu",
+          "https://support.personalkollen.se/article/195-passbyte",
+          "https://restaurangboken.se/schemalaggning-restaurang",
+          "https://plaana.de/branchen/gastronomie",
+          "https://shiftfy.de/schichtplanung-gastronomie",
+          "https://hours24.com/fi/blog/restaurant-scheduling-time-tracking",
+          "https://mittpass.se/schemalagga-personal",
+          "https://planfast.app/schichtplanung-gastronomie.html",
+          "https://smartplanapp.com/sv/case/restaurant-havnaer",
+          "https://shifton.com/sv/industries/restaurang",
+          "https://restauranttechcompare.com/employee-scheduling/best",
+          "https://spoton.com/blog/best-restaurant-scheduling-software",
+          "https://tyovuorolista.fi/ravintolat-ja-kahvilat",
+          "https://finago.fi/ratkaisut/finago-maraplan",
+          "https://dinpersonal.se/schemaprogram-restaurang",
+          "https://kvittia.se/personalliggare",
+          "https://tidlog.se/schema",
+          "https://xoalpha.com/produkte/personal",
+          "https://tiemdo.com/de/excel"
+        ]
+      },
+      {
+        "dimension": "differentiation",
+        "text": "What you name as the difference, \"staff swap shifts among themselves and the owner only approves\", is already offered by InShift, Tuntivo, Personalkollen, Restaurangboken and 8 more, and the evidence shows no gap to move into.",
+        "sources": [
+          "https://inshift.app/en/rota-software",
+          "https://tuntivo.fi/vuorosuunnittelu",
+          "https://plaana.de/branchen/gastronomie",
+          "https://shiftfy.de/schichtplanung-gastronomie",
+          "https://tiemdo.com/de/excel",
+          "https://smartplanapp.com/sv/case/restaurant-havnaer",
+          "https://support.personalkollen.se/article/195-passbyte",
+          "https://restaurangboken.se/schemalaggning-restaurang",
+          "https://planfast.app/schichtplanung-gastronomie.html",
+          "https://kairos-dienstplan.de/branchen/gastronomie",
+          "https://shifton.com/sv/industries/restaurang",
+          "https://xoalpha.com/produkte/personal",
+          "https://shiftbase.com/de/branchen/gastronomie/cafes",
+          "https://venheim.com/dienstplan-gastronomie",
+          "https://hours24.com/fi/blog/restaurant-scheduling-time-tracking",
+          "https://kvittia.se/personalliggare",
+          "https://tidlog.se/schema",
+          "https://inshift.app/en/for-cafes"
+        ]
+      },
+      {
+        "dimension": "unit_economics",
+        "text": "The founder states a cost of EUR 3.5 per location per month for hosting and SMS and plans a monthly per-location subscription, but has not named a price yet.",
+        "sources": []
+      },
+      {
+        "dimension": "willingness_to_pay",
+        "text": "A small business owner reports paying about $30/month for a tool where staff swap and the owner approves, and Finago says Maraplan is used at about 3,000 Finnish hospitality and retail sites.",
+        "sources": [
+          "https://reddit.com/r/smallbusiness/comments/1pnis78/i_thought_i_was_saving_money_sticking_with",
+          "https://finago.fi/ratkaisut/finago-maraplan"
+        ]
+      },
+      {
+        "dimension": "founder_fit",
+        "text": "The profile does not say what edge the founder has.",
+        "sources": []
+      }
+    ],
+    "questions_for_founder": [
+      "Have you worked in or run a café, or do you have direct access to café owners in Finland, Sweden or Germany (for example through a network, association or partner)?"
+    ],
+    "suggested_changes": [
+      "Overtime-aware swap approval: a bistro owner found about $4,300 of overtime in a quarter from staff trading shifts in a group chat (reddit.com/r/Restaurant101), so a tool that checks hours and labour cost before the owner approves a swap targets a cost the listed swap features do not claim to address.",
+      "Working-time compliance for Finnish cafés: tyovuorolista.fi sells a MaRa-TES compliance checker but its record shows no staff swaps, and PAM describes self-arranged swaps as normal practice (pam.fi), so swaps checked against Finnish collective-agreement rules could fill that combination; the regulation itself is still unresearched.",
+      "Selling through wholesaler and accounting marketplaces in Finland: Kespro offers MaraPlan to its foodservice customers and Procountor lists tyovuorolista.fi (kespro.com, procountor.fi), pointing to a partner-distributed rota add-on rather than a stand-alone app competing with free tiers."
+    ],
+    "reasoning_summary": "No. Passed 3 of 6 checks. Failing: What you name as the difference, \"staff swap shifts among themselves and the owner only approves\", is already offered by InShift, Tuntivo, Personalkollen, Restaurangboken and 8 more, and the evidence shows no gap to move into. Weak: 23 direct competitors, 1 of them established or funded (Finago Maraplan), and the evidence shows no clear gap they leave open. Not verified: The profile does not say what edge the founder has. Confidence in the evidence: medium. Every researched check rests on evidence the research covered.",
+    "level": "no",
+    "checks": {
+      "market": "pass",
+      "competition": "weak",
+      "differentiation": "fail",
+      "unit_economics": "pass",
+      "willingness_to_pay": "pass",
+      "founder_fit": "unknown"
+    },
+    "score": {
+      "passed": 3,
+      "weak": 1,
+      "failed": 1,
+      "unknown": 1,
+      "total": 6,
+      "needed": 3
+    },
+    "flags": [
+      {
+        "dimension": "differentiation",
+        "kind": "fail",
+        "fixable": false,
+        "rule": "differentiation.no_angle_no_gap",
+        "reason": "What you name as the difference, \"staff swap shifts among themselves and the owner only approves\", is already offered by InShift, Tuntivo, Personalkollen, Restaurangboken and 8 more, and the evidence shows no gap to move into.",
+        "advice": "It would take a different customer or a different problem, not an adjustment to this idea.",
+        "sources": [
+          "https://inshift.app/en/rota-software",
+          "https://tuntivo.fi/vuorosuunnittelu",
+          "https://support.personalkollen.se/article/195-passbyte",
+          "https://restaurangboken.se/schemalaggning-restaurang",
+          "https://plaana.de/branchen/gastronomie",
+          "https://shiftfy.de/schichtplanung-gastronomie",
+          "https://planfast.app/schichtplanung-gastronomie.html",
+          "https://kairos-dienstplan.de/branchen/gastronomie",
+          "https://smartplanapp.com/sv/case/restaurant-havnaer",
+          "https://shifton.com/sv/industries/restaurang",
+          "https://xoalpha.com/produkte/personal",
+          "https://tiemdo.com/de/excel",
+          "https://shiftbase.com/de/branchen/gastronomie/cafes",
+          "https://venheim.com/dienstplan-gastronomie",
+          "https://hours24.com/fi/blog/restaurant-scheduling-time-tracking",
+          "https://kvittia.se/personalliggare",
+          "https://tidlog.se/schema",
+          "https://inshift.app/en/for-cafes"
+        ]
+      },
+      {
+        "dimension": "competition",
+        "kind": "weak",
+        "fixable": false,
+        "rule": "competition.crowded",
+        "reason": "23 direct competitors, 1 of them established or funded (Finago Maraplan), and the evidence shows no clear gap they leave open.",
+        "advice": "Expect to win customers from them one at a time: start with the narrowest segment where you can be the obvious choice.",
+        "sources": [
+          "https://inshift.app/en/rota-software",
+          "https://tuntivo.fi/vuorosuunnittelu",
+          "https://support.personalkollen.se/article/195-passbyte",
+          "https://restaurangboken.se/schemalaggning-restaurang",
+          "https://plaana.de/branchen/gastronomie",
+          "https://shiftbase.com/de/branchen/gastronomie/cafes",
+          "https://shiftfy.de/schichtplanung-gastronomie",
+          "https://venheim.com/dienstplan-gastronomie",
+          "https://hours24.com/fi/blog/restaurant-scheduling-time-tracking",
+          "https://mittpass.se/schemalagga-personal",
+          "https://planfast.app/schichtplanung-gastronomie.html",
+          "https://kairos-dienstplan.de/branchen/gastronomie",
+          "https://smartplanapp.com/sv/case/restaurant-havnaer",
+          "https://shifton.com/sv/industries/restaurang",
+          "https://restauranttechcompare.com/employee-scheduling/best",
+          "https://spoton.com/blog/best-restaurant-scheduling-software",
+          "https://tyovuorolista.fi/ravintolat-ja-kahvilat",
+          "https://finago.fi/ratkaisut/finago-maraplan",
+          "https://dinpersonal.se/schemaprogram-restaurang",
+          "https://kvittia.se/personalliggare",
+          "https://tidlog.se/schema",
+          "https://xoalpha.com/produkte/personal",
+          "https://tiemdo.com/de/excel"
+        ]
+      },
+      {
+        "dimension": "founder_fit",
+        "kind": "unknown",
+        "fixable": false,
+        "rule": "founder_fit.unverified",
+        "reason": "The profile does not say what edge the founder has.",
+        "advice": "Say what gives you an edge, or bring in someone who has it.",
+        "sources": []
+      }
+    ],
+    "metrics": {
+      "direct_competitors": 23,
+      "strong_direct_competitors": 1,
+      "paid_competitors": 5,
+      "free_only_competitors": 0,
+      "currency": "EUR",
+      "unit_cost": 3.5,
+      "price_floor": 11.67,
+      "market_prices": {
+        "count": 3,
+        "min": 27.27,
+        "median": 36.35,
+        "max": 79
+      },
+      "founder_price": null,
+      "goal_share_of_market": 0.015,
+      "addressable_customers": 22085,
+      "bottom_up_market": 9634681.64,
+      "target_segment_customers": 18289,
+      "bottom_up_market_floor": 7978659.38,
+      "price_scenarios": {
+        "team_sizes": {
+          "small": 2,
+          "typical": 4,
+          "large": 6
+        },
+        "basis": "sourced",
+        "size_sources": [
+          "https://mittpass.se/llms-full.txt"
+        ],
+        "currency": "EUR",
+        "plans": [
+          {
+            "competitor": "hours24",
+            "plan": "Standard",
+            "charged": "per_head",
+            "monthly": {
+              "small": 6,
+              "typical": 12,
+              "large": 18
+            }
+          },
+          {
+            "competitor": "Mittpass",
+            "plan": "Standard",
+            "charged": "per_head",
+            "monthly": {
+              "small": 7.09,
+              "typical": 14.18,
+              "large": 21.27
+            }
+          },
+          {
+            "competitor": "PlanFast",
+            "plan": "Standard",
+            "charged": "flat",
+            "monthly": {
+              "small": 79,
+              "typical": 79,
+              "large": 79
+            }
+          },
+          {
+            "competitor": "Homebase",
+            "plan": "Essentials",
+            "charged": "flat",
+            "monthly": {
+              "small": 27.27,
+              "typical": 27.27,
+              "large": 27.27
+            }
+          },
+          {
+            "competitor": "7shifts",
+            "plan": "Paid from (billed annually)",
+            "charged": "flat",
+            "monthly": {
+              "small": 36.35,
+              "typical": 36.35,
+              "large": 36.35
+            }
+          }
+        ],
+        "typical": {
+          "count": 5,
+          "min": 12,
+          "median": 27.27,
+          "max": 79
+        },
+        "not_normalized": []
+      },
+      "suggested_price": 37,
+      "estimated_target_segment_customers": 19089
+    },
+    "insufficient_evidence": [
+      "founder_fit"
+    ],
+    "round": 1,
+    "final_recommendation": false,
+    "confidence": "medium",
+    "evidence": [
+      {
+        "dimension": "market",
+        "level": "medium",
+        "classes": [
+          "market_size"
+        ],
+        "note": "market size: medium (target customers counted in 2 of 3 geographies, only a broader count in Finland, 1 published market figure)"
+      },
+      {
+        "dimension": "competition",
+        "level": "strong",
+        "classes": [
+          "competitors",
+          "substitutes"
+        ],
+        "note": "competitors: strong (23 recorded, 5 asked for); substitutes: strong (2 facts from 1 independent site and 1 vendor site)"
+      },
+      {
+        "dimension": "differentiation",
+        "level": "medium",
+        "classes": [
+          "differentiation",
+          "customer_pain"
+        ],
+        "note": "founder's difference: medium (18 of 23 products checked for it, 7 searches for who already offers it); customer pain: medium (3 facts from 1 independent site and 1 vendor site)"
+      },
+      {
+        "dimension": "unit_economics",
+        "level": "medium",
+        "classes": [
+          "pricing",
+          "customer_size"
+        ],
+        "note": "pricing: strong (prices for 5 of 23 competitors, 3 asked for); customer size: weak (1 sourced size of a typical customer)"
+      },
+      {
+        "dimension": "willingness_to_pay",
+        "level": "medium",
+        "classes": [
+          "willingness_to_pay"
+        ],
+        "note": "paying customers: medium (2 facts from 1 independent site and 1 vendor site)"
+      },
+      {
+        "dimension": "founder_fit",
+        "level": "unknown",
+        "classes": [],
+        "note": "Rests on what the profile says about the founder, which the research does not check."
+      }
+    ],
+    "assumptions_to_test": [
+      {
+        "claim_id": "C1",
+        "claim": "Owners of independent cafes in Finland, Sweden and Germany spend meaningful time every week handling last-minute shift swap requests through group chats and spreadsheets, and see it as a problem worth solving.",
+        "dimension": "market",
+        "status": "under_evidenced",
+        "why": "Only partly supported: 1 of 2 independent sources."
+      },
+      {
+        "claim_id": "C3",
+        "claim": "Independent cafe owners turn down existing scheduling tools such as 7shifts, Deputy or Planday mainly because of price, per-user pricing, minimum seats or complexity, which a simple per-location product removes.",
+        "dimension": "competition",
+        "status": "no_evidence",
+        "why": "The research looked and recorded nothing for or against it."
+      },
+      {
+        "claim_id": "C4",
+        "claim": "Small cafes pay or would pay a monthly per-location price for scheduling well above the EUR 3.5 per location hosting and SMS cost, enough to reach EUR 10k MRR with a few hundred locations.",
+        "dimension": "unit_economics",
+        "status": "under_evidenced",
+        "why": "Only partly supported: 2 of 3 sources."
+      },
+      {
+        "claim_id": "C5",
+        "claim": "There are tens of thousands of independent, single-site cafes with employees across Finland, Sweden and Germany.",
+        "dimension": "market",
+        "status": "no_evidence",
+        "why": "The research looked and recorded nothing for or against it."
+      },
+      {
+        "claim_id": "C6",
+        "claim": "Independent cafes can be reached at practical cost through POS app marketplaces, payroll partners, trade associations or comparison sites in the three countries.",
+        "dimension": "market",
+        "status": "under_evidenced",
+        "why": "Only partly supported: 0 of 1 independent source."
+      },
+      {
+        "claim_id": "C7",
+        "claim": "Working time rules and collective agreements in Finland, Sweden and Germany allow staff to swap published shifts among themselves with employer approval without blocking the product.",
+        "dimension": "differentiation",
+        "status": "under_evidenced",
+        "why": "Only partly supported: 1 of 3 sources, 1 of 2 independent sources."
+      },
+      {
+        "claim_id": "C8",
+        "claim": "Independent cafe owners would switch from free WhatsApp and spreadsheets and buy this product from this founder.",
+        "dimension": "founder_fit",
+        "status": "not_searchable",
+        "why": "No web page can settle this. Test it with customers."
+      }
+    ],
+    "gaps": [
+      {
+        "id": "target_customers:Finland",
+        "dimension": "market",
+        "fact": "How many target customers there are in Finland: only a broader population was counted there.",
+        "route": "derive",
+        "status": "estimated",
+        "estimate": {
+          "value": 800,
+          "low": 374,
+          "high": 1226,
+          "unit": "customers",
+          "grade": "proxy",
+          "formula": "3,796 Kahvila-ravintolat (TOL 56102) toimipaikat in Finland × 21.1%, the share the target segment has of the broader count in Sweden, Germany.",
+          "inputs": [
+            {
+              "label": "Kahvila-ravintolat (TOL 56102) toimipaikat in Finland",
+              "value": 3796,
+              "source": "https://theseus.fi/server/api/core/bitstreams/40051d96-5ba1-4c8c-a33b-219b063cf0bc/content",
+              "quote": "56102  Kahvila-ravintolat 3796"
+            },
+            {
+              "label": "Kaféer, bagerier och konditorier listed in Sweden",
+              "value": 6675,
+              "source": "https://svenskafik.se",
+              "quote": "Svenskafik samlar 6 675 kaféer, bagerier och konditorier i 1 090 orter över hela Sverige."
+            },
+            {
+              "label": "Restauranger och caféer (SNI 56) aktiebolag in Sweden",
+              "value": 20665,
+              "source": "https://listbyran.se/statistik",
+              "quote": "| 56 | Restauranger och caféer | 20 665 | 3,1 % | 69,5 % |"
+            },
+            {
+              "label": "Cafés (umsatzsteuerpflichtige Unternehmen, DEHOGA figures) in Germany",
+              "value": 11614,
+              "source": "https://essen-trinken-blog.de/gastronomie-marktgroesse-umsaetze-in-deutschland-dehoga-zahlen-im-jahresvergleich-2026",
+              "quote": "2024 waren laut DEHOGA unter anderem rund **67.946 Restaurants**, **11.614 Cafés**, **5.063 Eissalons**"
+            },
+            {
+              "label": "Restaurants, Cafés, Eissalons und Imbissstuben (Umsatzsteuerstatistik) in Germany",
+              "value": 117805,
+              "source": "https://ihk.de/hannover/hauptnavigation/branchen/tourismus/hotellerie-und-gastronomie2/gastronomie-5405992",
+              "quote": "davon 117.805 (78,4 %) auf „Restaurants, Cafés, Eissalons und Imbissstuben“"
+            }
+          ],
+          "assumption": "The target segment is the same share of the broader count in Finland as in Sweden, Germany, and the broader counts cover the same kinds of business.",
+          "verify": "Find a count of the target segment in Finland itself, for example from a trade body or a business directory.",
+          "used": false
+        },
+        "links": {
+          "evidence_classes": [
+            "market_size"
+          ],
+          "open_question_ids": [
+            "U1"
+          ],
+          "claim_ids": [
+            "C1",
+            "C5",
+            "C6"
+          ]
+        }
+      },
+      {
+        "id": "founder_price",
+        "dimension": "unit_economics",
+        "fact": "The price the founder will charge one customer.",
+        "route": "ask_founder",
+        "status": "asked",
+        "suggestion": {
+          "value": 37,
+          "currency": "EUR",
+          "formula": "The higher of the price floor and the median competitor price, rounded up.",
+          "inputs": [
+            {
+              "label": "price floor: the cost of serving one customer at the target margin",
+              "value": 11.666666666666664,
+              "source": "profile"
+            },
+            {
+              "label": "median of comparable competitor plans",
+              "value": 36.35454545454545,
+              "source": null
+            }
+          ]
+        },
+        "question": "Comparable competitor plans cost about 36.35 EUR a month, and anything from 11.67 EUR covers your cost at a 70% margin. What will you charge one customer a month? 37 EUR would fit both."
+      },
+      {
+        "id": "founder_edge",
+        "dimension": "founder_fit",
+        "fact": "The profile does not say what edge the founder has.",
+        "route": "ask_founder",
+        "status": "asked",
+        "question": "What gives you an edge here: experience in this industry, access to these customers, or a cheap way to reach them?"
+      }
+    ]
+  },
+  "trace": {
+    "reasoning": {
+      "plan": "The research first checks whether staff-to-staff shift swapping with owner approval is already offered, including by cheaper and local Finnish, Swedish and German tools, since 7shifts, Deputy and Planday appear to have similar features. It then tests whether cafe owners really feel the pain, why they reject existing tools, what they pay per location, how many independent cafes with staff exist in the three countries, how to reach them, and whether shift-change rules constrain the product. We assume the customer is a single-site independent cafe with a handful of employees, priced per location.",
+      "research": "Last turn: noting what's still open.",
+      "report": "The core feature of this idea, staff swapping shifts among themselves with the owner only approving, is already advertised by many local-language tools in Germany, Sweden and Finland (e.g. InShift, Plaana, Kairos, Tiemdo, Personalkollen, Tuntivo, Smartplan), plus US tools like Homebase and 7shifts. Several offer free tiers for small teams (Kairos up to 3, Venheim up to 5 at one location, Shifton up to 10, Shiftbase and 7shifts under 15), and published paid prices range from 39 SEK per active user (Mittpass) and €3–5 per employee (hours24) to a €79 flat fee (PlanFast) and $30–39.99 per location (Homebase, 7shifts). Owner pain from group-chat swaps is real, with one bistro reporting about $4,300 in overtime in a quarter, but free spreadsheet templates and group chats remain the no-cost substitute. Recorded café counts are roughly 11,600–22,500 in Germany and 6,675 cafés, bakeries and konditorier in Sweden, so differentiation and pricing against free tiers would be the key questions.",
+      "decision": "No. Passed 3 of 6 checks. Failing: What you name as the difference, \"staff swap shifts among themselves and the owner only approves\", is already offered by InShift, Tuntivo, Personalkollen, Restaurangboken and 8 more, and the evidence shows no gap to move into. Weak: 23 direct competitors, 1 of them established or funded (Finago Maraplan), and the evidence shows no clear gap they leave open. Not verified: The profile does not say what edge the founder has. Confidence in the evidence: medium. Every researched check rests on evidence the research covered."
+    },
+    "assessment": {
+      "market": {
+        "figure_index": 0,
+        "trend": "unknown",
+        "revenue_goal": {
+          "amount": 10000,
+          "period": "month",
+          "currency": "EUR"
+        },
+        "note": "The only market figure is the global scheduling software market (USD 2.55bn in 2024), with no growth rate; the report counts about 22,000 cafés across the three countries, and the EUR 10k monthly goal is the founder's.",
+        "sources": [
+          "https://wiseguyreports.com/reports/employee-scheduling-and-shift-planning-software-market",
+          "https://essen-trinken-blog.de/gastronomie-marktgroesse-umsaetze-in-deutschland-dehoga-zahlen-im-jahresvergleich-2026",
+          "https://svenskafik.se",
+          "https://theseus.fi/server/api/core/bitstreams/40051d96-5ba1-4c8c-a33b-219b063cf0bc/content"
+        ]
+      },
+      "competition": {
+        "rivals": [
+          {
+            "name": "InShift",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": null
+          },
+          {
+            "name": "Tuntivo",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": null
+          },
+          {
+            "name": "Personalkollen",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": null
+          },
+          {
+            "name": "Restaurangboken",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": null
+          },
+          {
+            "name": "Plaana",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": null
+          },
+          {
+            "name": "Shiftbase",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": null
+          },
+          {
+            "name": "Shiftfy",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": null
+          },
+          {
+            "name": "Venheim",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": null
+          },
+          {
+            "name": "hours24",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": null
+          },
+          {
+            "name": "Mittpass",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": null
+          },
+          {
+            "name": "PlanFast",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": "Standard"
+          },
+          {
+            "name": "Kairos Dienstplan",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": null
+          },
+          {
+            "name": "Smartplan",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": null
+          },
+          {
+            "name": "Shifton",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": null
+          },
+          {
+            "name": "Homebase",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": "Essentials"
+          },
+          {
+            "name": "7shifts",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": "Paid from (billed annually)"
+          },
+          {
+            "name": "tyovuorolista.fi",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": null
+          },
+          {
+            "name": "Finago Maraplan",
+            "overlap": "direct",
+            "scale": "incumbent",
+            "scale_source": "https://finago.fi/ratkaisut/finago-maraplan",
+            "comparable_tier": null
+          },
+          {
+            "name": "Din Personal",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": null
+          },
+          {
+            "name": "Kvittia",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": null
+          },
+          {
+            "name": "TidLog",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": null
+          },
+          {
+            "name": "XoAlpha",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": null
+          },
+          {
+            "name": "Tiemdo",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": null
+          }
+        ],
+        "gap": "none",
+        "gap_description": "",
+        "note": "The report lists 23 scheduling tools that cafés in Finland, Sweden or Germany can buy today, many in the local language, several free for small teams, and none of its records or signals names a café group they leave unserved.",
+        "sources": [
+          "https://kairos-dienstplan.de/branchen/gastronomie",
+          "https://shiftbase.com/de/branchen/gastronomie/cafes",
+          "https://venheim.com/dienstplan-gastronomie",
+          "https://inshift.app/en/for-cafes"
+        ]
+      },
+      "differentiation": {
+        "stated_difference": "staff swap shifts among themselves and the owner only approves",
+        "offered_by": [
+          {
+            "name": "InShift",
+            "evidence": "A colleague accepts the swap first, then the manager approves.",
+            "source": "https://inshift.app/en/rota-software"
+          },
+          {
+            "name": "Tuntivo",
+            "evidence": "Employees can swap shifts among themselves with supervisor approval.",
+            "source": "https://tuntivo.fi/vuorosuunnittelu"
+          },
+          {
+            "name": "Personalkollen",
+            "evidence": "Employee-initiated shift swaps, optionally requiring manager approval.",
+            "source": "https://support.personalkollen.se/article/195-passbyte"
+          },
+          {
+            "name": "Restaurangboken",
+            "evidence": "Staff propose a swap and the manager reviews it before approving.",
+            "source": "https://restaurangboken.se/schemalaggning-restaurang"
+          },
+          {
+            "name": "Plaana",
+            "evidence": "Staff swap shifts among themselves; the owner can choose to approve each swap.",
+            "source": "https://plaana.de/branchen/gastronomie"
+          },
+          {
+            "name": "Shiftfy",
+            "evidence": "Staff swap with a colleague in the app and the manager confirms with one click.",
+            "source": "https://shiftfy.de/schichtplanung-gastronomie"
+          },
+          {
+            "name": "PlanFast",
+            "evidence": "Staff release or swap shifts in the app while the owner stays in control.",
+            "source": "https://planfast.app/schichtplanung-gastronomie.html"
+          },
+          {
+            "name": "Kairos Dienstplan",
+            "evidence": "Staff offer shifts, colleagues take them, with optional manual approval.",
+            "source": "https://kairos-dienstplan.de/branchen/gastronomie"
+          },
+          {
+            "name": "Smartplan",
+            "evidence": "Staff swap shifts and the manager only approves the swap in the app.",
+            "source": "https://smartplanapp.com/sv/case/restaurant-havnaer"
+          },
+          {
+            "name": "Shifton",
+            "evidence": "Staff arrange replacements among themselves; the manager approves or rejects.",
+            "source": "https://shifton.com/sv/industries/restaurang"
+          },
+          {
+            "name": "XoAlpha",
+            "evidence": "Shift swap exchange, optionally only with the owner's approval.",
+            "source": "https://xoalpha.com/produkte/personal"
+          },
+          {
+            "name": "Tiemdo",
+            "evidence": "Staff swap shifts themselves and the owner approves.",
+            "source": "https://tiemdo.com/de/excel"
+          }
+        ],
+        "angle": "none",
+        "note": "The founder's difference (staff swap among themselves, owner only approves) is already advertised by at least 12 tools sold in the three countries, and the research claim that it is not already offered was contradicted.",
+        "sources": [
+          "https://inshift.app/en/rota-software",
+          "https://tuntivo.fi/vuorosuunnittelu",
+          "https://plaana.de/branchen/gastronomie",
+          "https://shiftfy.de/schichtplanung-gastronomie",
+          "https://tiemdo.com/de/excel",
+          "https://smartplanapp.com/sv/case/restaurant-havnaer"
+        ]
+      },
+      "unit_economics": {
+        "usage": [
+          {
+            "driver": "hosting and SMS notifications",
+            "units_per_customer_per_month": 1
+          }
+        ],
+        "founder_price": null,
+        "note": "The founder states a cost of EUR 3.5 per location per month for hosting and SMS and plans a monthly per-location subscription, but has not named a price yet."
+      },
+      "willingness_to_pay": {
+        "evidence": "direct",
+        "note": "A small business owner reports paying about $30/month for a tool where staff swap and the owner approves, and Finago says Maraplan is used at about 3,000 Finnish hospitality and retail sites.",
+        "sources": [
+          "https://reddit.com/r/smallbusiness/comments/1pnis78/i_thought_i_was_saving_money_sticking_with",
+          "https://finago.fi/ratkaisut/finago-maraplan"
+        ]
+      },
+      "founder_fit": {
+        "edge": "unknown",
+        "note": "The founder's profile says nothing about hospitality experience, access to café owners or a cheap way to reach them."
+      },
+      "questions_for_founder": [
+        {
+          "dimension": "founder_fit",
+          "question": "Have you worked in or run a café, or do you have direct access to café owners in Finland, Sweden or Germany (for example through a network, association or partner)?"
+        },
+        {
+          "dimension": "unit_economics",
+          "question": "What monthly price per location do you have in mind for ShiftSwap?"
+        }
+      ],
+      "pivots": [
+        "Overtime-aware swap approval: a bistro owner found about $4,300 of overtime in a quarter from staff trading shifts in a group chat (reddit.com/r/Restaurant101), so a tool that checks hours and labour cost before the owner approves a swap targets a cost the listed swap features do not claim to address.",
+        "Working-time compliance for Finnish cafés: tyovuorolista.fi sells a MaRa-TES compliance checker but its record shows no staff swaps, and PAM describes self-arranged swaps as normal practice (pam.fi), so swaps checked against Finnish collective-agreement rules could fill that combination; the regulation itself is still unresearched.",
+        "Selling through wholesaler and accounting marketplaces in Finland: Kespro offers MaraPlan to its foodservice customers and Procountor lists tyovuorolista.fi (kespro.com, procountor.fi), pointing to a partner-distributed rota add-on rather than a stand-alone app competing with free tiers."
+      ]
+    },
+    "keenable": {
+      "units_used": 23,
+      "budget": 100,
+      "searches": 23,
+      "pages_read": 0,
+      "requests": 23,
+      "sources_seen": 163
+    },
+    "llm": {
+      "requests": 11,
+      "input_tokens": 42078,
+      "output_tokens": 35888,
+      "cache_read_input_tokens": 479225,
+      "cache_creation_input_tokens": 95580,
+      "estimated_usd": 1.46,
+      "by_step": {
+        "plan": {
+          "requests": 1,
+          "input_tokens": 4650,
+          "output_tokens": 7564,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0,
+          "estimated_usd": 0.17
+        },
+        "research": {
+          "requests": 8,
+          "input_tokens": 18,
+          "output_tokens": 20009,
+          "cache_read_input_tokens": 479225,
+          "cache_creation_input_tokens": 95580,
+          "estimated_usd": 0.97
+        },
+        "report": {
+          "requests": 1,
+          "input_tokens": 13123,
+          "output_tokens": 2719,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0,
+          "estimated_usd": 0.11
+        },
+        "decision": {
+          "requests": 1,
+          "input_tokens": 24287,
+          "output_tokens": 5596,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0,
+          "estimated_usd": 0.21
+        }
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://inshift.app/en/rota-software",
+        "title": "Staff rota software: plan, publish and count the hours | InShift",
+        "via": "search",
+        "texts": [
+          "sick leave, a personal day. The manager sees who it is and which shift it touches, then approves or rejects with one click; the person gets a push with the decision.\n- Swap rules are yours:\n\nCan staff swap shifts among themselves?▾\nThat is a setting. “Request rules” offers “Coworker only” (the shift moves the moment a colleague accepts), “Manager only”, “Coworker + manager” (a colleague accepts first, then the manager approves) or off. Open shifts and time off each have their own rule."
+        ]
+      },
+      {
+        "url": "https://inshift.app/en/for-cafes",
+        "title": "Cafe rota software: baristas, counter staff and the rush",
+        "via": "search",
+        "texts": [
+          "A cafe earns its day between eight and ten. InShift builds the rota around those hours: short peak shifts next to the opener and the closer, a team of part-timers who swap between themselves in the app, next week copied from this one in a click, and the hours adding up for payroll as the rota is worked.\n\nshows what others have offered. The colleague taps “Take shift”, and if the rules say so, the manager approves with one tap. The rota updates for both of them, and nobody scrolls the chat.",
+          "A cafe earns its day between eight and ten. InShift builds the rota around those hours: short peak shifts next to the opener and the closer, a team of part-timers who swap between themselves in the app, next week copied from this one in a click, and the hours adding up for payroll as the rota is worked.\n\nit: “Find a replacement” sends it to a colleague who is free that day, “Available swaps” shows what others have offered. The colleague taps “Take shift”, and if the rules say so, the manager"
+        ]
+      },
+      {
+        "url": "https://inshift.app/de/dienstplan-app",
+        "title": "Dienstplan-App: Dienstplan online erstellen und teilen | InShift",
+        "via": "search",
+        "texts": [
+          "Sie planen die Woche im Browser am Laptop oder in der App unterwegs. Mit „Publish“ geht der Plan ans Team: Alle sehen ihre Schichten in der InShift-App für iPhone und Android, bekommen eine Push-Nachricht, bieten Schichten zum Tausch an und beantragen Urlaub. Sie entscheiden mit einem Klick, und der Plan aktualisiert sich von selbst.\n\nübernimmt. Je nach Einstellung unter „Request rules“ ist der Tausch dann sofort im Plan („Coworker only“) oder wartet auf Ihr „Approve“ („Coworker + manager“).",
+          "Mit „Publish“ geht der Plan ans Team: Alle sehen ihre\n\n| Schichttausch | Nachrichten hin und her, am Ende weiß es keiner genau | „Substitute“ in der App, Sie bestätigen mit einem Klick |\n\nWie funktioniert der Schichttausch?▾\nDer Mitarbeiter wählt in der App seine Schicht und tippt auf „Substitute“, eine Kollegin oder ein Kollege übernimmt. Je nach Einstellung unter „Request rules“ ist der Tausch dann sofort im Plan („Coworker only“) oder wartet auf Ihr „Approve“ („Coworker + manager“)."
+        ]
+      },
+      {
+        "url": "https://inshift.app/en/employee-scheduling-software",
+        "title": "Employee scheduling software: free rota app for shift teams",
+        "via": "search",
+        "texts": [
+          "phone, and let staff swap shifts and log their hours without the group chat. Free forever, with\n\n### Swaps without the phone calls\nAn employee offers a shift, a colleague picks it up, the manager approves in one tap. The schedule updates itself and keeps the history.\n\n### Can employees swap shifts themselves?\nYes. An employee offers a shift, a colleague picks it up, and the manager approves it in one tap. Nothing changes on the schedule until you approve, and the swap is kept in the history."
+        ]
+      },
+      {
+        "url": "https://tuntivo.fi/vuorosuunnittelu",
+        "title": "Työvuorosuunnittelu ja työvuorolistat | Tuntivo",
+        "via": "search",
+        "texts": [
+          "aloittakaa edellisestä viikosta tai pohjasta ja julkaiskaa, kun lista on valmis. Tuntivo tarkistaa lepoajat, päällekkäiset vuorot, sopimuksen mukaiset tunnit ja poissaolot jo suunnitteluvaiheessa ja etsii sijaisen, kun joku sairastuu.\n\n- ### Avoimet vuorot\nTarjotkaa täyttämätön vuoro avoimena vuorona tai kutsukaa sopivat työntekijät töihin: he saavat push-ilmoituksen ja vastaavat yhdellä napautuksella. Työntekijät voivat myös vaihtaa vuoroja keskenään esihenkilön hyväksynnällä."
+        ]
+      },
+      {
+        "url": "https://tuntivo.fi/toimialat/ravintolat",
+        "title": "Työvuorosuunnittelu ravintoloille | Tuntivo",
+        "via": "search",
+        "texts": [
+          "ja pakastimien lämpötilat sekä avaus- ja sulkulistat kuitataan puhelimella tai tabletilla. Sallitun rajan ylittävä lukema merkitään, ja esihenkilö saa tiedon.\n- ### Osa-aikaiset ja tarvittaessa töihin tulevat\nTarjotkaa täyttämättömät vuorot avoimina vuoroina, ja työntekijät voivat hakea niitä sovelluksessa. Vuorotoiveista näette, kuka haluaa tehdä töitä milloinkin.\n- ### Leimaus tabletilla\nYhteinen tabletti näyttää toimipisteen henkilökunnan ja leimaa sisään PIN-koodilla. Puuttuvat"
+        ]
+      },
+      {
+        "url": "https://support.personalkollen.se/article/195-passbyte",
+        "title": "Passbyte",
+        "via": "search",
+        "texts": [
+          "eller kräva chefens godkännande, beroende på\n\nOm en anställd initierar ett passbyte kommer mottagaren att få en notis på sin startsida. Det berörda passet visas i mottagarens schema med en randig bakgrund, där även meddelandet från bytet framgår. Mottagaren har möjlighet att acceptera eller avböja passet. Om bytet nekas tas passet bort från mottagarens schema. Vid godkänt byte blir passet ett vanligt ifyllt pass för mottagaren och försvinner från schemat för den som initierade bytet."
+        ]
+      },
+      {
+        "url": "https://restaurangboken.se/schemalaggning-restaurang",
+        "title": "restaurangboken.se/schemalaggning-restaurang",
+        "via": "search",
+        "texts": [
+          "Planera veckans bemanning, publicera passen och följ upp hur veckan blev. I Restaurangboken delar schema, stämpelklocka och personalliggare samma verksamhet och personal, så att ni slipper lägga upp teamet i flera olika system.\n\näven när publiceringen sker digitalt.\n## Passbyten med chefens godkännande\nNär en anställd behöver byta ett pass kan personalens passbytesflöde användas för att föreslå en lösning. Chefen granskar bytet innan det godkänns, så att bemanning och ansvar inte ändras"
+        ]
+      },
+      {
+        "url": "https://restaurangboken.se",
+        "title": "restaurangboken.se",
+        "via": "search",
+        "texts": [
+          "vid kontroll\n## Schemaläggning som håller i vardagen\nI ett café eller en restaurang ändrar sig veckan snabbt. I restaurangboken.se lägger du in passen i en tydlig veckovy, personalen ser sitt schema i mobilen och du ser direkt vem som är på plats. När passet\n\nVad ingår i restaurangboken.se?\nSchemaläggning med veckovy, tiduppföljning per anställd och en elektronisk personalliggare som möter Skatteverkets krav. Personalen checkar in med QR-kod, och du ser både schema och närvaro i samma vy."
+        ]
+      },
+      {
+        "url": "https://plaana.de/branchen/gastronomie",
+        "title": "Dienstplan Software für Gastronomie & Hotels | Plaana",
+        "via": "search",
+        "texts": [
+          "Schichten selbst per App. Perfekt für\n\n### Schneller Schichttausch\nMitarbeiter tauschen Schichten selbst per App – ohne Anruf beim Chef. Du behältst die Übersicht.\n\n### Mitarbeiter-App\nDein Team sieht Schichten mobil, trägt Verfügbarkeiten ein und beantragt Urlaub per App.\n\nKönnen Mitarbeiter Schichten selbst tauschen?\nJa! Mit unserer App können Mitarbeiter Schichten untereinander tauschen. Du kannst einstellen, ob Tausche automatisch genehmigt werden oder ob du sie freigeben möchtest.",
+          "App. Perfekt für Restaurants, Hotels und Cafés.\n## Mehr Zeit für deine Gäste\nWhatsApp-Gruppen für Schichttausch\nSelf-Service Tausch in der App\nStundenlang Dienstplan in Excel\n\n### Schneller Schichttausch\nMitarbeiter tauschen Schichten selbst per App – ohne Anruf beim Chef. Du behältst die Übersicht.\n\n### Auto-Schichttausch bei Krankheit\nRuft jemand morgens krank an? Plaana verschickt die Tauschanfrage automatisch an passende Kollegen – inklusive Barista-, Service- oder Küchen-Skill.",
+          "in Minuten erstellen, Mitarbeiter tauschen Schichten selbst per App. Perfekt für Restaurants, Hotels und Cafés.\n## Mehr Zeit für deine Gäste\nWhatsApp-Gruppen für\n\n### Schneller Schichttausch\nMitarbeiter tauschen Schichten selbst per App – ohne Anruf beim Chef. Du behältst die Übersicht.\n\n### Auto-Schichttausch bei Krankheit\nRuft jemand morgens krank an? Plaana verschickt die Tauschanfrage automatisch an passende Kollegen – inklusive Barista-, Service- oder Küchen-Skill."
+        ]
+      },
+      {
+        "url": "https://shiftbase.com/de/branchen/gastronomie/cafes",
+        "title": "Dienstplan-Software für Cafés",
+        "via": "search",
+        "texts": [
+          "Dein Team arbeitet jede Woche ungefähr dieselben Tage, bis sich bei jemandem der Stundenplan ändert. Alle tragen ihre Verfügbarkeit selbst in der App ein, und du planst die Woche danach statt aus dem Gedächtnis.\n\ndanach.\nMobile App\n## Das ganze Team an einem Ort, nicht in einer WhatsApp-Gruppe.\nVeröffentliche, und alle haben den Dienstplan auf dem Handy. Verfügbarkeit, Tausch und Urlaub kommen als Anfragen, die du mit einem Tipp genehmigst, statt als Nachrichten, die du dir merken musst."
+        ]
+      },
+      {
+        "url": "https://shiftbase.com/de/branchen/gastronomie",
+        "title": "Gastronomie-Dienstplan mit Zeiterfassung, auch kostenlos",
+        "via": "search",
+        "texts": [
+          "Du planst die Woche einmal und veröffentlichst sie in der App. Schichttausch läuft per Anfrage statt über WhatsApp, eingestempelt wird am Handy oder am Tablet. Wenn die Lohnabrechnung ansteht, sind Pausen, Abend- und Wochenendzuschläge schon mit den Stunden verrechnet.\n- Ohne Zahlungsdaten\n- Kostenloser Support\n- Monatlich kündbar\n\nFür bis zu 15 Mitarbeitende gibt es eine kostenlose Version mit Dienstplan per Drag-and-drop und Vorlagen. Sie bleibt kostenlos und wird nie stillschweigend zu einem",
+          "# Dienstplan und Zeiterfassung für die Gastronomie.\nDu planst die Woche einmal und veröffentlichst sie in der App. Schichttausch läuft per Anfrage statt über WhatsApp, eingestempelt wird am Handy oder am Tablet. Wenn die Lohnabrechnung ansteht, sind Pausen, Abend- und Wochenendzuschläge schon mit den Stunden verrechnet."
+        ]
+      },
+      {
+        "url": "https://shiftfy.de/schichtplanung-gastronomie",
+        "title": "Dienstplan Gastronomie: Schichtplanung per App",
+        "via": "search",
+        "texts": [
+          "### Schichttausch per App\nWer nicht kann, tauscht die Schicht in der App mit einer Kollegin oder einem Kollegen. Sie geben den Tausch mit einem Klick frei, ohne WhatsApp-Gruppe und ohne Zettel am Aushang.\n\n### Wie funktioniert der Schichttausch?\nMitarbeitende tauschen eine Schicht in der App mit einer Kollegin oder einem Kollegen, und Sie bestätigen den Tausch mit einem Klick. Der Dienstplan aktualisiert sich, die Beteiligten werden per Push benachrichtigt.\n\nein und stellen Tauschanfragen in",
+          "### Schichttausch per App\nWer nicht kann, tauscht die Schicht in der App mit einer Kollegin oder einem Kollegen. Sie geben den Tausch mit einem Klick frei, ohne WhatsApp-Gruppe und ohne Zettel am Aushang.\n\n### Wie funktioniert der Schichttausch?\nMitarbeitende tauschen eine Schicht in der App mit einer Kollegin oder einem Kollegen, und Sie bestätigen den Tausch mit einem Klick. Der Dienstplan aktualisiert sich, die Beteiligten werden per Push benachrichtigt.\n\nihre Verfügbarkeiten ein"
+        ]
+      },
+      {
+        "url": "https://shiftfy.de/blog/schichttausch",
+        "title": "Schichttausch: Regeln, Arbeitsrecht und Freigabe per App",
+        "via": "search",
+        "texts": [
+          "Nachweis, am besten in einer App mit Freigabe.\n\n### Mitarbeitende tauschen in der App\nWer nicht kann, tauscht die Schicht in der App mit einer Kollegin oder einem Kollegen. Das geht ohne Zettel am Aushang und ohne Chatgruppe.\n\n### Die Führungskraft gibt frei\nManagerinnen und Manager genehmigen den Tausch mit einem Klick. Prüfen Sie dabei die Qualifikation der übernehmenden Person und die markierten Konflikte. Legen Sie in Ihrer Regel fest, dass ein Tausch erst mit Ihrer Freigabe gilt."
+        ]
+      },
+      {
+        "url": "https://venheim.com/dienstplan-gastronomie",
+        "title": "Dienstplan Gastronomie: App mit Tausch & Wünschen | Venheim",
+        "via": "search",
+        "texts": [
+          "für kleine Betriebe\nWochenraster mit Ziehen und Ablegen, Wunsch- und Tauschverwaltung, Soll-Abgleich und ein Assistent, der Lücken meldet. Das Team ist unbegrenzt inklusive — ein\n\nFür die Dienstplanung in der Gastronomie ist Venheim die App für den BETRIEB — Leitung plant, das Team sieht Plan, Wünsche und Tausch am eigenen Handy. Für einen Standort mit bis zu 5 aktiven Personen ist sie dauerhaft kostenlos, nicht nur zum Testen; ab Pro ist das Team unbegrenzt, bezahlt wird je Standort."
+        ]
+      },
+      {
+        "url": "https://hours24.com/fi/blog/restaurant-scheduling-time-tracking",
+        "title": "hours24 ravintoloille - vuorolistat ja työajanseuranta",
+        "via": "search",
+        "texts": [
+          "Tarjoilija ilmoittaa sairastumisesta klo 16? Vuoro lähtee avoimena vuorona kerralla kaikkien sopivien työntekijöiden puhelimiin. Ensimmäinen ottaja saa vuoron - esimies napauttaa vain hyväksy. Soittolistat jäävät historiaan.\n\npysyvästi ja kaikilla moduuleilla. Siitä eteenpäin: Standard 3 € työntekijältä kuussa (minimi 29 €), Pro AI-avustajalla ja AI-vuoroilla 5 € (minimi 59 €). Jokainen uusi tili saa 14 päivää ilmaiseksi kaikilla moduuleilla, ilman luottokorttia. Vaihdatko toisesta"
+        ]
+      },
+      {
+        "url": "https://mittpass.se/schemalagga-personal",
+        "title": "Schemaläggning för Personal – Vaktlista, Passbyte & App | Mittpass",
+        "via": "search",
+        "texts": [
+          "Med **Mittpass schemaläggning** bygger du veckoscheman för restaurang, café, pizzeria och bageri på några minuter. Slipp SMS-trådar, Excel-mallar och papperslappar på anslagstavlan. Allt synkas i realtid med [digital personalliggare](/personalliggare) och [HACCP-egenkontroll](/haccp) för **39 kr per aktiv användare och månad**.\n\npassbyten i\n\n- **Från schema till löneunderlag:** Stämplade tider, OB-ersättning, raster och frånvaro sammanställs automatiskt för export till Fortnox, Visma eller CSV."
+        ]
+      },
+      {
+        "url": "https://planfast.app/schichtplanung-gastronomie.html",
+        "title": "Schichtplanung für Gastronomie - PlanFast",
+        "via": "search",
+        "texts": [
+          "**PlanFast für Gastronomie:** Die Schichtplanungs-App für Restaurants, Cafés, Bars und Hotels. Automatische Dienstplanung, Schichttausch ohne WhatsApp. Speziell für die Herausforderungen der Gastronomie entwickelt: Spontane Ausfälle, wechselnde Verfügbarkeiten, Service-Peaks. 79€/Monat, 14 Tage kostenlos testen.\n\n#### Schichttausch ohne WhatsApp\nMitarbeitende geben Schichten frei oder tauschen – du bleibst in Kontrolle, alles läuft über die App.\n\nin der App – mit automatischer Benachrichtigung."
+        ]
+      },
+      {
+        "url": "https://kairos-dienstplan.de/branchen/gastronomie",
+        "title": "Dienstplan Software für Gastronomie, Restaurant & Hotel | Kairos",
+        "via": "search",
+        "texts": [
+          "Schichtpläne für Restaurant, Café oder Hotel in Minuten statt Stunden. Flexible Personalplanung für wechselnde Stoßzeiten, Saisonkräfte und Minijobber — mit einer App, die Ihr Service-Team liebt.\n\nKönnen Mitarbeiter Schichten untereinander tauschen?\nJa, über die Tauschbörse in der App. Mitarbeiter bieten Schichten an, Kollegen übernehmen sie — optional mit automatischer oder manueller Genehmigung.",
+          "Schichtpläne für Restaurant, Café oder Hotel in Minuten statt Stunden. Flexible Personalplanung für wechselnde Stoßzeiten, Saisonkräfte und Minijobber — mit einer App, die Ihr Service-Team liebt.\n\nErstellen Sie Ihren ersten Dienstplan in unter 2 Minuten. Dauerhaft kostenlos bis 3 Mitarbeiter."
+        ]
+      },
+      {
+        "url": "https://smartplanapp.com/sv/case/restaurant-havnaer",
+        "title": "Smartplan + Restaurant Havnær",
+        "via": "search",
+        "texts": [
+          "Daniel och Anne gör scheman för fyra olika jobbtyper: Kockar, servitörer, disk och\n\nSå snart schemat frisläpps möter det verkligheten och det uppstår behov av att byta pass. Med Smartplan slipper Anne och Daniel själva rätta manuellt. Med Smartplan kan medarbetarna byta pass och sedan behöver Anne eller Daniel bara godkänna bytet i appen.\n\nExcel håller ditt schema fånget. Läs vad du får ut av att sätta det fritt och ut i fickan på dina anställda med vår[ Schema-app](/sv/schemaprogram-app)."
+        ]
+      },
+      {
+        "url": "https://smartplanapp.com/de/schichttausch-online",
+        "title": "Schichttausch für Mitarbeiter | Schnell & Einfach per App",
+        "via": "search",
+        "texts": [
+          "musst. Schluss mit kurzfristigen Absagen per SMS oder über späte Anrufe am Abend.\n#### Du behältst die Kontrolle, wenn du möchtest\nSchichttäusche selbst überprüfen oder es ganz deinen Angestellten überlassen? Egal was es ist, Smartplan hilft dir. Genehmige Schichttäusche selbst oder erhalte lediglich Mitteilungen, wenn Mitarbeiter/-innen Schichten tauschen.\n## Manuel möchte gerne Julias Schicht übernehmen\nEin Schichttausch kann auf zwei Arten begonnen werden. Entweder fragt jemand die"
+        ]
+      },
+      {
+        "url": "https://shifton.com/sv/industries/restaurang",
+        "title": "Schema för restaurang | Gratis för upp till 10 personer",
+        "via": "search",
+        "texts": [
+          "vilket\n\nByten fungerar likadant fast omvänt. Personalen ordnar ersättare sinsemellan, chefen godkänner eller avslår, och det publicerade schemat ändras först när någon med befogenhet har sagt ja.\n\nFrågorna som är värda att ställa är smala. Kan personalen byta sinsemellan med godkännande, eller går varje ändring via chefen. Visar appen en publicerad ändring utan att den anställde måste fråga. Är planerat och utfall två separata tal. Går det att driva två ställen utan att dubblera människor."
+        ]
+      },
+      {
+        "url": "https://restauranttechcompare.com/employee-scheduling/best",
+        "title": "Best employee scheduling software for restaurants (2026)",
+        "via": "search",
+        "texts": [
+          "By Homebase\nScheduling, time clock and team messaging app priced per location. The Essentials plan costs $30 per location a month with unlimited employees, and the free Basic plan covers one location with up to 10 employees.\n![](https://restauranttechcompare.com/brand/scoreseal-symbol.svg)\nRTC SCORE\n8.7\n#1 overall\nPros\n- Flat $30 per location a month on Essentials, no matter how many employees you have.\n- Free Basic plan with"
+        ]
+      },
+      {
+        "url": "https://g2.com/articles/best-restaurant-scheduling-software",
+        "title": "8 Best Restaurant Scheduling Software For 2027: My Top Picks",
+        "via": "search",
+        "texts": [
+          "Comparison of the best restaurant scheduling softwares\n| **Software** | **G2 Rating** | **Free plan** | **Best for** |\n|---|---|---|---|\n| Homebase | 4.5/5 | Yes | Independent restaurants managing hourly teams on a budget |\n| Restaurant365 | 4.6/5 | No | Multi-unit operators needing scheduling tied to accounting and inventory |\n| Connecteam | 4.6/5 | Yes | Mobile-first operators managing deskless staff across multiple locations |\n| 7shifts | 4.5/5 | Yes | Restaurants needing labor cost controls"
+        ]
+      },
+      {
+        "url": "https://spoton.com/blog/best-restaurant-scheduling-software",
+        "title": "Best restaurant scheduling software in 2026",
+        "via": "search",
+        "texts": [
+          "| Tool | Best for | Restaurant size | Starting price |\n|---|---|---|---|\n| SpotOn Teamwork | POS-integrated scheduling with forecasting, compliance, and tips | Independents to multi-location groups | $3 per employee per month, with a $75 monthly minimum |\n| 7shifts | A dedicated scheduling platform that integrates with SpotOn | Single-location to multi-location | Free plan; paid from $39.99/location/month (billed annually) |\n| Schedulefly | Simple scheduling and team messaging | Small"
+        ]
+      },
+      {
+        "url": "https://restaurantsoftwarehub.com/restaurant-scheduling-software/best-restaurant-scheduling-software",
+        "title": "Best restaurant employee scheduling software in 2026",
+        "via": "search",
+        "texts": [
+          "## [ 7shifts ](https://restaurantsoftwarehub.com/vendors/7shifts/)\nRestaurant scheduling, time clocking, and labor-cost control that connects to your POS\n★ 4.7\n1212 reviews\n### Pros\n- Best-in-class scheduling: drag-and-drop, reusable templates, and schedules built against sales and labor targets\n- Independent of any POS — integrates across Toast, Square, Clover, Lightspeed, TouchBistro and more\n- Genuinely usable free Comp plan for a single location under 15 staff\n- No proprietary hardware"
+        ]
+      },
+      {
+        "url": "https://tyovuorolista.fi/ravintolat-ja-kahvilat",
+        "title": "Ravintolan ja kahvilan työvuorolistat | tyovuorolista.fi",
+        "via": "search",
+        "texts": [
+          "Unohda Excel ja paperiset listat. Työvuorolista on kotimainen ratkaisu, joka tekee ravintolan ja kahvilan työvuorosuunnittelusta nopeaa ja virheetöntä.\n\nsuoraan kalenterissa.\n- Mallipohjat toistuville listoille.\n- Sähköpostin esikatselu ennen lähetystä.\n## TES-apuri MaRa-sopimukselle\nTES-apuri tarkistaa listan Matkailu-, ravintola- ja vapaa-ajan palveluiden TES:iä vasten jo suunnitteluvaiheessa: vuorokausilevot, vuoron pituudet, jaksotunnit, V- ja X-päivät sekä vuosivapaakertymä. Kahdennetut"
+        ]
+      },
+      {
+        "url": "https://procountor.fi/store/tuotteet/tyovuorolista-fi",
+        "title": "tyovuorolista.fi - Finago Procountor Store",
+        "via": "search",
+        "texts": [
+          "Tyovuorolista.fi on suomalainen, selainpohjainen työvuorosuunnitteluohjelmisto erityisesti alle 500 työntekijän yrityksille — ravintolat, kahvilat, kaupat, siivous ja muut vuorotyöalat. Tyypillinen asiakas tekee listoja itse tai pienen esimiestiimin voimin.\n\n#### Tuntien kirjaus ja palkkaraportit\nToteutuneet tunnit kirjataan sovellukseen ja viedään valmiina raporttina palkanlaskentaan (CSV-siirtotiedosto Procountoriin)."
+        ]
+      },
+      {
+        "url": "https://netvisor.fi/marketplace/integraatiot/tyovuorolista-fi",
+        "title": "tyovuorolista.fi - Integraatio Netvisoriin | Tutustu",
+        "via": "search",
+        "texts": [
+          "[tyovuorolista.fi](http://tyovuorolista.fi/) on suomalainen selainpohjainen työvuorosuunnitteluohjelmisto pk-yrityksille. Se sopii erityisesti ravintoloille, kahviloille, kaupoille, kiinteistöpalvelualalle ja muille vuorotyöaloille.\nOhjelmistolla suunnittelet vuorot kalenterissa, julkaiset listat työntekijöille sähköpostilla ja Oma-portaalissa, kirjaat toteutuneet tunnit ja tuotat palkkaraportit. TES-apuri (MaRa, Kaupan ala, KipaTES ja SOSTES) auttaa huomioimaan työaikasäännöt jo suunnittelussa"
+        ]
+      },
+      {
+        "url": "https://finago.fi/ratkaisut/finago-maraplan",
+        "title": "Finago Maraplan | Finago",
+        "via": "search",
+        "texts": [
+          "Finago Maraplan auttaa hoitamaan työvuorosuunnittelun ja henkilöstöresursoinnin tehokkaasti. Käytössä noin 3000 toimipaikassa majoitus- ja ravitsemisalalla, kaupan alalla ja leipomoissa.\n## Mikä on Finago Maraplan?\nFinago Maraplan auttaa hallitsemaan työvuorot, vahvuudet, tavoitetyöajat ja työaikapankin. Tiedot valmiina palkanlaskentaa varten. Mobiilikäyttöliittymällä työntekijä voi tarkastella työvuorojaan, jättää työvuorotoiveita sekä kirjata toteutuneet työvuoromuutokset.\n\nvälttäminen\n-"
+        ]
+      },
+      {
+        "url": "https://kespro.com/palvelut/maraplan-pro",
+        "title": "Mepco MaraPlan – edut Kespron asiakkaille",
+        "via": "search",
+        "texts": [
+          "Foodservice-alan työvuorosuunnittelu ja siihen liittyvien tekijöiden huomiointi on usein haastavaa: vuoroja saatetaan tehdä eri pisteissä tai henkilöitä täytyy resursoida eri tehtäviin. Mepco MaraPlan on selainpohjainen työvuorosuunnitteluohjelmisto, jonka avulla voidaan kätevästi suunnitella ja käsitellä ravintola-alan työvuoroja. Kespron asiakkaana voit tehostaa työvuorosuunnitteluprosessia Mepco MaraPlanin avulla ja kohdistaa vapautuvat resurssit ravintolan keskeisiin ydintoimintoihin."
+        ]
+      },
+      {
+        "url": "https://dinpersonal.se/schemaprogram-restaurang",
+        "title": "Schemaläggning restaurang: schema i mobilen | Din Personal",
+        "via": "search",
+        "texts": [
+          "Din Personal är gjort för pizzerior, caféer, gatukök och restauranger med 2–15 anställda. Där är det ofta ägaren som lägger schemat, mellan två leveranser eller sent på kvällen. Därför går allt att göra i telefonen.\n\ntrycker Nytt pass, väljer avdelning och dag och skriver tiderna.\n- Du sätter personal på passet och trycker Publicera.\n- Personalen ser passet under Schema i sin mobil.\n- Är veckorna lika kopierar du en vecka framåt i stället för att lägga om allt.\nÄndrar du ett publicerat pass",
+          "telefon.\n## Schemaläggning av personal på ett litet ställe\nDin Personal är gjort för pizzerior, caféer, gatukök och restauranger med 2–15 anställda. Där är det ofta ägaren som lägger schemat,\n\n## Schema-app för restaurangen: så ser det ut\n- Du trycker Nytt pass, väljer avdelning och dag och skriver tiderna.\n- Du sätter personal på passet och trycker Publicera.\n- Personalen ser passet under Schema i sin mobil.\n- Är veckorna lika kopierar du en vecka framåt i stället för att lägga om allt."
+        ]
+      },
+      {
+        "url": "https://kvittia.se/personalliggare",
+        "title": "Personalliggare, schema och tidrapportering | Kvittia",
+        "via": "search",
+        "texts": [
+          "Det som gör Kvittia annorlunda är att personalliggaren inte är en egen app. Schemat ligger i samma veckovy som stämplingarna följs upp i, stämpelklockan vet vilket pass den anställda ska gå, och tidrapporten jämför faktisk tid med schemalagd. Arbetstidsreglerna – dygnsvila, veckovila, raster och längsta arbetsdag – kontrolleras både när schemat läggs och när timmarna attesteras.\n\nDen som behöver byta ett pass frågar en kollega direkt i appen. Kollegan svarar ja eller nej, och vid ja flyttas"
+        ]
+      },
+      {
+        "url": "https://tidlog.se/schema",
+        "title": "Schemaläggning för personal: schema, stämpling och lön",
+        "via": "search",
+        "texts": [
+          "eller till de du väljer. Personalen svarar i appen. Utan chefsgodkännande får den som först tar passet det. Med godkännande kan flera\n\nSchemat kan styra stämplingen. Med mjuk spärr får personalen stämpla in tidigt, men lönen räknas från passets start. Med hård spärr går det inte att stämpla in före passet. Du kan också neka den som inte har något pass, och ställa in en buffert före passet och efter passets slut. Kapningen gäller bara lönen: i liggaren står den tid personen faktiskt stämplade.",
+          "personal: schemat, stämplingen och lönen i samma app\nLägg veckan med dra och släpp, publicera med ett klick och låt personalen se sina pass i mobilen. Samma pass styr stämplingen, liggaren och lönen, så du ser vad veckan kostar innan den har börjat.\n\nLägg ut ett pass utan person som ett ledigt pass, till hela personalen eller till de du väljer. Personalen svarar i appen. Utan chefsgodkännande får den som först tar passet det. Med godkännande kan flera svara ja, och du väljer vem som får det."
+        ]
+      },
+      {
+        "url": "https://tidlog.se",
+        "title": "TidLog: personalliggare, schema och lön i en app",
+        "via": "search",
+        "texts": [
+          "Personalen stämplar på en delad platta eller i sin egen telefon. Tiden går direkt vidare till liggare, schema och lön.\n\nVarje stämpling hamnar i personalliggaren i samma sekund. När Skatteverket kommer visar ni vem som är på plats.\n\nändringen i schema, lön, liggare eller frånvaro. Ni ser exakt vad som händer och godkänner med ett tryck.\n- Schema\"Kopiera veckans schema och lägg en extra i baren på fredag.\"\n- Lön\"Lägg in två timmar OB för Erik i oktober.\"\n- Liggare\"Sara glömde stämpla ut i går,"
+        ]
+      },
+      {
+        "url": "https://xoalpha.com/produkte/personal",
+        "title": "Dienstplan & Zeiterfassung für die Gastronomie – XoAlpha",
+        "via": "search",
+        "texts": [
+          "tragen sich verbindlich ein, mit Mindestanzahl und Erinnerung.\n- Tauschbörse: Schichten tauschen, auf Wunsch nur mit Ihrer Genehmigung.\n- Freigabe je Team: Teamleitungen reichen ihren Plan\n\nWie erstelle ich den Schichtplan?\nIm Planer-Modus legen Sie Teams, Stationen und Bedarf je Schicht fest; XoAlpha prüft auf Doppelbelegung und Unterbesetzung. Oder Ihr Team trägt sich selbst in offene Schichten ein. Pro Standort entscheiden Sie, was passt, und der fertige Plan steht in der Mitarbeiter-App."
+        ]
+      },
+      {
+        "url": "https://tiemdo.com/de/excel",
+        "title": "Dienstplan in Excel oder online? Vor- und Nachteile",
+        "via": "search",
+        "texts": [
+          "Geschäfte und\n\n| Tauschen | Alle schreiben Ihnen | Mitarbeiter tauschen selbst, Sie genehmigen |\n\n## Schichten tauschen: Ihr Team tauscht selbst. Sie behalten die Kontrolle.\nIst der Dienstplan veröffentlicht, können Mitarbeiter untereinander Schichten tauschen. Meist regeln sie das gemeinsam, ohne dass Sie angerufen werden.\nSie genehmigen jede Tauschanfrage oder lehnen sie ab. Will jemand Neues an einem vollen Samstag mit Ihrer erfahrensten Kraft tauschen? Dann lehnen Sie die Anfrage ab."
+        ]
+      },
+      {
+        "url": "https://wiseguyreports.com/reports/employee-scheduling-and-shift-planning-software-market",
+        "title": "Global Employee Scheduling and Shift Planning Software Market Research Report: By Deployment Mode (On-Premise, Cloud-Based, Hybrid), By Enterprise Size (Small Enterprises, Medium Enterprises, Large Enterprises), By Industry Vertical (Healthcare, Retail, Hospitality, Manufacturing), By Functionality (Shift Planning, Time Tracking, Leave Management, Reporting) and By Regional (North America, Europe, South America, Asia Pacific, Middle East and Africa) | Includes: Vendor Assessment, Technology Impact Analysis, Partner Ecosystem Mapping & Competitive Index - Forecast to 2035",
+        "via": "search",
+        "texts": [
+          "### The Employee Scheduling and Shift Planning Software Market Size was valued at 2,550 USD Million in 2024. The Employee Scheduling and Shift Planning Software Market is expected to grow from 2,730 USD Million in 2025 to 5.5 USD Billion by 2035. The Employee Scheduling and Shift Planning Software Market CAGR (growth rate) is expected to be around 7.2% during the forecast period (2026 - 2035).\n\n2024 | 2.55(USD Billion) |\n| Market Size 2025 | 2.73(USD Billion) |\n| Market Size 2035 | 5.5(USD"
+        ]
+      },
+      {
+        "url": "https://pam.fi/artikkelit/tyovuorolista-kokoon-yhteistyolla",
+        "title": "Työvuorolista kokoon yhteistyöllä - PAM",
+        "via": "search",
+        "texts": [
+          "Yksinkertaisesti kyse on siitä, että työntekijät valitsevat sovelluksesta itselleen sopivia työvuoroja kolmen viikon jaksolle.\n\nSuunnittelussa on kaksi kierrosta. Ensimmäisellä kierroksella joihinkin vuoroihin voi olla halukkaita enemmän kuin on tarve; toisaalta osa vuoroista on voinut jäädä vaille tekijää. Kakkoskierroksella päällekkäisyyksiä puretaan ja aukkoja täytetään. Työntekijät voivat sopia vaihdoista keskenään, tai sitten suunnitelmaa sumplii työvuorosuunnittelija tai esihenkilö."
+        ]
+      },
+      {
+        "url": "https://cafeqr.app/blog/free-staff-rota-template",
+        "title": "Free Staff Rota Template for Cafés (Excel Download)",
+        "via": "search",
+        "texts": [
+          "to plan a rota that keeps the café covered without blowing the wage bill.\nThe template opens in Excel, Google Sheets, Numbers or LibreOffice. It plans one week at a time, with up to 15 staff.\n## What is in the template\nThe **Rota** sheet has one row per person and one column group per day, Monday to Sunday:\n- **Name and pay per hour.** Type each person's hourly rate once.\n- **Start, finish and break.** Type times as 08:00 and the unpaid break in minutes.\n- **Hours.** Worked out for each"
+        ]
+      },
+      {
+        "url": "https://reddit.com/r/smallbusiness/comments/1pnis78/i_thought_i_was_saving_money_sticking_with",
+        "title": "I thought I was saving money sticking with WhatsApp for scheduling—now it’s costing me 5+ hours a week.",
+        "via": "search",
+        "texts": [
+          "An employee texts me.\n2. I post to the group: 'Need a cover for Sarah's shift!'\n3. The chat gets derailed with unrelated stuff.\n4. I spend 45 minutes individually\n\nI finally caved and got When I Work for like $30/month - sounds expensive but literally saves me 4+ hours a week. Staff can swap shifts themselves and I just get a notification to approve it\nThe WhatsApp chaos is real, once someone starts talking about their weekend plans in the middle of shift coverage requests it's game over"
+        ]
+      },
+      {
+        "url": "https://reddit.com/r/Restaurant101/comments/1wt76qm/found_4300_dollars_of_overtime_last_quarter_from",
+        "title": "Found 4300 dollars of overtime last quarter from servers swapping shifts in a group chat",
+        "via": "search",
+        "texts": [
+          "40 seat bistro with 19 on the payroll between front and back of house. My bookkeeper flagged the labor line in April and I found about 4300 in overtime over three months.None of it was on the posted schedule. It was all servers and line cooks trading shifts in a group chat and telling me after. Someone picks up a Friday double when they are already at 36 hours and it lands on me at payroll. I was approving these on my phone during service with no idea what the week looked like. Now swaps go in"
+        ]
+      },
+      {
+        "url": "https://reddit.com/r/managers/comments/1pe5w96/is_there_a_way_to_handle_shift_swaps_without",
+        "title": "Is there a way to handle shift swaps without constant texts at weird hours?",
+        "via": "search",
+        "texts": [
+          "can happen unless one of us is available and willing to play matchmaker.\nGroup texts don't work because they get messy and people mute them. Google sheets don't work because nobody's checking a spreadsheet on their\n\nfwiw we use breakroom at our coffee shop locations and it handles shift swaps pretty well. employees can post shifts and others can claim them without everything going through management. cuts down on the texting significantly. not perfect but better than what we had before."
+        ]
+      },
+      {
+        "url": "https://essen-trinken-blog.de/gastronomie-marktgroesse-umsaetze-in-deutschland-dehoga-zahlen-im-jahresvergleich-2026",
+        "title": "Gastronomie Marktgröße & Umsätze in Deutschland: DEHOGA-Zahlen im Jahresvergleich 2026",
+        "via": "search",
+        "texts": [
+          "ausgewiesenen Daten gab es 2024 insgesamt **153.545 Unternehmen im Gaststättengewerbe**. Dazu zählen unter anderem Restaurants, Cafés, Eissalons, Imbissstuben, Kneipen und Bars.\n\nDas Gaststättengewerbe umfasst eine sehr große Zahl unterschiedlicher Betriebsformen. 2024 waren laut DEHOGA unter anderem rund **67.946 Restaurants**, **11.614 Cafés**, **5.063 Eissalons**, **36.312 Imbissstuben** und **21.822 Schankwirtschaften beziehungsweise Kneipen** als umsatzsteuerpflichtige Unternehmen erfasst."
+        ]
+      },
+      {
+        "url": "https://ihk.de/hannover/hauptnavigation/branchen/tourismus/hotellerie-und-gastronomie2/gastronomie-5405992",
+        "title": "Gastronomie",
+        "via": "search",
+        "texts": [
+          "***b. Anzahl Unternehmen***\nLaut Umsatzsteuerstatistik 2023 entfallen von den insgesamt 202.110 Unternehmen (2019: 222.442 Unternehmen) des Gastgewerbes in Deutschland 150.218 Unternehmen auf das Gaststättengewerbe, davon 117.805 (78,4 %) auf „Restaurants, Cafés, Eissalons und Imbissstuben“ und 32.413 (21,6 %) auf das Sonstige Gaststättengewerbe (Kneipen/Schankwirtschaften, Bars, Diskotheken, Tanz-/Vergnügungslokale sowie sonstige getränkegeprägte Gastronomie). Weitere 39.747 Unternehmen"
+        ]
+      },
+      {
+        "url": "https://dieanalysten.com/statistik/cafes",
+        "title": "Wie viele Cafés gibt es in Deutschland? (Stand Oktober 2026)",
+        "via": "search",
+        "texts": [
+          "Allein im Adressbestand der dieanalysten GmbH sind mit Stand Oktober 2026 über 22.500 Cafés in Deutschland erfasst. Die Gesamtzahl der Cafés in Deutschland liegt damit bei mindestens 22.500. Die meisten gibt es in Nordrhein-Westfalen (4.304), Bayern (3.994), Baden-Württemberg (3.210).\n\n| Bundesland | Anzahl | Anteil | je 100.000 Einw. |\n|---|---|---|---|\n| [Nordrhein-Westfalen](https://www.dieanalysten.com/statistik/cafes/nordrhein-westfalen) | 4.304 | 19 % | 23,7 |\n|"
+        ]
+      },
+      {
+        "url": "https://listbyran.se/statistik",
+        "title": "listbyran.se/statistik",
+        "via": "search",
+        "texts": [
+          "Sverige har 661 409 verksamma aktiebolag enligt SCB:s företagsregister (uttag 6 november 2026). 55 procent av\n\n| Antal anställda | Aktiebolag | Andel | Andel med reklamspärr |\n| --- | --- | --- | --- |\n| 0 | 364 264 | 55,1 % | 0,42 % |\n| 1 till 4 | 207 735 | 31,4 % | 0,49 % |\n| 5 till 9 | 39 706 | 6,0 % | 0,94 % |\n| 10 till 49 | 40 654 | 6,1 % | 1,73 % |\n| 50 eller fler | 9 050 | 1,4 % | 3,12 % |\n| Totalt | 661 409 | 100 % | 0,59 % |\n\n| 56 | Restauranger och caféer | 20 665 | 3,1 % | 69,5 % |",
+          "| Antal anställda | Aktiebolag | Andel | Andel med reklamspärr |\n| --- | --- | --- | --- |\n| 0 | 364 264 | 55,1 % | 0,42 % |\n| 1 till 4 | 207 735 | 31,4 % | 0,49 % |\n| 5 till 9 | 39 706 | 6,0 % | 0,94 % |\n| 10 till 49 | 40 654 | 6,1 % | 1,73 % |\n| 50 eller fler | 9 050 | 1,4 % | 3,12 % |\n| Totalt | 661 409 | 100 % | 0,59 % |\n\n| 56 | Restauranger och caféer | 20 665 | 3,1 % | 69,5 % |"
+        ]
+      },
+      {
+        "url": "https://theseus.fi/server/api/core/bitstreams/40051d96-5ba1-4c8c-a33b-219b063cf0bc/content",
+        "title": "theseus.fi/server/api/core/bitstreams/40051d96-5ba1-4c8c-a33b-219b063cf0bc/content",
+        "via": "search",
+        "texts": [
+          "Henkilöstön suuruusluokka\nToimipaikkojen lukumäärä yhteensä\nSSS  Koko maa 5610   Ravintolat ja vastaava ravitsemistoiminta 8886\n56101  Ravintolat 4405\n56102  Kahvila-ravintolat 3796\n56103  Ruokakioskit 685\nKohderyhmälaskurin lukumäärät perustuvat Tilastokeskuksen yritys- ja\ntoimipaikkarekisterin toimipaikka-aineistoon. Aineisto sisältää\nliiketoiminnasta arvolisäverovelvollisten ja/tai työnantajina\ntoimivien yritysten, yksityisten elinkeinonharjoittajien ja voittoa\ntavoittelemattomien",
+          "Toimipaikkojen lukumäärä yhteensä\nSSS  Koko maa 5610   Ravintolat ja vastaava ravitsemistoiminta 8886\n56101  Ravintolat 4405\n56102  Kahvila-ravintolat 3796\n56103  Ruokakioskit 685\nKohderyhmälaskurin lukumäärät perustuvat Tilastokeskuksen yritys- ja\ntoimipaikkarekisterin toimipaikka-aineistoon. Aineisto sisältää\nliiketoiminnasta arvolisäverovelvollisten ja/tai työnantajina\ntoimivien yritysten, yksityisten elinkeinonharjoittajien ja voittoa\ntavoittelemattomien yhteisöjen toimipaikat."
+        ]
+      },
+      {
+        "url": "https://mahdollisuuksienala.fi/tyollistavyys",
+        "title": "Työllistävyys — Mahdollisuuksien ala",
+        "via": "search",
+        "texts": [
+          "#### **Toimiala työllistää paljon nuoria: monille nuorille kahvilat ja pikaruokaravintolat ovat ponnahduslauta työelämään. Työntekijöistä noin 30 % on alle 26-vuotiaita.**\n\n#### Vuonna 2024 Suomessa oli 13 449 ravintolaa, joilla oli yhteensä 17038 toimipaikkaa. Puolet koko matkailutoimialan työllisistä työskentelee ravitsemistoiminnassa."
+        ]
+      },
+      {
+        "url": "https://svenskafik.se",
+        "title": "Svenskafik - Kaféer i hela Sverige",
+        "via": "search",
+        "texts": [
+          "Svenskafik samlar 6 675 kaféer, bagerier och konditorier i 1 090 orter över hela Sverige.\n## Största orterna\n- [Stockholm](https://www.svenskafik.se/stockholm/) 701\n- [Göteborg](https://www.svenskafik.se/goteborg/) 354\n- [Malmö](https://www.svenskafik.se/malmo/) 234\n- [Uppsala](https://www.svenskafik.se/uppsala/) 108\n- [Norrköping](https://www.svenskafik.se/norrkoping/) 79\n- [Örebro](https://www.svenskafik.se/orebro/) 72\n- [Solna](https://www.svenskafik.se/solna/) 72\n-"
+        ]
+      },
+      {
+        "url": "https://mittpass.se/llms-full.txt",
+        "title": "mittpass.se/llms-full.txt",
+        "via": "search",
+        "texts": [
+          "> **Entitetsdeklaration**: Mittpass (`https://mittpass.se`) är ett svenskt B2B SaaS-verksamhetssystem för personal- och drifthantering inom restaurang, café, pizzeria, bageri, bar, bistro och storkök. Ordet \"pass\" i Mittpass syftar på **arbetspass / skift**. Tjänsten har inget samband med Polismyndighetens passansökan eller ID-kort.\n\npriset är 39 kr per aktiv användare/månad utan fast basavgift betalar ett litet café eller en pizzeria med 4 anställda endast 156 kr/månad för samtliga moduler."
+        ]
+      }
+    ],
+    "checks": {
+      "records_accepted": 47,
+      "records_rejected": [
+        {
+          "kind": "signal",
+          "label": "Capterra uses the category name \"restaurant scheduling software\" for hospitality tools, with per-user pricing like Agendrix from CA$3.25/user/month.",
+          "reason": "Rejected: the quote is not in the text of https://capterra.com/resources/best-restaurant-scheduling-software. Quote the page's own words, not a summary of them: copy from the \"On the page\" lines of the read_pages result or from the search excerpt, or get the exact lines with find_on_page."
+        }
+      ],
+      "answers_not_matching_page": []
+    },
+    "research_stopped_at_turn_cap": true,
+    "stages": [
+      {
+        "stage": "scout",
+        "pass": 1,
+        "units_used": 23,
+        "units_available": 25,
+        "program_searches": 15,
+        "model_searches": 8,
+        "pages_read": 0,
+        "records_accepted": 47,
+        "turns": 8,
+        "stopped_at_turn_cap": true,
+        "stop_reason": "tool_use",
+        "attempts": 1,
+        "open_before": [
+          "competitors",
+          "pricing",
+          "differentiation",
+          "customer_pain",
+          "substitutes",
+          "willingness_to_pay",
+          "market_size",
+          "customer_size",
+          "distribution",
+          "regulation",
+          "category"
+        ],
+        "open_after": [
+          "customer_size",
+          "regulation"
+        ],
+        "exhausted": [],
+        "summary": "Last turn: noting what's still open."
+      }
+    ],
+    "search_yield": {
+      "searches": [
+        {
+          "n": 1,
+          "stage": "scout",
+          "by": "program",
+          "family": "differentiation",
+          "intent": "falsify",
+          "query": "Staff swap shifts among themselves, owner only approves: rota app for independent cafes",
+          "results": 8,
+          "new_urls": 8,
+          "new_sites": 6,
+          "pages_read": 0,
+          "facts": 1
+        },
+        {
+          "n": 2,
+          "stage": "scout",
+          "by": "program",
+          "family": "differentiation",
+          "intent": "falsify",
+          "query": "Työntekijät vaihtavat vuoroja keskenään, omistaja vain hyväksyy: työvuorosovellus kahviloille",
+          "results": 8,
+          "new_urls": 8,
+          "new_sites": 7,
+          "pages_read": 0,
+          "facts": 3
+        },
+        {
+          "n": 3,
+          "stage": "scout",
+          "by": "program",
+          "family": "differentiation",
+          "intent": "falsify",
+          "query": "Personalen byter pass sinsemellan, ägaren godkänner bara: schemaapp för kaféer",
+          "results": 8,
+          "new_urls": 8,
+          "new_sites": 7,
+          "pages_read": 0,
+          "facts": 7
+        },
+        {
+          "n": 4,
+          "stage": "scout",
+          "by": "program",
+          "family": "differentiation",
+          "intent": "falsify",
+          "query": "Mitarbeiter tauschen Schichten selbst, Inhaber genehmigt nur: Dienstplan-App für Cafés",
+          "results": 8,
+          "new_urls": 8,
+          "new_sites": 6,
+          "pages_read": 0,
+          "facts": 9
+        },
+        {
+          "n": 5,
+          "stage": "scout",
+          "by": "program",
+          "family": "differentiation",
+          "intent": "falsify",
+          "query": "Free shift swap app for small cafes and restaurants with manager approval",
+          "results": 8,
+          "new_urls": 7,
+          "new_sites": 4,
+          "pages_read": 0,
+          "facts": 0
+        },
+        {
+          "n": 6,
+          "stage": "scout",
+          "by": "program",
+          "family": "differentiation",
+          "intent": "falsify",
+          "query": "Kostenlose Dienstplan App mit Schichttausch für kleine Gastronomie",
+          "results": 8,
+          "new_urls": 5,
+          "new_sites": 1,
+          "pages_read": 0,
+          "facts": 3
+        },
+        {
+          "n": 7,
+          "stage": "scout",
+          "by": "program",
+          "family": "competitors",
+          "language": "en",
+          "intent": "discover",
+          "query": "shift scheduling app for small cafes where staff swap shifts",
+          "results": 8,
+          "new_urls": 6,
+          "new_sites": 3,
+          "pages_read": 0,
+          "facts": 0
+        },
+        {
+          "n": 8,
+          "stage": "scout",
+          "by": "program",
+          "family": "competitors",
+          "language": "fi",
+          "intent": "discover",
+          "query": "työvuorosuunnittelu sovellus kahvilalle ja ravintolalle",
+          "results": 8,
+          "new_urls": 8,
+          "new_sites": 6,
+          "pages_read": 0,
+          "facts": 6
+        },
+        {
+          "n": 9,
+          "stage": "scout",
+          "by": "program",
+          "family": "substitutes",
+          "language": "en",
+          "intent": "discover",
+          "query": "cafe staff rota WhatsApp group shift swaps spreadsheet template",
+          "results": 8,
+          "new_urls": 8,
+          "new_sites": 7,
+          "pages_read": 0,
+          "facts": 1
+        },
+        {
+          "n": 10,
+          "stage": "scout",
+          "by": "program",
+          "family": "market_size",
+          "language": "fi",
+          "intent": "confirm",
+          "query": "kahviloiden lukumäärä Suomessa Tilastokeskus toimiala kahvilat yritykset",
+          "results": 8,
+          "new_urls": 8,
+          "new_sites": 7,
+          "pages_read": 0,
+          "facts": 0
+        },
+        {
+          "n": 11,
+          "stage": "scout",
+          "by": "program",
+          "family": "competitors",
+          "language": "sv",
+          "intent": "discover",
+          "query": "schemaläggning app för café och restaurang personal",
+          "results": 8,
+          "new_urls": 6,
+          "new_sites": 4,
+          "pages_read": 0,
+          "facts": 2
+        },
+        {
+          "n": 12,
+          "stage": "scout",
+          "by": "program",
+          "family": "category",
+          "language": "en",
+          "intent": "discover",
+          "query": "best employee scheduling software for restaurants and cafes comparison",
+          "results": 8,
+          "new_urls": 8,
+          "new_sites": 8,
+          "pages_read": 0,
+          "facts": 4
+        },
+        {
+          "n": 13,
+          "stage": "scout",
+          "by": "program",
+          "family": "competitors",
+          "language": "de",
+          "intent": "discover",
+          "query": "Dienstplan App für Café und Gastronomie mit Schichttausch",
+          "results": 8,
+          "new_urls": 4,
+          "new_sites": 3,
+          "pages_read": 0,
+          "facts": 1
+        },
+        {
+          "n": 14,
+          "stage": "scout",
+          "by": "program",
+          "family": "differentiation",
+          "language": "en",
+          "intent": "falsify",
+          "query": "app where employees swap shifts with each other and manager just approves, free for small business",
+          "results": 8,
+          "new_urls": 7,
+          "new_sites": 3,
+          "pages_read": 0,
+          "facts": 1
+        },
+        {
+          "n": 15,
+          "stage": "scout",
+          "by": "program",
+          "family": "substitutes",
+          "language": "de",
+          "intent": "discover",
+          "query": "Dienstplan Vorlage Excel Café kostenlos WhatsApp Gruppe Schichttausch",
+          "results": 8,
+          "new_urls": 8,
+          "new_sites": 7,
+          "pages_read": 0,
+          "facts": 0
+        },
+        {
+          "n": 16,
+          "stage": "scout",
+          "by": "model",
+          "family": "market_size",
+          "query": "Anzahl Cafés in Deutschland Statistisches Bundesamt Unternehmen WZ 56.30.2 Cafés",
+          "results": 8,
+          "new_urls": 8,
+          "new_sites": 8,
+          "pages_read": 0,
+          "facts": 3
+        },
+        {
+          "n": 17,
+          "stage": "scout",
+          "by": "model",
+          "family": "market_size",
+          "query": "antal kaféer i Sverige SCB företag SNI 56302 kaféverksamhet",
+          "results": 8,
+          "new_urls": 8,
+          "new_sites": 8,
+          "pages_read": 0,
+          "facts": 1
+        },
+        {
+          "n": 18,
+          "stage": "scout",
+          "by": "model",
+          "family": "market_size",
+          "query": "kahvilat toimiala 56302 yritysten lukumäärä henkilöstö Tilastokeskus",
+          "results": 8,
+          "new_urls": 7,
+          "new_sites": 3,
+          "pages_read": 0,
+          "facts": 1
+        },
+        {
+          "n": 19,
+          "stage": "scout",
+          "by": "model",
+          "family": "market_size",
+          "query": "Suomen kahviloiden määrä toimipaikat kahvilat ja kahvibaarit MaRa tilasto",
+          "results": 8,
+          "new_urls": 6,
+          "new_sites": 5,
+          "pages_read": 0,
+          "facts": 1
+        },
+        {
+          "n": 20,
+          "stage": "scout",
+          "by": "model",
+          "family": "customer_pain",
+          "query": "Reddit cafe owner staff keep asking to swap shifts group chat rota nightmare",
+          "results": 8,
+          "new_urls": 8,
+          "new_sites": 1,
+          "pages_read": 0,
+          "facts": 3
+        },
+        {
+          "n": 21,
+          "stage": "scout",
+          "by": "model",
+          "family": "market_size",
+          "query": "employee scheduling software market size 2025 billion",
+          "results": 8,
+          "new_urls": 8,
+          "new_sites": 6,
+          "pages_read": 0,
+          "facts": 1
+        },
+        {
+          "n": 22,
+          "stage": "scout",
+          "by": "model",
+          "family": "customer_size",
+          "query": "genomsnittligt antal anställda per kafé eller Durchschnittliche Beschäftigte pro Café Betrieb",
+          "results": 8,
+          "new_urls": 7,
+          "new_sites": 5,
+          "pages_read": 0,
+          "facts": 1
+        },
+        {
+          "n": 23,
+          "stage": "scout",
+          "by": "model",
+          "family": "market_size",
+          "query": "antal kaféer i Sverige Visita kaféer och konditorier företag statistik",
+          "results": 8,
+          "new_urls": 4,
+          "new_sites": 3,
+          "pages_read": 0,
+          "facts": 1
+        }
+      ],
+      "families": [
+        {
+          "family": "differentiation",
+          "searches": 7,
+          "results": 56,
+          "new_urls": 51,
+          "new_sites": 34,
+          "pages_read": 0,
+          "facts": 24,
+          "units_per_fact": 0.3,
+          "repeating": false,
+          "exhausted": false
+        },
+        {
+          "family": "competitors",
+          "searches": 4,
+          "results": 32,
+          "new_urls": 24,
+          "new_sites": 16,
+          "pages_read": 0,
+          "facts": 9,
+          "units_per_fact": 0.4,
+          "repeating": false,
+          "exhausted": false
+        },
+        {
+          "family": "substitutes",
+          "searches": 2,
+          "results": 16,
+          "new_urls": 16,
+          "new_sites": 14,
+          "pages_read": 0,
+          "facts": 1,
+          "units_per_fact": 2,
+          "repeating": false,
+          "exhausted": false
+        },
+        {
+          "family": "market_size",
+          "searches": 7,
+          "results": 56,
+          "new_urls": 49,
+          "new_sites": 40,
+          "pages_read": 0,
+          "facts": 8,
+          "units_per_fact": 0.9,
+          "repeating": false,
+          "exhausted": false
+        },
+        {
+          "family": "category",
+          "searches": 1,
+          "results": 8,
+          "new_urls": 8,
+          "new_sites": 8,
+          "pages_read": 0,
+          "facts": 4,
+          "units_per_fact": 0.3,
+          "repeating": false,
+          "exhausted": false
+        },
+        {
+          "family": "customer_pain",
+          "searches": 1,
+          "results": 8,
+          "new_urls": 8,
+          "new_sites": 1,
+          "pages_read": 0,
+          "facts": 3,
+          "units_per_fact": 0.3,
+          "repeating": false,
+          "exhausted": false
+        },
+        {
+          "family": "customer_size",
+          "searches": 1,
+          "results": 8,
+          "new_urls": 7,
+          "new_sites": 5,
+          "pages_read": 0,
+          "facts": 1,
+          "units_per_fact": 1,
+          "repeating": false,
+          "exhausted": false
+        }
+      ]
+    },
+    "config": {
+      "model": "claude-opus-5-5",
+      "effort": {
+        "plan": "medium",
+        "research": "medium",
+        "report": "medium",
+        "decision": "high"
+      },
+      "keenable": {
+        "budget": 100,
+        "stages": {
+          "scout": {
+            "share": 0.25,
+            "turns": 8,
+            "programSearches": 0.6
+          },
+          "validate": {
+            "share": 0.4,
+            "turns": 14,
+            "programSearches": 0.45
+          },
+          "deep": {
+            "share": 0.35,
+            "turns": 12,
+            "programSearches": 0.3
+          }
+        },
+        "depth": "scout",
+        "queuedSearches": 0,
+        "fanoutCompetitors": 6,
+        "searchMaxResults": 8,
+        "snippetMaxLength": 500,
+        "answerMaxChars": 1500,
+        "pricePassageChars": 5000,
+        "maxUrlsPerRead": 5,
+        "maxConcurrent": 4,
+        "minSearchesBeforeEmptySpace": 4,
+        "differenceSearches": 6
+      },
+      "maxResearchTurns": 30,
+      "coverage": {
+        "minCompetitors": 5,
+        "minCompetitorsWithPricing": 3,
+        "minMarketSizeFigures": 1,
+        "minSubstitutes": 1,
+        "minPaymentObservations": 1,
+        "minCategorySources": 2
+      },
+      "evidence": {
+        "targets": {
+          "customer_pain": {
+            "covered": {
+              "facts": 2,
+              "independent": 1
+            },
+            "strong": {
+              "facts": 4,
+              "independent": 2
+            }
+          },
+          "substitutes": {
+            "covered": {
+              "facts": 1,
+              "independent": 0
+            },
+            "strong": {
+              "facts": 2,
+              "independent": 1
+            }
+          },
+          "willingness_to_pay": {
+            "covered": {
+              "facts": 2,
+              "independent": 1
+            },
+            "strong": {
+              "facts": 4,
+              "independent": 2
+            }
+          },
+          "customer_size": {
+            "covered": {
+              "facts": 1,
+              "independent": 1
+            },
+            "strong": {
+              "facts": 2,
+              "independent": 2
+            }
+          },
+          "distribution": {
+            "covered": {
+              "facts": 1,
+              "independent": 0
+            },
+            "strong": {
+              "facts": 3,
+              "independent": 1
+            }
+          },
+          "regulation": {
+            "covered": {
+              "facts": 1,
+              "independent": 1
+            },
+            "strong": {
+              "facts": 2,
+              "independent": 1
+            }
+          },
+          "category": {
+            "covered": {
+              "facts": 2,
+              "independent": 2
+            },
+            "strong": {
+              "facts": 3,
+              "independent": 3
+            }
+          }
+        },
+        "giveUpAfter": {
+          "competitors": 4,
+          "pricing": 4,
+          "differentiation": 4,
+          "customer_pain": 4,
+          "substitutes": 3,
+          "willingness_to_pay": 4,
+          "market_size": 4,
+          "customer_size": 2,
+          "distribution": 3,
+          "regulation": 2,
+          "category": 2
+        },
+        "saturationWindow": 3,
+        "maxDeepPasses": 2,
+        "defaultTeamSizes": [
+          4,
+          8,
+          12
+        ]
+      },
+      "rubric": {
+        "targetGrossMargin": 0.7,
+        "minPricePoints": 2,
+        "crowdedAt": 5,
+        "strongRivalsAt": 2,
+        "freeOnlyAt": 3,
+        "commonDifferenceAt": 3,
+        "maxGoalShare": {
+          "TAM": 0.02,
+          "SAM": 0.1,
+          "SOM": 1
+        },
+        "minPassedChecks": 3,
+        "maxUnknownDimensions": 2,
+        "optionalDimensions": [
+          "founder_fit"
+        ],
+        "usdPer": {
+          "USD": 1,
+          "EUR": 1.1,
+          "GBP": 1.3,
+          "SEK": 0.1,
+          "NOK": 0.095,
+          "DKK": 0.147,
+          "CHF": 1.2,
+          "PLN": 0.27,
+          "CZK": 0.046,
+          "CAD": 0.72,
+          "AUD": 0.65,
+          "NZD": 0.59,
+          "SGD": 0.76,
+          "JPY": 0.0067,
+          "INR": 0.0115,
+          "BRL": 0.18,
+          "MXN": 0.054
+        },
+        "estimates": {
+          "count": [
+            "derived",
+            "proxy"
+          ]
+        }
+      },
+      "maxRounds": 3
+    },
+    "run_key": "3c8dbd7a4ff50caebbf01b44d16b5088"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "ShiftSwap",
+  "one_liner": "Shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays.",
+  "problem": "Owners of small cafes build the weekly rota in spreadsheets and group chats, and lose hours every week to last-minute swap requests. The scheduling tools they try charge per user, keep raising prices and bill for features a cafe does not use.",
+  "target_customer": { "segment": "smb", "geography": ["Finland", "Sweden", "Germany"] },
+  "current_alternative": "Spreadsheets and WhatsApp groups",
+  "business_model_guess": "Monthly subscription of EUR 19 per location",
+  "unit_costs": [
+    { "driver": "hosting and SMS notifications", "cost_per_unit": 3.5, "unit": "location per month", "currency": "EUR" }
+  ],
+  "founder_expectations": {
+    "market_size": "Tens of thousands of independent cafes in the Nordics and Germany",
+    "competitors": ["7shifts", "Deputy"],
+    "revenue_goal": "EUR 10k monthly recurring revenue within 12 months"
+  },
+  "founder_background": "Ran a two-location cafe in Helsinki for four years and sits on the board of a local cafe owners' association with about 200 members.",
+  "stage": "prototype",
+  "round": 2,
+  "confirmed_by_user": true
+}

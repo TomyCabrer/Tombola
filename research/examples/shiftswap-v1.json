@@ -1,0 +1,1508 @@
+{
+  "profile": {
+    "name": "ShiftSwap",
+    "one_liner": "Shift scheduling for independent cafes where staff swap shifts among themselves and the owner only approves.",
+    "problem": "Owners of small cafes build the weekly rota in spreadsheets and group chats, and lose hours every week to last-minute swap requests.",
+    "target_customer": {
+      "segment": "smb",
+      "geography": [
+        "Finland",
+        "Sweden",
+        "Germany"
+      ],
+      "description": "Owners of independent cafes"
+    },
+    "current_alternative": "Spreadsheets and WhatsApp groups",
+    "business_model_guess": "Monthly subscription per location",
+    "unit_costs": [
+      {
+        "driver": "hosting and SMS notifications",
+        "cost_per_unit": 3.5,
+        "unit": "location per month",
+        "currency": "EUR"
+      }
+    ],
+    "founder_expectations": {
+      "market_size": "Tens of thousands of independent cafes in the Nordics and Germany",
+      "competitors": [
+        "7shifts",
+        "Deputy"
+      ],
+      "revenue_goal": "EUR 10k monthly recurring revenue within 12 months"
+    },
+    "stage": "prototype",
+    "round": 1,
+    "confirmed_by_user": true,
+    "source_schema": "idea-profile/v1",
+    "profile_id": "shiftswap",
+    "solution": "Shift scheduling where staff swap shifts among themselves",
+    "differentiation": "Staff arrange shift swaps among themselves and the owner only approves them",
+    "confirmed_at": "2026-12-03T02:00:00Z",
+    "confirmed_playback": "ShiftSwap: shift scheduling for independent cafes in Finland, Sweden and Germany, where staff swap shifts among themselves and the owner only approves."
+  },
+  "plan": {
+    "competitor_hypotheses": [
+      {
+        "name": "7shifts",
+        "why": "Named by the founder; restaurant-focused scheduling with shift trades and manager approval, so it may already offer the stated difference."
+      },
+      {
+        "name": "Deputy",
+        "why": "Named by the founder; widely used hourly-staff scheduling with shift swap and approval features and per-user pricing."
+      },
+      {
+        "name": "Planday",
+        "why": "Danish scheduling tool, owned by Xero, strong in Nordic hospitality, with shift swapping. Likely the closest regional incumbent."
+      },
+      {
+        "name": "Quinyx",
+        "why": "Swedish workforce management vendor. Mostly mid-market and enterprise, but present in Swedish hospitality."
+      },
+      {
+        "name": "Caspeco",
+        "why": "Swedish restaurant and cafe platform that bundles staff scheduling with POS and payroll for Nordic hospitality."
+      },
+      {
+        "name": "Tamigo",
+        "why": "Danish workforce scheduling tool used by Nordic retail and hospitality chains."
+      },
+      {
+        "name": "Papershift",
+        "why": "German Dienstplan app aimed at gastronomy SMBs, with shift exchange features."
+      },
+      {
+        "name": "Staffomatic",
+        "why": "German shift-planning SaaS for small businesses, including cafes and restaurants."
+      },
+      {
+        "name": "Shiftbase",
+        "why": "Dutch scheduling tool expanding in Germany, priced per employee for hospitality SMBs."
+      },
+      {
+        "name": "When I Work",
+        "why": "Popular SMB scheduling app with shift swap and approval. A reference point for low-end pricing."
+      },
+      {
+        "name": "Homebase",
+        "why": "Free-tier SMB scheduling app with shift trades. Sets price expectations at the bottom of the market."
+      },
+      {
+        "name": "Sling (Toast)",
+        "why": "Free or low-cost scheduling with shift trading, popular with small cafes."
+      },
+      {
+        "name": "Connecteam",
+        "why": "Low-cost or free-for-small-teams employee app with scheduling and shift swaps."
+      },
+      {
+        "name": "Työvuorovelho and other Finnish shift-planning tools",
+        "why": "Local Finnish rota software that cafes in Finland may use instead of international tools."
+      },
+      {
+        "name": "Spreadsheets, paper rotas and WhatsApp groups",
+        "why": "The founder's stated current alternative. This is the free substitute ShiftSwap must beat."
+      }
+    ],
+    "queries": [
+      {
+        "purpose": "competitors",
+        "query": "Shift scheduling where staff swap shifts among themselves Owners of independent cafes competing products",
+        "id": "q01",
+        "family": "direct",
+        "looking_for": "Identify vendors that solve the same job for the intended buyer."
+      },
+      {
+        "purpose": "pricing",
+        "query": "7shifts official pricing",
+        "id": "q02",
+        "family": "pricing",
+        "looking_for": "Find observable prices and billing units for comparable offerings."
+      },
+      {
+        "purpose": "competitors",
+        "query": "Owners of small cafes build the weekly rota in spreadsheets and group chats and Spreadsheets and WhatsApp groups alternative workflows",
+        "id": "q03",
+        "family": "indirect",
+        "looking_for": "Identify workarounds and substitutes a customer can choose today."
+      },
+      {
+        "purpose": "market_size",
+        "query": "Shift scheduling where staff swap shifts among themselves Finland market size methodology",
+        "id": "q04",
+        "family": "market",
+        "looking_for": "Bound the addressable market using a published estimate with a matching scope."
+      },
+      {
+        "purpose": "willingness_to_pay",
+        "query": "Owners of small cafes build the weekly rota in spreadsheets and group chats and Owners of independent cafes customer spending case study",
+        "id": "q05",
+        "family": "demand",
+        "looking_for": "Find buyer-side evidence of spending or stated willingness to pay for this job."
+      },
+      {
+        "purpose": "competitors",
+        "query": "Shift scheduling where staff swap shifts among themselves Owners of independent cafes category terminology",
+        "id": "q06",
+        "family": "category",
+        "looking_for": "Learn the vocabulary buyers and suppliers actually use for the category."
+      },
+      {
+        "purpose": "competitors",
+        "query": "Owners of small cafes build the weekly rota in spreadsheets and group chats and Owners of independent cafes comparable providers",
+        "id": "q07",
+        "family": "direct",
+        "looking_for": "Identify vendors that solve the same job for the intended buyer."
+      },
+      {
+        "purpose": "pricing",
+        "query": "Shift scheduling where staff swap shifts among themselves Finland plans and fees",
+        "id": "q08",
+        "family": "pricing",
+        "looking_for": "Find observable prices and billing units for comparable offerings."
+      },
+      {
+        "purpose": "competitors",
+        "query": "Spreadsheets and WhatsApp groups Owners of independent cafes substitutes and workarounds",
+        "id": "q09",
+        "family": "indirect",
+        "looking_for": "Identify workarounds and substitutes a customer can choose today."
+      },
+      {
+        "purpose": "pricing",
+        "query": "Deputy pricing page cost per user per month for scheduling plan in EUR"
+      },
+      {
+        "purpose": "pricing",
+        "query": "Planday pricing plans per employee per month Denmark Sweden Finland"
+      },
+      {
+        "purpose": "pricing",
+        "query": "Papershift Preise Dienstplan Gastronomie pro Mitarbeiter"
+      },
+      {
+        "purpose": "pricing",
+        "query": "Staffomatic Preise Schichtplanung pro Nutzer Monat"
+      },
+      {
+        "purpose": "pricing",
+        "query": "Shiftbase pricing per employee scheduling module Germany"
+      },
+      {
+        "purpose": "pricing",
+        "query": "Caspeco pris personalplanering restaurang kafé"
+      },
+      {
+        "purpose": "pricing",
+        "query": "When I Work, Homebase, Sling and Connecteam pricing free plan limits for small teams"
+      },
+      {
+        "purpose": "pricing",
+        "query": "Quinyx and Tamigo pricing for small hospitality businesses"
+      },
+      {
+        "purpose": "competitors",
+        "query": "Dienstplan App Café Schichttausch Mitarbeiter untereinander Chef genehmigt"
+      },
+      {
+        "purpose": "competitors",
+        "query": "vuorolistasovellus kahvila työvuorojen vaihto työntekijöiden kesken"
+      },
+      {
+        "purpose": "competitors",
+        "query": "schemaläggning app kafé byta pass mellan anställda chefen godkänner"
+      },
+      {
+        "purpose": "competitors",
+        "query": "which scheduling apps let employees trade shifts with manager approval comparison 7shifts Deputy Planday"
+      },
+      {
+        "purpose": "market_size",
+        "query": "Eurostat structural business statistics number of enterprises NACE I56.30 beverage serving activities Finland Sweden Germany by employee size class"
+      },
+      {
+        "purpose": "market_size",
+        "query": "Statistics Finland number of cafes and coffee shops enterprises TOL 56.30"
+      },
+      {
+        "purpose": "market_size",
+        "query": "SCB antal företag SNI 56.30 barer och kaféer Sverige"
+      },
+      {
+        "purpose": "market_size",
+        "query": "Destatis Anzahl Cafés Unternehmen Deutschland WZ 56.30 Ausschank von Getränken Cafés"
+      },
+      {
+        "purpose": "market_size",
+        "query": "employee scheduling software market size Europe hospitality SMB report"
+      },
+      {
+        "purpose": "willingness_to_pay",
+        "query": "Capterra G2 reviews small cafe owner 7shifts Deputy Planday price too expensive"
+      },
+      {
+        "purpose": "willingness_to_pay",
+        "query": "cafe owner forum how much do you pay for staff scheduling software per month"
+      }
+    ],
+    "facts_needed": [
+      "Monthly price per location or per user of 7shifts, Deputy, Planday, Papershift and Caspeco for a cafe with about 5 to 15 staff, converted to EUR",
+      "Whether each of those competitors offers employee-to-employee shift swaps with manager approval, and on which plan tier",
+      "Free-tier limits of Homebase, Sling, Connecteam and When I Work: number of users and locations, and whether shift swaps are included",
+      "Pricing unit each competitor uses (per user, per location or flat) and the lowest paid plan price",
+      "Number of enterprises in NACE 56.30 (cafes and bars) in Finland, Sweden and Germany, with source and year, broken down by employee size class where available",
+      "Share of those enterprises that are independent single-location cafes rather than chains or bars, if any source estimates it",
+      "Sourced size and growth rate of the European employee scheduling software market, or of its hospitality segment",
+      "Which competitors are localized in Finnish, Swedish and German and have local hospitality customers",
+      "Evidence that small cafe owners already pay for scheduling tools: review counts, stated customer numbers in the Nordics and DACH, and price complaints",
+      "Implied gross margin at the competitor price points, given the EUR 3.50 per location per month cost of hosting and SMS",
+      "Number of paying locations needed to reach EUR 10k MRR at the competitor price points"
+    ],
+    "stated_difference": "Staff arrange shift swaps among themselves and the owner only approves them",
+    "reasoning_summary": "We will check whether 7shifts, Deputy and regional tools such as Planday, Caspeco and Papershift already let staff swap shifts with owner-only approval, since that is ShiftSwap's stated difference. We will also collect their per-location or per-user prices for small cafes and count independent cafes in Finland, Sweden and Germany using Eurostat and national statistics. The research assumes small owner-run cafes paying a monthly subscription per location, as the profile states, and searches in Finnish, Swedish and German to find local tools.",
+    "intake": {
+      "plan_id": "1eb39e2f63fc15b2",
+      "profile_id": "shiftswap",
+      "queries_queued": 9,
+      "criteria_not_counted": [
+        {
+          "metric": "documented_substitutes",
+          "minimum": 1
+        },
+        {
+          "metric": "buyer_payment_observations",
+          "minimum": 1
+        },
+        {
+          "metric": "independent_category_sources",
+          "minimum": 2
+        }
+      ],
+      "budget": {
+        "max_searches": 12,
+        "reserved_followups": 3,
+        "max_fetches": 12,
+        "results_per_search": 5
+      }
+    }
+  },
+  "report": {
+    "competitors": [
+      {
+        "name": "Sutja",
+        "url": "https://sutja.fi/en/staff-scheduling-software",
+        "positioning": "Finnish staff scheduling software for hospitality, interpreting the MaRa collective agreement; free tier plus per-location plans.",
+        "target_customer": null,
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Free",
+              "price": 0,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per location"
+            },
+            {
+              "name": "Roster",
+              "price": 49,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "Unlimited locations, teams, shifts and staff, plus payroll integrations; excl. VAT; per-location price steps down from 4th location"
+            },
+            {
+              "name": "Roster + Intelligence",
+              "price": 99,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "AI, POS sales, weather forecast, advanced analytics; excl. VAT"
+            }
+          ]
+        },
+        "sources": [
+          "https://sutja.fi/en/staff-scheduling-software"
+        ],
+        "offers_difference": {
+          "answer": "yes",
+          "quote": "Employees see their own roster, submit wishes and handle swaps themselves on their phone.",
+          "source": "https://sutja.fi/en/staff-scheduling-software",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "tyovuorolista.fi",
+        "url": "https://tyovuorolista.fi/en",
+        "positioning": "Finnish shift scheduling for small businesses, priced by employee-count band.",
+        "target_customer": "Small businesses",
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "max. 3 employees",
+              "price": 0,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account"
+            },
+            {
+              "name": "max. 20 employees (billed monthly)",
+              "price": 18,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "VAT added"
+            },
+            {
+              "name": "max. 20 employees (billed yearly)",
+              "price": 144,
+              "currency": "EUR",
+              "billing_period": "yearly",
+              "unit": "per account",
+              "notes": "VAT added"
+            },
+            {
+              "name": "max. 50 employees (billed monthly)",
+              "price": 60,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account"
+            },
+            {
+              "name": "max. 50 employees (billed yearly)",
+              "price": 504,
+              "currency": "EUR",
+              "billing_period": "yearly",
+              "unit": "per account"
+            }
+          ]
+        },
+        "sources": [
+          "https://tyovuorolista.fi/en"
+        ],
+        "offers_difference": {
+          "answer": "no",
+          "quote": null,
+          "source": "https://tyovuorolista.fi/en"
+        }
+      },
+      {
+        "name": "Kelomo",
+        "url": "https://kelomo.fi/en/ominaisuudet/tyovuorosuunnittelu",
+        "positioning": "Finnish workforce tool with a shift-planning add-on priced per user.",
+        "target_customer": null,
+        "pricing": {
+          "model": "seat",
+          "tiers": [
+            {
+              "name": "Shift planning add-on",
+              "price": 3,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per user",
+              "notes": "Add-on, for everyone whose shifts are planned"
+            }
+          ]
+        },
+        "sources": [
+          "https://kelomo.fi/en/ominaisuudet/tyovuorosuunnittelu"
+        ],
+        "offers_difference": {
+          "answer": "yes",
+          "quote": "Yes. Employees can propose a swap for their manager to approve. The agreed change is then reflected in the shared roster.",
+          "source": "https://kelomo.fi/en/ominaisuudet/tyovuorosuunnittelu",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Fiest",
+        "url": "https://fiest.io/en/features/shifts",
+        "positioning": "Restaurant shift planning and staff scheduling app with staff shift offers and manager approval.",
+        "target_customer": null,
+        "pricing": {
+          "model": "unknown",
+          "tiers": []
+        },
+        "sources": [
+          "https://fiest.io/en/features/shifts"
+        ],
+        "offers_difference": {
+          "answer": "yes",
+          "quote": "Shift offersSwap a shift with a colleague or give it away. A manager approves the handover, and the rota updates.",
+          "source": "https://fiest.io/en/features/shifts",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Rota (rota.biz)",
+        "url": "https://rota.biz",
+        "positioning": "Flat-priced staff scheduling for small independent cafes, no per-user fees.",
+        "target_customer": "Small independent cafes",
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Up to 30 staff (billed monthly)",
+              "price": 29,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "no per-user fees, no per-location"
+            },
+            {
+              "name": "Up to 30 staff (billed annually)",
+              "price": 23,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per account"
+            }
+          ]
+        },
+        "sources": [
+          "https://rota.biz/blog/scheduling-tips/small-cafe-weekly-rota-in-minutes"
+        ]
+      },
+      {
+        "name": "ShiftBuzz",
+        "url": "https://shiftbuzz.io/for/cafes",
+        "positioning": "Shift scheduling for small cafes replacing Excel and group chats, with staff-arranged swaps.",
+        "target_customer": "Small cafés",
+        "pricing": {
+          "model": "unknown",
+          "tiers": []
+        },
+        "sources": [
+          "https://shiftbuzz.io/for/cafes"
+        ],
+        "offers_difference": {
+          "answer": "yes",
+          "quote": "They agree it between themselves; you approve.",
+          "source": "https://shiftbuzz.io/for/cafes",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "7shifts",
+        "url": "https://7shifts.com",
+        "positioning": "Restaurant-focused team scheduling, time clock, tips and payroll; priced per location.",
+        "target_customer": "Restaurants",
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Essentials (billed monthly)",
+              "price": 44.99,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "Up to 30 employees"
+            },
+            {
+              "name": "Essentials (billed annually)",
+              "price": 39.99,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "Up to 30 employees"
+            },
+            {
+              "name": "Pro (billed monthly)",
+              "price": 89.99,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "Up to 60 employees"
+            },
+            {
+              "name": "Pro (billed annually)",
+              "price": 79.99,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "Up to 60 employees"
+            },
+            {
+              "name": "Premium (billed monthly)",
+              "price": 149.99,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "Unlimited employees"
+            },
+            {
+              "name": "Premium (billed annually)",
+              "price": 134.99,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "Unlimited employees"
+            }
+          ]
+        },
+        "sources": [
+          "https://7shifts.com/pricing",
+          "https://hrpresso.com/blog/7shifts-pricing",
+          "https://kb.7shifts.com/hc/en-us/articles/4417514302995-Set-Up-and-View-Shift-Trading"
+        ],
+        "offers_difference": {
+          "answer": "yes",
+          "quote": "allows Employees to swap shifts easily with one another. Depending on your account's settings, Admins and Managers can review and approve these trades before they are finalized.",
+          "source": "https://kb.7shifts.com/hc/en-us/articles/4417514302995-Set-Up-and-View-Shift-Trading",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Deputy",
+        "url": "https://www.deputy.com",
+        "positioning": "Scheduling and time tracking for hourly workforces, priced per user.",
+        "target_customer": null,
+        "pricing": {
+          "model": "seat",
+          "tiers": [
+            {
+              "name": "Lite",
+              "price": 5,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per user",
+              "notes": "Excl. taxes; minimum monthly spend USD $30 per invoice on monthly plans"
+            },
+            {
+              "name": "Core",
+              "price": 6.5,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per user",
+              "notes": "Excl. taxes; minimum monthly spend USD $30"
+            },
+            {
+              "name": "Pro",
+              "price": 9,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per user",
+              "notes": "Excl. taxes; minimum monthly spend USD $30"
+            }
+          ]
+        },
+        "sources": [
+          "https://www.deputy.com/pricing",
+          "https://help.deputy.com/en/articles/1945580-allow-team-members-to-swap-or-offer-shifts"
+        ],
+        "offers_difference": {
+          "answer": "yes",
+          "quote": "Depending on your preference you can require that a manager approve the swap, or you can allow swaps to go through automatically",
+          "source": "https://help.deputy.com/en/articles/1945580-allow-team-members-to-swap-or-offer-shifts",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Planday",
+        "url": "https://www.planday.com",
+        "positioning": "Danish (Xero-owned) workforce scheduling for shift-based teams, strong in Nordic hospitality; priced per user.",
+        "target_customer": null,
+        "pricing": {
+          "model": "seat",
+          "tiers": [
+            {
+              "name": "Starter",
+              "price": 2.99,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per user",
+              "notes": "Base fee 0,00 $; 5 users subtotal 14,95 $ excl. VAT (German buy-now page shows $)"
+            }
+          ]
+        },
+        "sources": [
+          "https://planday.com/de/buy-now",
+          "https://www.planday.com/pricing/",
+          "https://help.planday.com/hc/en-us/articles/207834145-Improving-your-workflow-with-Open-shifts-Shift-requests-and-Shift-swaps"
+        ],
+        "offers_difference": {
+          "answer": "yes",
+          "quote": "In Planday, employees can swap shifts, request open shifts, and offer their shifts to other employees with the right skillset to pick them up. By default, nothing changes without a manager's approval",
+          "source": "https://help.planday.com/hc/en-us/articles/207834145-Improving-your-workflow-with-Open-shifts-Shift-requests-and-Shift-swaps",
+          "evidence": "page"
+        }
+      },
+      {
+        "name": "Papershift",
+        "url": "https://www.papershift.com",
+        "positioning": "German time tracking and Dienstplan software for small businesses incl. gastronomy.",
+        "target_customer": null,
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Core (billed annually)",
+              "price": 57.6,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "16 Mitarbeiter; plus 39,00 € per month base fee (Basic support), plus VAT; list 64,00 €"
+            },
+            {
+              "name": "Premium (billed annually)",
+              "price": 86.4,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "16 Mitarbeiter; Dienstplanung; plus 39,00 € base fee, plus VAT; list 96,00 €"
+            },
+            {
+              "name": "Professional (billed annually)",
+              "price": 129.6,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "16 Mitarbeiter; plus 39,00 € base fee, plus VAT; list 144,00 €"
+            }
+          ]
+        },
+        "sources": [
+          "https://www.papershift.com/preise",
+          "https://help.papershift.com/de/erste-schritte/012"
+        ],
+        "offers_difference": {
+          "answer": "yes",
+          "quote": "Wenn Du eine eingeteilte Schicht nicht übernehmen kannst, kannst Du sie mit einem Kollegen tauschen (sofern Dein Admin dies erlaubt).",
+          "source": "https://help.papershift.com/de/erste-schritte/012",
+          "evidence": "page"
+        }
+      }
+    ],
+    "market_size": [
+      {
+        "metric": "TAM",
+        "value": 2660000000,
+        "currency": "USD",
+        "year": 2025,
+        "scope": "Europe Workforce Management Software Market",
+        "source": "https://mordorintelligence.com/industry-reports/europe-workforce-management-software-market-industry",
+        "quote": "The Europe Workforce Management Software Market size in 2026 is estimated at USD 2.89 billion, growing from 2025 value of USD 2.66 billion",
+        "evidence": "page"
+      }
+    ],
+    "signals": [
+      {
+        "claim": "A small cafe owner with 12 part-timers reports paying about $30/month for When I Work, which lets staff swap shifts themselves with owner approval, after avoiding Deputy and 7shifts as expensive.",
+        "source": "https://reddit.com/r/smallbusiness/comments/1pnis78/i_thought_i_was_saving_money_sticking_with",
+        "quote": "I finally caved and got When I Work for like $30/month - sounds expensive but literally saves me 4+ hours a week. Staff can swap shifts themselves and I just get a notification to approve it",
+        "evidence": "page"
+      },
+      {
+        "claim": "7shifts states it is trusted by more than 55,000 restaurants.",
+        "source": "https://7shifts.com/pricing",
+        "quote": "Trusted by 55,000+ restaurants",
+        "evidence": "page"
+      },
+      {
+        "claim": "A G2 reviewer of 7shifts names expensive pricing among their dislikes.",
+        "source": "https://g2.com/products/7shifts/reviews?filters%5Bnps_score%5D%5B%5D=1&filters%5Bnps_score%5D%5B%5D=2&filters%5Bnps_score%5D%5B%5D=3",
+        "quote": "Expensive pricing, poor support as of the last 6-12 months, scheduling software not as easy to use as other platforms",
+        "evidence": "page"
+      }
+    ],
+    "conflicts": [],
+    "coverage_met": true,
+    "coverage": {
+      "competitors": 10,
+      "competitors_with_pricing": 8,
+      "market_size_figures": 1,
+      "space_declared_empty": false,
+      "met": true,
+      "gaps": []
+    },
+    "unknowns": [
+      "Café-only enterprise counts for Finland (TOL 56302 Kahvilat) and Sweden (SNI 2025 puts cafés inside 56.110 with restaurants). Searched Statistics Finland, MaRa, SCB-based directories; only broader counts (all food service / restaurants+cafés, or cafés+bakeries directory) were found.",
+      "Share of cafés that are independent single-location businesses (vs chains) in Finland, Sweden or Germany: not searched for lack of budget; no source found.",
+      "Pricing and swap features of Caspeco, Quinyx, Tamigo, Staffomatic, Shiftbase, Homebase, Sling, Connecteam and When I Work were not checked (budget prioritised the named and closest competitors). Whether rota.biz offers staff-arranged swaps is also unverified."
+    ],
+    "reasoning_summary": "The core idea of staff swapping shifts among themselves with owner approval is already offered by most recorded competitors, including ShiftBuzz, which targets small cafés with exactly that pitch, plus Sutja, Kelomo, Fiest, 7shifts, Deputy, Planday and Papershift, so it is not a differentiator on its own. Pricing clusters around flat small-team plans (tyovuorolista.fi at EUR 18/month for up to 20 employees, Rota at USD 29/month for up to 30 staff), per-user seats (Planday USD 2.99, Kelomo EUR 3, Deputy USD 5-9 with a USD 30 minimum) and per-location plans (Sutja EUR 49, 7shifts from USD 39.99), and one small cafe owner reports paying about USD 30/month for When I Work after avoiding Deputy and 7shifts as expensive. Sizing in the records is a Europe workforce management software market of USD 2.66 billion in 2025 and 11,614 cafés in Germany in 2024, with only broader restaurant/food-service counts for Finland and Sweden.",
+    "customer_counts": [
+      {
+        "segment": "Cafés (Betriebsart), taxable enterprises per Umsatzsteuerstatistik",
+        "match": "target_segment",
+        "geography": "Germany",
+        "count": 11614,
+        "year": 2024,
+        "kind": "industry_body",
+        "source": "https://dehoga.de/zahlen-fakten/anzahl-der-unternehmen",
+        "quote": "| Cafés | 11.614 | 11.153 | 10.679 | 9.898 | 10.603 | 11.761 | 11.666 | 11.608 | 11.487 |",
+        "evidence": "page"
+      },
+      {
+        "segment": "Restaurants, catering and bars (SNI 56), registered active companies",
+        "match": "broader",
+        "geography": "Sweden",
+        "count": 29716,
+        "year": 2026,
+        "kind": "commercial_directory",
+        "source": "https://igdrasil.se/resurser/forskning/foretagsdatabasen/restauranger-catering-och-barer",
+        "quote": "Den 25 nov 2026 fanns 29 716 registrerade och aktiva företag inom restauranger, catering och barer i Sverige enligt SCB:s Företagsdatabas",
+        "evidence": "page"
+      },
+      {
+        "segment": "Enterprises under NACE 56.10 (restaurants and mobile food service, incl. cafés), per Eurostat SBS",
+        "match": "broader",
+        "geography": "Finland",
+        "count": 10284,
+        "year": 2024,
+        "kind": "commercial_directory",
+        "source": "https://bazy.biz/en/countries/finland/cafes",
+        "quote": "According to Eurostat, Structural business statistics, there were 10,284 enterprises in Finland under NACE 56.10 in 2024.",
+        "evidence": "page"
+      },
+      {
+        "segment": "Cafés, bakeries and konditorier listed",
+        "match": "broader",
+        "geography": "Sweden",
+        "count": 6675,
+        "year": null,
+        "kind": "commercial_directory",
+        "source": "https://svenskafik.se",
+        "quote": "Svenskafik samlar 6 675 kaféer, bagerier och konditorier i 1 090 orter över hela Sverige.",
+        "evidence": "page"
+      },
+      {
+        "segment": "Restaurant enterprises (ravintolat, all food service incl. cafés)",
+        "match": "broader",
+        "geography": "Finland",
+        "count": 13449,
+        "year": 2024,
+        "kind": "industry_body",
+        "source": "https://mahdollisuuksienala.fi/tyollistavyys",
+        "quote": "Vuonna 2024 Suomessa oli 13 449 ravintolaa, joilla oli yhteensä 17038 toimipaikkaa.",
+        "evidence": "page"
+      }
+    ],
+    "addressable_customers": {
+      "total": 28573,
+      "target_segment_total": 11614,
+      "by_geography": [
+        {
+          "segment": "Enterprises under NACE 56.10 (restaurants and mobile food service, incl. cafés), per Eurostat SBS",
+          "match": "broader",
+          "geography": "Finland",
+          "count": 10284,
+          "year": 2024,
+          "kind": "commercial_directory",
+          "source": "https://bazy.biz/en/countries/finland/cafes",
+          "quote": "According to Eurostat, Structural business statistics, there were 10,284 enterprises in Finland under NACE 56.10 in 2024.",
+          "evidence": "page"
+        },
+        {
+          "segment": "Cafés, bakeries and konditorier listed",
+          "match": "broader",
+          "geography": "Sweden",
+          "count": 6675,
+          "year": null,
+          "kind": "commercial_directory",
+          "source": "https://svenskafik.se",
+          "quote": "Svenskafik samlar 6 675 kaféer, bagerier och konditorier i 1 090 orter över hela Sverige.",
+          "evidence": "page"
+        },
+        {
+          "segment": "Cafés (Betriebsart), taxable enterprises per Umsatzsteuerstatistik",
+          "match": "target_segment",
+          "geography": "Germany",
+          "count": 11614,
+          "year": 2024,
+          "kind": "industry_body",
+          "source": "https://dehoga.de/zahlen-fakten/anzahl-der-unternehmen",
+          "quote": "| Cafés | 11.614 | 11.153 | 10.679 | 9.898 | 10.603 | 11.761 | 11.666 | 11.608 | 11.487 |",
+          "evidence": "page"
+        }
+      ],
+      "broader_geographies": [
+        "Finland",
+        "Sweden"
+      ],
+      "missing_geographies": [],
+      "method": "One count per geography. A count of the target segment is used where there is one: an official statistic before an industry body before a commercial directory before an estimate, then the most recent, then the lower count. Where every count is of a broader population, the smallest of them is used and the geography is listed as broader."
+    }
+  },
+  "decision": {
+    "decision": "iterate",
+    "iterate_reason": "weak_idea",
+    "scores": {
+      "market": 5,
+      "competition": 3,
+      "differentiation": 1,
+      "unit_economics": 5,
+      "willingness_to_pay": 5,
+      "founder_fit": 3
+    },
+    "justifications": [
+      {
+        "dimension": "market",
+        "text": "The only market figure is the whole European workforce management software market, USD 2.66 billion in 2025 and estimated to grow to USD 2.89 billion in 2026. This is much broader than independent cafes. The revenue goal of EUR 10k a month is the founder's own.",
+        "sources": [
+          "https://mordorintelligence.com/industry-reports/europe-workforce-management-software-market-industry"
+        ]
+      },
+      {
+        "dimension": "competition",
+        "text": "10 direct competitors, 1 of them established or funded (7shifts), and the evidence shows no clear gap they leave open.",
+        "sources": [
+          "https://shiftbuzz.io/for/cafes",
+          "https://rota.biz/blog/scheduling-tips/small-cafe-weekly-rota-in-minutes",
+          "https://sutja.fi/en/staff-scheduling-software",
+          "https://7shifts.com/pricing",
+          "https://tyovuorolista.fi/en",
+          "https://kelomo.fi/en/ominaisuudet/tyovuorosuunnittelu",
+          "https://fiest.io/en/features/shifts",
+          "https://www.deputy.com/pricing",
+          "https://planday.com/de/buy-now",
+          "https://www.papershift.com/preise"
+        ]
+      },
+      {
+        "dimension": "differentiation",
+        "text": "What you name as the difference, \"Staff arrange shift swaps among themselves and the owner only approves them\", is already offered by Sutja, Kelomo, Fiest, ShiftBuzz and 4 more, and the evidence shows no gap to move into.",
+        "sources": [
+          "https://shiftbuzz.io/for/cafes",
+          "https://sutja.fi/en/staff-scheduling-software",
+          "https://kb.7shifts.com/hc/en-us/articles/4417514302995-Set-Up-and-View-Shift-Trading",
+          "https://help.deputy.com/en/articles/1945580-allow-team-members-to-swap-or-offer-shifts",
+          "https://help.planday.com/hc/en-us/articles/207834145-Improving-your-workflow-with-Open-shifts-Shift-requests-and-Shift-swaps",
+          "https://help.papershift.com/de/erste-schritte/012",
+          "https://kelomo.fi/en/ominaisuudet/tyovuorosuunnittelu",
+          "https://fiest.io/en/features/shifts",
+          "https://rota.biz/blog/scheduling-tips/small-cafe-weekly-rota-in-minutes",
+          "https://7shifts.com/pricing"
+        ]
+      },
+      {
+        "dimension": "unit_economics",
+        "text": "You (the founder) estimate EUR 3.5 per location per month for hosting and SMS, and plan to charge a monthly subscription per location. You have not yet named a price.",
+        "sources": []
+      },
+      {
+        "dimension": "willingness_to_pay",
+        "text": "Cafes and restaurants already pay for this. 7shifts says it is trusted by 55,000+ restaurants, and one small cafe owner reports paying about USD 30 a month for When I Work because staff swap shifts themselves.",
+        "sources": [
+          "https://7shifts.com/pricing",
+          "https://reddit.com/r/smallbusiness/comments/1pnis78/i_thought_i_was_saving_money_sticking_with"
+        ]
+      },
+      {
+        "dimension": "founder_fit",
+        "text": "The profile does not say what edge the founder has.",
+        "sources": []
+      }
+    ],
+    "questions_for_founder": [
+      "Do you have experience working in or running cafes, or a direct way to reach cafe owners in Finland, Sweden or Germany (for example, existing relationships or a channel)?"
+    ],
+    "suggested_changes": [
+      "Collective-agreement-aware rostering for cafes in Sweden or Germany, following Sutja's model of interpreting the Finnish MaRa agreement; the report shows this only for Finland (sutja.fi).",
+      "A simple, flat-priced cafe scheduler for Germany, where DEHOGA counts 11,614 cafés. Papershift adds a EUR 39 monthly base fee, and the Reddit and G2 sources call 7shifts and Deputy expensive.",
+      "Scheduling bundled with POS sales and payroll data for small cafes. Sutja charges EUR 99 per location for this 'Intelligence' tier, which suggests owners pay more for features beyond basic rostering and shift swaps."
+    ],
+    "reasoning_summary": "No. Passed 3 of 6 checks. Failing: What you name as the difference, \"Staff arrange shift swaps among themselves and the owner only approves them\", is already offered by Sutja, Kelomo, Fiest, ShiftBuzz and 4 more, and the evidence shows no gap to move into. Weak: 10 direct competitors, 1 of them established or funded (7shifts), and the evidence shows no clear gap they leave open. Not verified: The profile does not say what edge the founder has.",
+    "level": "no",
+    "checks": {
+      "market": "pass",
+      "competition": "weak",
+      "differentiation": "fail",
+      "unit_economics": "pass",
+      "willingness_to_pay": "pass",
+      "founder_fit": "unknown"
+    },
+    "score": {
+      "passed": 3,
+      "weak": 1,
+      "failed": 1,
+      "unknown": 1,
+      "total": 6,
+      "needed": 3
+    },
+    "flags": [
+      {
+        "dimension": "differentiation",
+        "kind": "fail",
+        "fixable": false,
+        "rule": "differentiation.no_angle_no_gap",
+        "reason": "What you name as the difference, \"Staff arrange shift swaps among themselves and the owner only approves them\", is already offered by Sutja, Kelomo, Fiest, ShiftBuzz and 4 more, and the evidence shows no gap to move into.",
+        "advice": "It would take a different customer or a different problem, not an adjustment to this idea.",
+        "sources": [
+          "https://sutja.fi/en/staff-scheduling-software",
+          "https://kelomo.fi/en/ominaisuudet/tyovuorosuunnittelu",
+          "https://fiest.io/en/features/shifts",
+          "https://shiftbuzz.io/for/cafes",
+          "https://kb.7shifts.com/hc/en-us/articles/4417514302995-Set-Up-and-View-Shift-Trading",
+          "https://help.deputy.com/en/articles/1945580-allow-team-members-to-swap-or-offer-shifts",
+          "https://help.planday.com/hc/en-us/articles/207834145-Improving-your-workflow-with-Open-shifts-Shift-requests-and-Shift-swaps",
+          "https://help.papershift.com/de/erste-schritte/012",
+          "https://rota.biz/blog/scheduling-tips/small-cafe-weekly-rota-in-minutes",
+          "https://7shifts.com/pricing"
+        ]
+      },
+      {
+        "dimension": "competition",
+        "kind": "weak",
+        "fixable": false,
+        "rule": "competition.crowded",
+        "reason": "10 direct competitors, 1 of them established or funded (7shifts), and the evidence shows no clear gap they leave open.",
+        "advice": "Expect to win customers from them one at a time: start with the narrowest segment where you can be the obvious choice.",
+        "sources": [
+          "https://sutja.fi/en/staff-scheduling-software",
+          "https://tyovuorolista.fi/en",
+          "https://kelomo.fi/en/ominaisuudet/tyovuorosuunnittelu",
+          "https://fiest.io/en/features/shifts",
+          "https://rota.biz/blog/scheduling-tips/small-cafe-weekly-rota-in-minutes",
+          "https://shiftbuzz.io/for/cafes",
+          "https://7shifts.com/pricing",
+          "https://www.deputy.com/pricing",
+          "https://planday.com/de/buy-now",
+          "https://www.papershift.com/preise"
+        ]
+      },
+      {
+        "dimension": "founder_fit",
+        "kind": "unknown",
+        "fixable": false,
+        "rule": "founder_fit.unverified",
+        "reason": "The profile does not say what edge the founder has.",
+        "advice": "Say what gives you an edge, or bring in someone who has it.",
+        "sources": []
+      }
+    ],
+    "metrics": {
+      "direct_competitors": 10,
+      "strong_direct_competitors": 1,
+      "paid_competitors": 8,
+      "free_only_competitors": 0,
+      "currency": "EUR",
+      "unit_cost": 3.5,
+      "price_floor": 11.67,
+      "market_prices": {
+        "count": 5,
+        "min": 18,
+        "median": 40.9,
+        "max": 86.4
+      },
+      "founder_price": null,
+      "goal_share_of_market": 0.0211,
+      "addressable_customers": 28573,
+      "bottom_up_market": 14023628.4,
+      "target_segment_customers": 11614,
+      "bottom_up_market_floor": 5700151.2
+    },
+    "insufficient_evidence": [
+      "founder_fit"
+    ],
+    "round": 1,
+    "final_recommendation": false
+  },
+  "trace": {
+    "reasoning": {
+      "plan": "We will check whether 7shifts, Deputy and regional tools such as Planday, Caspeco and Papershift already let staff swap shifts with owner-only approval, since that is ShiftSwap's stated difference. We will also collect their per-location or per-user prices for small cafes and count independent cafes in Finland, Sweden and Germany using Eurostat and national statistics. The research assumes small owner-run cafes paying a monthly subscription per location, as the profile states, and searches in Finnish, Swedish and German to find local tools.",
+      "research": "I recorded 10 competitors, and 8 of the 9 I checked already let staff swap shifts among themselves with the owner approving. So your stated difference is a standard feature, not a gap.\n\n- **Competitors that already offer it:** 7shifts, Deputy, Planday, Papershift, the Finnish tools Sutja and Kelomo, Fiest and ShiftBuzz all describe the feature on their own pages. Sutja's page says staff handle swaps themselves, but doesn't say whether the owner approves.\n- **Competitors without it, or unchecked:** tyovuorolista.fi doesn't show it on its pages. I didn't check rota.biz.\n- **Price range:** 7shifts charges $39.99–$134.99 per location per month on annual billing and has a free plan for one location with up to 15 staff. Deputy costs $5–$9 per user with a $30 monthly minimum. Planday starts at $2.99 per user. Sutja has a free plan and charges €49 per location. Papershift charges €57.60 or more a month plus a €39 base fee. tyovuorolista.fi costs €18 a month for up to 20 staff. These prices bracket where a €3.50-per-location cost would sit.\n- **Demand signals:**\n  - One cafe owner on Reddit pays about $30 a month for When I Work because it already handles staff-arranged swaps with approval.\n  - 7shifts says it has more than 55,000 restaurant customers.\n  - A G2 review complains that 7shifts is expensive.\n\n**Market size**\n- **Germany:** this is the only country with a cafe-only count: 11,614 cafes in 2024. The figure comes from the German hospitality association DEHOGA, which cites the federal statistics office.\n- **Finland:** I only found counts that include all restaurants: 13,449 restaurant businesses in 2024 from the hospitality trade body MaRa, and 10,284 businesses from Eurostat.\n- **Sweden:** I only found broader counts: 29,716 restaurant, catering and bar companies, and a directory listing 6,675 cafes, bakeries and konditorier. Swedish industry codes put cafes in the same category as restaurants.\n- **Published figure:** the European workforce management software market was about $2.66B in 2025. That is far broader than your segment.\n\nTogether this suggests roughly 20,000–30,000 cafes across the three countries, not clearly \"tens of thousands\" of independent ones. I found no data on how many are independent rather than chains.\n\n**Still missing:** cafe-only counts for Finland and Sweden, and the independent share in any country. I also didn't check pricing or swap features for Caspeco, Quinyx, Tamigo, Staffomatic, Shiftbase or the free-tier apps (Homebase, Sling, Connecteam, When I Work).\n\nThe surprise is how many small tools are aimed squarely at cafes moving off spreadsheets and WhatsApp. Several local tools have free tiers, so the opening you'd have to sell would be price, simplicity or local labour rules, not swapping itself.",
+      "report": "The core idea of staff swapping shifts among themselves with owner approval is already offered by most recorded competitors, including ShiftBuzz, which targets small cafés with exactly that pitch, plus Sutja, Kelomo, Fiest, 7shifts, Deputy, Planday and Papershift, so it is not a differentiator on its own. Pricing clusters around flat small-team plans (tyovuorolista.fi at EUR 18/month for up to 20 employees, Rota at USD 29/month for up to 30 staff), per-user seats (Planday USD 2.99, Kelomo EUR 3, Deputy USD 5-9 with a USD 30 minimum) and per-location plans (Sutja EUR 49, 7shifts from USD 39.99), and one small cafe owner reports paying about USD 30/month for When I Work after avoiding Deputy and 7shifts as expensive. Sizing in the records is a Europe workforce management software market of USD 2.66 billion in 2025 and 11,614 cafés in Germany in 2024, with only broader restaurant/food-service counts for Finland and Sweden.",
+      "decision": "No. Passed 3 of 6 checks. Failing: What you name as the difference, \"Staff arrange shift swaps among themselves and the owner only approves them\", is already offered by Sutja, Kelomo, Fiest, ShiftBuzz and 4 more, and the evidence shows no gap to move into. Weak: 10 direct competitors, 1 of them established or funded (7shifts), and the evidence shows no clear gap they leave open. Not verified: The profile does not say what edge the founder has."
+    },
+    "assessment": {
+      "market": {
+        "figure_index": 0,
+        "trend": "growing",
+        "revenue_goal": {
+          "amount": 10000,
+          "period": "month",
+          "currency": "EUR"
+        },
+        "note": "The only market figure is the whole European workforce management software market, USD 2.66 billion in 2025 and estimated to grow to USD 2.89 billion in 2026. This is much broader than independent cafes. The revenue goal of EUR 10k a month is the founder's own.",
+        "sources": [
+          "https://mordorintelligence.com/industry-reports/europe-workforce-management-software-market-industry"
+        ]
+      },
+      "competition": {
+        "rivals": [
+          {
+            "name": "Sutja",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": "Roster"
+          },
+          {
+            "name": "tyovuorolista.fi",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": "max. 20 employees (billed monthly)"
+          },
+          {
+            "name": "Kelomo",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": null
+          },
+          {
+            "name": "Fiest",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": null
+          },
+          {
+            "name": "Rota (rota.biz)",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": "Up to 30 staff (billed monthly)"
+          },
+          {
+            "name": "ShiftBuzz",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": null
+          },
+          {
+            "name": "7shifts",
+            "overlap": "direct",
+            "scale": "incumbent",
+            "scale_source": "https://7shifts.com/pricing",
+            "comparable_tier": "Essentials (billed monthly)"
+          },
+          {
+            "name": "Deputy",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": null
+          },
+          {
+            "name": "Planday",
+            "overlap": "direct",
+            "scale": "funded",
+            "scale_source": "https://www.planday.com",
+            "comparable_tier": null
+          },
+          {
+            "name": "Papershift",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": "Premium (billed annually)"
+          }
+        ],
+        "gap": "none",
+        "gap_description": "",
+        "note": "Ten direct competitors already sell shift scheduling to small cafes and hospitality businesses in Finland, Sweden and Germany. Some, such as ShiftBuzz and Rota, target small cafes specifically, and 7shifts says it is trusted by 55,000+ restaurants.",
+        "sources": [
+          "https://shiftbuzz.io/for/cafes",
+          "https://rota.biz/blog/scheduling-tips/small-cafe-weekly-rota-in-minutes",
+          "https://sutja.fi/en/staff-scheduling-software",
+          "https://7shifts.com/pricing"
+        ]
+      },
+      "differentiation": {
+        "stated_difference": "Staff arrange shift swaps among themselves and the owner only approves them",
+        "offered_by": [
+          {
+            "name": "Sutja",
+            "evidence": "Employees see their own roster, submit wishes and handle swaps themselves on their phone.",
+            "source": "https://sutja.fi/en/staff-scheduling-software"
+          },
+          {
+            "name": "Kelomo",
+            "evidence": "Employees can propose a swap for their manager to approve.",
+            "source": "https://kelomo.fi/en/ominaisuudet/tyovuorosuunnittelu"
+          },
+          {
+            "name": "Fiest",
+            "evidence": "Staff swap a shift with a colleague or give it away; a manager approves the handover.",
+            "source": "https://fiest.io/en/features/shifts"
+          },
+          {
+            "name": "ShiftBuzz",
+            "evidence": "For small cafés: staff agree swaps between themselves and the owner approves.",
+            "source": "https://shiftbuzz.io/for/cafes"
+          },
+          {
+            "name": "7shifts",
+            "evidence": "Employees swap shifts with one another, and managers can approve trades before they are finalized.",
+            "source": "https://kb.7shifts.com/hc/en-us/articles/4417514302995-Set-Up-and-View-Shift-Trading"
+          },
+          {
+            "name": "Deputy",
+            "evidence": "Team members swap shifts, with optional manager approval.",
+            "source": "https://help.deputy.com/en/articles/1945580-allow-team-members-to-swap-or-offer-shifts"
+          },
+          {
+            "name": "Planday",
+            "evidence": "Employees swap and offer shifts; by default nothing changes without a manager's approval.",
+            "source": "https://help.planday.com/hc/en-us/articles/207834145-Improving-your-workflow-with-Open-shifts-Shift-requests-and-Shift-swaps"
+          },
+          {
+            "name": "Papershift",
+            "evidence": "Employees can swap a shift with a colleague if the admin allows it.",
+            "source": "https://help.papershift.com/de/erste-schritte/012"
+          }
+        ],
+        "angle": "none",
+        "note": "Your stated difference is staff-arranged swaps that the owner only approves. At least eight competitors' own pages show they already offer this, including ShiftBuzz, which makes exactly this pitch to small cafés.",
+        "sources": [
+          "https://shiftbuzz.io/for/cafes",
+          "https://sutja.fi/en/staff-scheduling-software",
+          "https://kb.7shifts.com/hc/en-us/articles/4417514302995-Set-Up-and-View-Shift-Trading",
+          "https://help.deputy.com/en/articles/1945580-allow-team-members-to-swap-or-offer-shifts",
+          "https://help.planday.com/hc/en-us/articles/207834145-Improving-your-workflow-with-Open-shifts-Shift-requests-and-Shift-swaps",
+          "https://help.papershift.com/de/erste-schritte/012",
+          "https://kelomo.fi/en/ominaisuudet/tyovuorosuunnittelu",
+          "https://fiest.io/en/features/shifts"
+        ]
+      },
+      "unit_economics": {
+        "usage": [
+          {
+            "driver": "hosting and SMS notifications",
+            "units_per_customer_per_month": 1
+          }
+        ],
+        "founder_price": null,
+        "note": "You (the founder) estimate EUR 3.5 per location per month for hosting and SMS, and plan to charge a monthly subscription per location. You have not yet named a price."
+      },
+      "willingness_to_pay": {
+        "evidence": "direct",
+        "note": "Cafes and restaurants already pay for this. 7shifts says it is trusted by 55,000+ restaurants, and one small cafe owner reports paying about USD 30 a month for When I Work because staff swap shifts themselves.",
+        "sources": [
+          "https://7shifts.com/pricing",
+          "https://reddit.com/r/smallbusiness/comments/1pnis78/i_thought_i_was_saving_money_sticking_with"
+        ]
+      },
+      "founder_fit": {
+        "edge": "unknown",
+        "note": "Your profile does not say whether you have cafe or hospitality experience, access to cafe owners, or a cheap way to reach them."
+      },
+      "questions_for_founder": [
+        {
+          "dimension": "founder_fit",
+          "question": "Do you have experience working in or running cafes, or a direct way to reach cafe owners in Finland, Sweden or Germany (for example, existing relationships or a channel)?"
+        },
+        {
+          "dimension": "unit_economics",
+          "question": "What monthly price per location do you have in mind for ShiftSwap?"
+        }
+      ],
+      "pivots": [
+        "Collective-agreement-aware rostering for cafes in Sweden or Germany, following Sutja's model of interpreting the Finnish MaRa agreement; the report shows this only for Finland (sutja.fi).",
+        "A simple, flat-priced cafe scheduler for Germany, where DEHOGA counts 11,614 cafés. Papershift adds a EUR 39 monthly base fee, and the Reddit and G2 sources call 7shifts and Deputy expensive.",
+        "Scheduling bundled with POS sales and payroll data for small cafes. Sutja charges EUR 99 per location for this 'Intelligence' tier, which suggests owners pay more for features beyond basic rostering and shift swaps."
+      ]
+    },
+    "keenable": {
+      "units_used": 34,
+      "budget": 40,
+      "searches": 24,
+      "pages_read": 10,
+      "requests": 54,
+      "sources_seen": 181
+    },
+    "llm": {
+      "requests": 13,
+      "input_tokens": 24806,
+      "output_tokens": 24402,
+      "cache_read_input_tokens": 547178,
+      "cache_creation_input_tokens": 86584,
+      "estimated_usd": 1.13,
+      "by_step": {
+        "plan": {
+          "requests": 1,
+          "input_tokens": 2491,
+          "output_tokens": 2969,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0,
+          "estimated_usd": 0.07
+        },
+        "research": {
+          "requests": 10,
+          "input_tokens": 22,
+          "output_tokens": 14885,
+          "cache_read_input_tokens": 547178,
+          "cache_creation_input_tokens": 86584,
+          "estimated_usd": 0.84
+        },
+        "report": {
+          "requests": 1,
+          "input_tokens": 8170,
+          "output_tokens": 1502,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0,
+          "estimated_usd": 0.06
+        },
+        "decision": {
+          "requests": 1,
+          "input_tokens": 14123,
+          "output_tokens": 5046,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0,
+          "estimated_usd": 0.16
+        }
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://sutja.fi/en/staff-scheduling-software",
+        "title": "Staff scheduling software | Sutja",
+        "via": "search",
+        "texts": [
+          "rota in minutes, interprets the MaRa collective agreement and prepares hours\n\nHow much does Sutja cost?\nFree is €0/mo. Roster is €49 per location per month (unlimited locations, teams, shifts and staff, plus payroll integrations) and Roster + Intelligence is €99 per location per month (AI, POS sales, weather forecast and advanced analytics). From the fourth location on, the price per location steps down. Large organizations can get a tailored Enterprise plan. Prices are exclusive of VAT.",
+          "Asked: Can employees swap or trade shifts with each other, and does a manager/owner approve the swap? Quote the page's words.\nAnswer: Can employees swap or trade shifts: \"Employees see their own roster, submit wishes and handle swaps themselves on their phone.\"\nManager/owner approval of the swap: not stated\nOn the page: Employees see their own roster, submit wishes and handle swaps themselves on their phone."
+        ]
+      },
+      {
+        "url": "https://tyovuorolista.fi/en",
+        "title": "Shift scheduling for small businesses | tyovuorolista.fi",
+        "via": "search",
+        "texts": [
+          "schedule by dragging\n\n### How much does this cost?\nPricing is based on the number of employees. You can choose monthly or yearly billing:\n- max. 3 employees: €0 / month or €0 / year\n- max. 20 employees: €18 / month or €144 / year\n- max. 50 employees: €60 / month or €504 / year\n- max. 100 employees: €180 / month or €1440 / year\nYearly billing is cheaper: the annual price equals 8 months of monthly billing (e.g. Normi €18 / month or €144 / year, 8 × €18 = €144).\nVAT is added to all prices."
+        ]
+      },
+      {
+        "url": "https://kelomo.fi/en/ominaisuudet/tyovuorosuunnittelu",
+        "title": "Shift planning | Kelomo",
+        "via": "search",
+        "texts": [
+          "Add-on €3/user/month · for everyone whose shifts are planned\n\nEmployees submit availability and preferences and apply for open shifts. Follow how night, weekend and public-holiday shifts are distributed and how preferences are met over time.\n\n01 Can employees swap shifts with each other?\nYes. Employees can propose a swap for their manager to approve. The agreed change is then reflected in the shared roster."
+        ]
+      },
+      {
+        "url": "https://fiest.io/en/features/shifts",
+        "title": "Restaurant Shift Planning and Staff Scheduling App",
+        "via": "search",
+        "texts": [
+          "days off and offer shifts to colleagues in the Fiest Team app, and you see the hours next to the day's\n\n### A shift they can't make goes to a colleague\nStaff offer a shift to swap or give away, and the change takes effect when a manager approves it.\n\nShift offersSwap a shift with a colleague or give it away. A manager approves the handover, and the rota updates.\n\nYes. Staff offer a shift to swap or give away, and a manager approves the handover in Fiest. The rota updates at the same time."
+        ]
+      },
+      {
+        "url": "https://rota.biz/blog/scheduling-tips/small-cafe-weekly-rota-in-minutes",
+        "title": "Staff Scheduling Software for Small Businesses",
+        "via": "search",
+        "texts": [
+          "Most independent cafe owners we speak to have the same Sunday-night ritual. A laptop on the kitchen table. A paper diary. A team chat with 47 unread messages from baristas asking about next week. A spreadsheet that started clean three months ago and now has merged cells, colour-coded chaos, and a tab called `FINAL_v3_real_USE_THIS`.\n\nsaved. We built **rota** for exactly this kind of small cafe — $29/month for up to 30 staff (or $23/month on annual billing), no per-user fees, no per-location",
+          "Most independent cafe owners we speak to have the same Sunday-night ritual. A laptop on the kitchen table. A paper diary. A team chat with 47 unread messages from baristas asking about next week. A spreadsheet that started clean three months ago and now has merged cells, colour-coded chaos, and a tab called `FINAL_v3_real_USE_THIS`.\n\nA cafe owner doing this manually in a spreadsheet, with a saved skeleton template and standing availability, can hit 15-20 minutes per week. With a scheduling tool"
+        ]
+      },
+      {
+        "url": "https://shiftbuzz.io/for/cafes",
+        "title": "Shift Scheduling for Cafés · ShiftBuzz",
+        "via": "search",
+        "texts": [
+          "A small café runs on four systems nobody chose. Here is where each one goes.\nThe Excel sheet The week, per position\nThe notebook behind the bar Availability and time off\nThe group chat Shifts on every phone\nThe \"can anyone cover?\" call Open shifts and swaps\n\n### Let staff swap\nThey agree it between themselves; you approve.\n\n## The best vendors in your area, in the same app\nOnce your week runs itself, the next thing a café owner spends time on is everyone who supplies it.",
+          "A small café runs on four systems nobody chose. Here is where each one goes.\n\nThe group chat Shifts on every phone\nThe \"can anyone cover?\" call Open shifts and swaps\n\n### See who is available\nStaff keep their own availability current.\n### Let staff swap\nThey agree it between themselves; you approve."
+        ]
+      },
+      {
+        "url": "https://7shifts.com/pricing",
+        "title": "Plans & Pricing",
+        "via": "search",
+        "texts": [
+          "## Premium\nYour complete plan—scheduling, payroll, plus tip and task management.\n### Everything in Pro, and\n- Tip Management\nValued at $49.99\n- Task Management\nValued at $12.99\n- 7shifts Payroll*\nValued at $39.99\n- Permission templates for faster profile creation\n- Advanced hourly labor forecast\n- Advanced labor recommendations\n- Advanced operational insights and reporting\n- Employee Training\nValued at $99.00\n*+$6/mo per employee paid if you pay your team via 7shifts Payroll.",
+          "Monthly Annual\nSave 10% with Annual Billing\n…\n* Availability and time off requests\n## Essentials\nUnlock advanced scheduling and team communication tools.\n$44.99\n$39.99\nPer month/location\nUp to 30 employees\n1-10 locations\n…\nBest value\n## Pro\nCombine advanced scheduling, time clocking, and compliance in one platform.\n$89.99\n$79.99\nPer month/location\nUp to 60 employees\n1-10 locations\n…\n* Manager Log Book\n## Premium\nYour complete plan—scheduling, payroll, plus tip and task management.\n$149.99\n$134.99\nPer month/location\nUnlimited employees\n1-10 locations\nStart free trial\n### Everything in Pro, and\n* Tip Management\nValued at $49.99\n* Task Management\nValued at $12.99\n* 7shifts Payroll*\nValued at $39.99\n* Permission templates for faster profile creation\n* Advanced hourly labor forecast\n* Advanced labor recommendations\n* Advanced operational insights and reporting\n* Employee Training\nValued at $99.00\n*+$6/mo per employee paid if you pay your team via 7shifts Payroll.\nMore than 10 locations?Connect with our sales team for enterprise and franchise quotes\n7shifts Payroll\n$39.99\nPer month/location\nIncluded with premium!\n+ $6 per month/employee paid\nDon't pay for Payroll until your first pay run.\nBook a Payroll demo\n*limited time*\n…\n## 7shifts Payroll\n…\nAutomate tax payments and filings\nUnlimited regular and off cycle runs\nBook a 7shifts Payroll demo\n### $39.99\nPer month/location\n$0 on our Premium plan!\n+ $6/month per employee paid\nBook a 7shifts Payroll demo\n## Tip Management\nCalculate and distribute your team's tips.\n### $49.99\nPer month/location\nAutomatic tip calculation\nTip distribution between or within teams\nMobile tip earning reports for employees\nSend tips to payroll for payment and taxation\n### $49.99\nPer month/location\nManager Log Book\nKeep managers in sync with your customizable digital red book.\n$14.99\nPer month\nPer location\nTask Management\nKeep your team accountable with customizable digital tasks lists you can assign.\n$12.99\nPer month\nPer location\nEmployee Onboarding\nUS only\nGo paperless and securely send, collect, and store onboarding packages for new hires.\n$2.99\nPer onboarding\npackage sent\n## Trusted by 55,000+ restaurants\n…\n##### Free\n#### Essentials\nStarting at\n##### $39.99\n#### Pro\nStarting at\n##### $79.99\n#### Premium\nStarting at\n##### $134.99\n- [x]\n#### Basic Scheduling\nBuild and publish schedules",
+          "Your complete plan—scheduling, payroll, plus tip and task management.\n### Everything in Pro, and\n- Tip Management\nValued at $49.99\n- Task Management\nValued at $12.99\n- 7shifts Payroll*\nValued at $39.99\n- Permission templates for faster profile creation\n- Advanced hourly labor forecast\n- Advanced labor recommendations\n- Advanced operational insights and reporting\n- Employee Training\nValued at $99.00\n*+$6/mo per employee paid if you pay your team via 7shifts Payroll.\nEnterprise/franchise questions or quotes?\n$39.99\nPer month/location\nIncluded with premium!\n+ $6 per month/employee paid\n### $39.99"
+        ]
+      },
+      {
+        "url": "https://hrpresso.com/blog/7shifts-pricing",
+        "title": "7shifts Pricing 2026: Free Comp Plan to Premium, per Location",
+        "via": "search",
+        "texts": [
+          "7shifts is free for one location and 15 staff, then $39.99, $79.99 or $134.99 per location a month billed annually, with headcount caps that set the tier.\n\n### How much does 7shifts cost per location?\nOn annual billing 7shifts costs $39.99 per location a month for Essentials, $79.99 for Pro and $134.99 for Premium; month-to-month billing costs $44.99, $89.99 and $149.99. The Comp plan is free for one location with up to 15 employees, based on the 7shifts pricing page read on 19 October 2026."
+        ]
+      },
+      {
+        "url": "https://kb.7shifts.com/hc/en-us/articles/4417514302995-Set-Up-and-View-Shift-Trading",
+        "title": "Set Up and View Shift Trading",
+        "via": "search",
+        "texts": [
+          "Shift Trading is automatically accessible for 7shifts accounts using the Shift Pool functionality and allows Employees to swap shifts easily with one another. Depending on your account's settings, Admins and Managers can review and approve these trades before they are finalized.\n\npermission, but have the 'Can approve/decline shift pool requests' permission can only approve/deny requests for Employee and Assistant Manager user types.\n*(Assistant Managers can only approve requests for"
+        ]
+      },
+      {
+        "url": "https://www.deputy.com/pricing",
+        "title": "Deputy Pricing - Compare Our Plans & Try For Free — Deputy",
+        "via": "fetch",
+        "texts": [
+          "One solution. Every workforce tool you need.\n### Lite\nEverything you need to get started with scheduling and time tracking\n$5\nper user per month (USD excl. all applicable taxes)\nbilled upfront or in monthly installments\nDeputy AIPrice and availability may change.\n…\n### Core\nMost popular\nAdvanced tools to streamline operations and boost productivity\n$6.50\nper user per month (USD excl. all applicable taxes)\nbilled upfront or in monthly installments\nDeputy AIPrice and availability may change.\n…\n- Customer success manager*\n### Pro\nComplete control with powerful automation, insights, & priority support\n$9\nper user per month (USD excl. all applicable taxes)\nbilled upfront or in monthly installments\nDeputy AIPrice and availability may change.\n…\n- 24/7 Live Chat\n### Lite\nEverything you need to get started with scheduling and time tracking\n$5\nper user per month (USD excl. all applicable taxes)\nbilled upfront or in monthly installments\nDeputy AIPrice and availability may change.\n…\nLet’s design Deputy to fit your business perfectly. Get in touch to find out more.\n## Customize your Deputy plan with our powerful add-ons\n### Deputy Payroll enabled by Paycor\n$8USD (excl. all applicable taxes)per user per month billed monthly + $49 monthly base fee\nPayroll day doesn't have to be the hardest part of your week. Deputy Payroll enabled by Paycor sends your approved times…\nLearn more\n### HR\n$2USD (excl. all applicable taxes)per user per month billed monthly\n**Everything you need to manage your people**\nAttract and track new hires, run paperless onboarding, securely manage documents and leave, gather team feedback, suppor…\nLearn more\n### Messaging+\n$1.95USD (excl. all applicable taxes)per user per month billed monthly\nUpgrade to a richer, more deeply integrated messaging experience. With shift-aware actions, role-based permissions, and …\nLearn more\n### Analytics+\n$1.50USD (excl. all applicable taxes)per user per month billed monthly\nDeputy Analytics+ gives you full control of your data with enterprise-grade customization, additional audit reporting, a…\nLearn more\n## Compare our plans\n…\n### FAQs\n- Do admin users or managers get charged?\nAll users/administrators/supervisors are considered users and will be counted in your total user number.\n- Is there a minimum monthly spend?\nYes - there is a minimum monthly spend of USD $30/AUD $30/GBP £20 per month per invoice on our monthly Lite, Core & Pro plans from September 1, 2025. The minimum monthly spend helps cover our upfront set-up and ongoing support and technology costs. This includes any product demonstrations, training and 24/7 help and support required.\n- When do SMS charges apply? And how much are they?\nSMS charges apply if the SMS message is sent via the Deputy platforms (Web app/iPad/mobile apps). An example of this wou…\nSMS charges vary by country and apply per 160 characters."
+        ]
+      },
+      {
+        "url": "https://help.deputy.com/en/articles/1945580-allow-team-members-to-swap-or-offer-shifts",
+        "title": "Allow Team Members to Swap or Offer Shifts",
+        "via": "search",
+        "texts": [
+          "Shift Swap allows a team member to request one or more of their suitably qualified colleagues work one of their shifts and, in exchange, work one of their colleague's future scheduled shifts.\nDepending on your preference you can require that a manager approve the swap, or you can allow swaps to go through automatically, which makes this a great way to reduce your administrative burden.\n\ntheir manager will need to approve this swap.\nNote:"
+        ]
+      },
+      {
+        "url": "https://planday.com/de/buy-now",
+        "title": "Pricing - Planday",
+        "via": "search",
+        "texts": [
+          "Starter\nBase fee\n........................................................................................................................…\n0,00 $\nPrice per user\n........................................................................................................................…\n2,99 $\nUsers\n........................................................................................................................…\n5 Users\nSubtotal\n........................................................................................................................…\n14,95 $\nTOTAL\n14,95 $\nexcl. VAT"
+        ]
+      },
+      {
+        "url": "https://www.planday.com/pricing/",
+        "title": "Planday Pricing & Plans | Start Managing Smarter from £2.99",
+        "via": "fetch",
+        "texts": [
+          "Page title: Planday Pricing & Plans | Start Managing Smarter from £2.99"
+        ]
+      },
+      {
+        "url": "https://help.planday.com/hc/en-us/articles/207834145-Improving-your-workflow-with-Open-shifts-Shift-requests-and-Shift-swaps",
+        "title": "Improving your workflow with Open shifts, Shift requests, and Shift swaps",
+        "via": "search",
+        "texts": [
+          "In Planday, employees can swap shifts, request open shifts, and offer their shifts to other employees with the right skillset to pick them up. By default, nothing changes without a manager's approval, and with all the day to day administration gathered in one place, the days of messages flying around across different platforms are gone.\n\nthemselves if they are assigned to the same Employee group. By default, a manager has to approve Shift swaps.\n**Shift swaps works as follows:**\n- An"
+        ]
+      },
+      {
+        "url": "https://www.papershift.com/preise",
+        "title": "Schluss mit Zettelchaos & doppelter Arbeit – jetzt Paket buchen",
+        "via": "fetch",
+        "texts": [
+          "## Buchen Sie jetzt das Paket, das am besten zu Ihnen passt\n…\n10 % Rabatt\nCore\nFür Kleinbetriebe, die weg von Zettelwirtschaft wollen\n64,00 €57,60 €pro Monat, Abrechnung jährlich\n**16 Mitarbeiter**\nDigitale Zeiterfassung & Akte\n- Digitale Zeiterfassung via Smartphone / Tablet / Browser\n…\n- Archivierung von Mitarbeitern\n- DSGVO-konforme Datenspeicherung (EU-Hosting)\n- Basis-Rechtesystem\nZzgl. 39,00 € pro Monat Grundgebühr, zzgl. MwSt.\nEmpfohlenPremium\nFür wachsende Teams, die Struktur & Planung brauchen\n96,00 €86,40 €pro Monat, Abrechnung jährlich\n**16 Mitarbeiter**\nIntelligente Dienstplanung\n- Alle CORE Features\n…\n- Individuelle Arbeitszeitmodelle\n- Mehr-Standort-Planung\n- Erweiterte Pausenlogik\nZzgl. 39,00 € pro Monat Grundgebühr, zzgl. MwSt.\nProfessional\nFür komplexe Betriebe mit hohem Automatisierungsbedarf\n144,00 €129,60 €pro Monat, Abrechnung jährlich\n**16 Mitarbeiter**\nVollautomatisierung & Orga\n- Alle PREMIUM Features\n…\n- Erweiterte Rollen & Rechte\n- Änderungs-Historie (Revisionssicherheit)\n- Standort-Vorlagen (ideal bei vielen Filialen)\nZzgl. 39,00 € pro Monat Grundgebühr, zzgl. MwSt.\n* Jahres-Abo mit monatlicher oder jährlicher Abrechnung.\n## Was passiert nach Abschluss der Buchung?\n### Bestätigung\n…\n### Unsere Supportoptionen im Überblick\nBasic\ninkl. digitales Onboarding\n39 €pro Monat\n- 24/7 Mail-Support\n- Online-Helpdesk\n- Telefonischer Support (11:00–15:00 Uhr)\n- Pflichtbestandteil jedes Pakets\nPlus\ninkl. persönliches Onboarding\n99 €pro Monat\n- 24/7 Mail-Support\n- Online-Helpdesk\n- Telefonischer Support (10:00–16:00 Uhr)\n…\n- Backup-Feature\nExpert\ninkl. Premium Onboarding\n399 €pro Monat\n- 24/7 Mail-Support\n- Online-Helpdesk\n- Telefonischer Support (09:00–17:00 Uhr)"
+        ]
+      },
+      {
+        "url": "https://help.papershift.com/de/erste-schritte/012",
+        "title": "Bewerben, Verfügbarkeiten und Schichten tauschen – eine Übersicht",
+        "via": "search",
+        "texts": [
+          "Du kannst Dich aktiv auf Schichten bewerben und Deinem\n\n### **Schichttausch**\nWenn Du eine eingeteilte Schicht nicht übernehmen kannst, kannst Du sie mit einem Kollegen tauschen (sofern Dein Admin dies erlaubt).\n- **Kurze Anleitung:** Klicke auf die eingeteilte Schicht und wähle die Option zum Tausch. Dein Kollege kann diese Schicht übernehmen.\n- **Detaillierte Infos:** Weitere Details findest Du im Artikel: [Schichttausch](https://help.papershift.com/schichtplanung/305?hsLang=de)."
+        ]
+      },
+      {
+        "url": "https://mordorintelligence.com/industry-reports/europe-workforce-management-software-market-industry",
+        "title": "Europe Workforce Management Software Market Size & Share Analysis - Growth Trends and Forecast (2026 - 2031)",
+        "via": "search",
+        "texts": [
+          "| 2020 - 2031 |\n|---|---|\n| Forecast Data Period | 2026 - 2031 |\n| Base Year Market Size (2025) | USD 2.66 Billion |\n| Market Size (2026) | USD 2.89 Billion |\n| Market Size (2031) | USD 4.34 Billion |\n| Growth Rate (2026 - 2031) | 8.48 % |\n| Market Concentration | Medium |\n\nThe Europe Workforce Management Software Market size in 2026 is estimated at USD 2.89 billion, growing from 2025 value of USD 2.66 billion with 2031 projections showing USD 4.34 billion, growing at 8.48% CAGR over 2026-2031."
+        ]
+      },
+      {
+        "url": "https://reddit.com/r/smallbusiness/comments/1pnis78/i_thought_i_was_saving_money_sticking_with",
+        "title": "I thought I was saving money sticking with WhatsApp for scheduling—now it’s costing me 5+ hours a week.",
+        "via": "search",
+        "texts": [
+          "As a small cafe owner, I always avoided the expensive scheduling apps like Deputy and 7Shifts. Seemed like overkill.\nMy system for 12 part-timers has been a static Excel sheet pinned up, and all swaps and sick calls go into a shared staff WhatsApp group.\n\nby unrelated stuff you probably should consider\n\nI finally caved and got When I Work for like $30/month - sounds expensive but literally saves me 4+ hours a week. Staff can swap shifts themselves and I just get a notification to approve it"
+        ]
+      },
+      {
+        "url": "https://g2.com/products/7shifts/reviews?filters%5Bnps_score%5D%5B%5D=1&filters%5Bnps_score%5D%5B%5D=2&filters%5Bnps_score%5D%5B%5D=3",
+        "title": "The G2 on 7shifts",
+        "via": "search",
+        "texts": [
+          "tasks efficiently. Review collected by and hosted on G2.com.\nWhat do you dislike about 7shifts?\nI think the payroll services could be improved, in terms of end of year tax forms, things like that. As well as how they run payroll for more complicated situations, such as deductions, things like\n\nWhat do you dislike about 7shifts?\nExpensive pricing, poor support as of the last 6-12 months, scheduling software not as easy to use as other platforms Review collected by and hosted on G2.com."
+        ]
+      },
+      {
+        "url": "https://dehoga.de/zahlen-fakten/anzahl-der-unternehmen",
+        "title": "Deutscher Hotellerie- und Gastronomieverband e.V. (DEHOGA Bundesverband): Anzahl der Unternehmen",
+        "via": "search",
+        "texts": [
+          "| Cafés | 11.614 | 11.153 | 10.679 | 9.898 | 10.603 | 11.761 | 11.666 | 11.608 | 11.487 |",
+          "Asked: How many cafés (Cafés / kaféer) are counted, for which year, and what is the source? Quote the sentence or table row with the number and the year headers.\nAnswer: Number of cafés counted for each year (header and row):\n\"| Betriebsart | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 |\"\n\"| Cafés | 11.614 | 11.153 | 10.679 | 9.898 | 10.603 | 11.761 | 11.666 | 11.608 | 11.487 |\"\n\nSource:\n\"Quelle: Statistisches Bundesamt, aktuelle Umsatzsteuerstatistik 2024 (veröffentlicht März 2025)\"\nOn the page: | Betriebsart | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 |\n| Cafés | 11.614 | 11.153 | 10.679 | 9.898 | 10.603 | 11.761 | 11.666 | 11.608 | 11.487 |\nQuelle: Statistisches Bundesamt, aktuelle Umsatzsteuerstatistik 2024 (veröffentlicht März 2025)"
+        ]
+      },
+      {
+        "url": "https://igdrasil.se/resurser/forskning/foretagsdatabasen/restauranger-catering-och-barer",
+        "title": "Restauranger, catering och barer: antal företag i Sverige",
+        "via": "search",
+        "texts": [
+          "| SCB:s benämning: Restaurang-, catering-\n\nDen 25 nov 2026 fanns 29 716 registrerade och aktiva företag inom restauranger, catering och barer i Sverige enligt SCB:s Företagsdatabas: 29 716 restauranger, catering och barer (SNI 56). Det är 2.2 % av alla företag i registret.\nVad detta täcker. Varje registrerat och aktivt företag i SCB:s Företagsdatabas, räknat mot SCB:s eget register-API. Endast antal; ingen data på företagsnivå publiceras. Insamlat via SCB Näringslivsregistret count API.",
+          "Vad detta täcker. Varje registrerat och aktivt företag i SCB:s Företagsdatabas, räknat mot SCB:s eget register-API. Endast antal; ingen data på företagsnivå publiceras. Insamlat via SCB Näringslivsregistret count API."
+        ]
+      },
+      {
+        "url": "https://bazy.biz/en/countries/finland/cafes",
+        "title": "Cafés in Finland: list and database | bazy.biz",
+        "via": "search",
+        "texts": [
+          "## How many cafés are there in Finland?\nAccording to Eurostat, Structural business statistics, there were 10,284 enterprises in Finland under NACE 56.10 in 2024.\nThey belong to the sector “Accommodation and food service”, which had 16,878 companies in Finland (3.5% of all companies).\nClassification: NACE 56.10, division 56, Food and beverage service activities. [Eurostat, Structural business statistics](https://ec.europa.eu/eurostat/databrowser/view/sbs_ovw_act/default/table)"
+        ]
+      },
+      {
+        "url": "https://svenskafik.se",
+        "title": "Svenskafik - Kaféer i hela Sverige",
+        "via": "search",
+        "texts": [
+          "Svenskafik samlar 6 675 kaféer, bagerier och konditorier i 1 090 orter över hela Sverige."
+        ]
+      },
+      {
+        "url": "https://mahdollisuuksienala.fi/tyollistavyys",
+        "title": "Työllistävyys — Mahdollisuuksien ala",
+        "via": "search",
+        "texts": [
+          "#### **Toimiala työllistää paljon nuoria: monille nuorille kahvilat ja pikaruokaravintolat ovat ponnahduslauta työelämään. Työntekijöistä noin 30 % on alle 26-vuotiaita.**\n\n#### Vuonna 2024 Suomessa oli 13 449 ravintolaa, joilla oli yhteensä 17038 toimipaikkaa. Puolet koko matkailutoimialan työllisistä työskentelee ravitsemistoiminnassa."
+        ]
+      }
+    ],
+    "checks": {
+      "records_accepted": 28,
+      "records_rejected": [],
+      "answers_not_matching_page": []
+    },
+    "research_stopped_at_turn_cap": false,
+    "config": {
+      "model": "claude-opus-5-5",
+      "effort": {
+        "plan": "medium",
+        "research": "medium",
+        "report": "medium",
+        "decision": "high"
+      },
+      "keenable": {
+        "budget": 40,
+        "searchMaxResults": 8,
+        "snippetMaxLength": 500,
+        "answerMaxChars": 1500,
+        "pricePassageChars": 5000,
+        "maxUrlsPerRead": 5,
+        "maxConcurrent": 4,
+        "minSearchesBeforeEmptySpace": 4
+      },
+      "maxResearchTurns": 30,
+      "coverage": {
+        "minCompetitors": 5,
+        "minCompetitorsWithPricing": 3,
+        "minMarketSizeFigures": 1
+      },
+      "rubric": {
+        "targetGrossMargin": 0.7,
+        "minPricePoints": 2,
+        "crowdedAt": 5,
+        "strongRivalsAt": 2,
+        "freeOnlyAt": 3,
+        "maxGoalShare": {
+          "TAM": 0.02,
+          "SAM": 0.1,
+          "SOM": 1
+        },
+        "minPassedChecks": 3,
+        "maxUnknownDimensions": 2,
+        "optionalDimensions": [
+          "founder_fit"
+        ],
+        "usdPer": {
+          "USD": 1,
+          "EUR": 1.1,
+          "GBP": 1.3,
+          "SEK": 0.1,
+          "NOK": 0.095,
+          "DKK": 0.147
+        }
+      },
+      "maxRounds": 3
+    }
+  }
+}

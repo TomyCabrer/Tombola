@@ -1,0 +1,81 @@
+
+== plan
+
+== research
+  search: 7shifts official pricing -> 8 results
+  search: Shift scheduling where staff swap shifts among themselves Finland market size methodology -> 8 results
+  search: Owners of small cafes build the weekly rota in spreadsheets and group chats and Spreadsheets and WhatsApp groups alternative workflows -> 8 results
+  search: Shift scheduling where staff swap shifts among themselves Owners of independent cafes competing products -> 8 results
+  search: Shift scheduling where staff swap shifts among themselves Finland plans and fees -> 8 results
+  search: Shift scheduling where staff swap shifts among themselves Owners of independent cafes category terminology -> 8 results
+  search: Owners of small cafes build the weekly rota in spreadsheets and group chats and Owners of independent cafes comparable providers -> 8 results
+  search: Owners of small cafes build the weekly rota in spreadsheets and group chats and Owners of independent cafes customer spending case study -> 8 results
+  search: Spreadsheets and WhatsApp groups Owners of independent cafes substitutes and workarounds -> 8 results
+  read 4 page(s): price passages, word for word
+  + signal: A small cafe owner with 12 part-timers reports paying about $30/month for When I Work, which lets st
+  + competitor: Sutja
+  + competitor: tyovuorolista.fi
+  + competitor: Kelomo
+  + competitor: Fiest
+  + competitor: Rota (rota.biz)
+  + competitor: ShiftBuzz
+  search: Eurostat structural business statistics number of enterprises NACE I56.30 beverage serving activities Finland Sweden Germany by employee size class -> 8 results
+  search: Statistics Finland number of cafes and coffee shops enterprises TOL 56.30 -> 8 results
+  search: SCB antal företag SNI 56.30 barer och kaféer Sverige -> 8 results
+  search: Destatis Anzahl Cafés Unternehmen Deutschland WZ 56.30 Ausschank von Getränken Cafés -> 8 results
+  + competitor: 7shifts
+  + competitor: Deputy
+  + competitor: Planday
+  + competitor: Papershift
+  read 2 page(s): How many cafés (Cafés / kaféer) are counted, for which year, and what is the sou
+  search: 7shifts shift trade employees swap shifts manager approval feature -> 8 results
+  search: kahviloiden määrä Suomessa kahvilat yritykset lukumäärä -> 8 results
+  search: Planday Schichttausch Mitarbeiter tauschen Schichten Manager genehmigt -> 8 results
+  + competitor: 7shifts
+  + competitor: Planday
+  + customer_count: 11614 Cafés (Betriebsart), taxable enterprises per Umsatzsteuerstatistik in Germany (industry_body)
+  + customer_count: 29716 Restaurants, catering and bars (SNI 56), registered active companies in Sweden (commercial_dir
+  + customer_count: 10284 Enterprises under NACE 56.10 (restaurants and mobile food service, incl. cafés), per Eurostat 
+  search: Deputy shift swap employees swap shifts manager approval help article -> 8 results
+  search: antal kaféer i Sverige caféer konditorier antal företag -> 8 results
+  search: employee scheduling software market size Europe report -> 8 results
+  search: kahvila-baarit toimiala 56302 yritysten lukumäärä Tilastokeskus -> 8 results
+  search: Papershift Schichttausch Mitarbeiter tauschen Schichten Genehmigung -> 8 results
+  + competitor: Deputy
+  + competitor: Papershift
+  + market_size: TAM 2660000000 USD (2025)
+  + signal: 7shifts states it is trusted by more than 55,000 restaurants.
+  read 1 page(s): How many companies are 'Kaféer och konditorier' in Sweden, for which year, and f
+  search: "56302" kahvilat ja kahvibaarit yrityksiä Suomessa lukumäärä -> 8 results
+  search: Planday Deputy 7shifts review too expensive small cafe per user pricing complaint -> 8 results
+  + signal: A G2 reviewer of 7shifts names expensive pricing among their dislikes.
+  + customer_count: 6675 Cafés, bakeries and konditorier listed in Sweden (commercial_directory)
+  read 2 page(s): Can employees swap or trade shifts with each other, and does a manager/owner app
+  search: MaRa kahviloita Suomessa lukumäärä kahvilat toimipaikat tilasto -> 8 results
+  + competitor: Sutja
+  + competitor: tyovuorolista.fi
+  read 1 page(s): How many enterprises or establishments are cafés (kahvilat, baarit ja kahvilat, 
+  + customer_count: 13449 Restaurant enterprises (ravintolat, all food service incl. cafés) in Finland (industry_body)
+  + unknown: Café-only enterprise counts for Finland (TOL 56302 Kahvilat) and Sweden (SNI 2025 puts cafés inside 
+  + unknown: Share of cafés that are independent single-location businesses (vs chains) in Finland, Sweden or Ger
+  + unknown: Pricing and swap features of Caspeco, Quinyx, Tamigo, Staffomatic, Shiftbase, Homebase, Sling, Conne
+
+== report
+
+== decision
+
+Wrote out/v1-run1.json
+  market              pass
+  competition         weak
+  differentiation     fail
+  unit_economics      pass
+  willingness_to_pay  pass
+  founder_fit         unknown
+  [fail] What you name as the difference, "Staff arrange shift swaps among themselves and the owner only approves them", is already offered by Sutja, Kelomo, Fiest, ShiftBuzz and 4 more, and the evidence shows no gap to move into.
+      advice: It would take a different customer or a different problem, not an adjustment to this idea.
+  [weak] 10 direct competitors, 1 of them established or funded (7shifts), and the evidence shows no clear gap they leave open.
+      advice: Expect to win customers from them one at a time: start with the narrowest segment where you can be the obvious choice.
+  [unknown] The profile does not say what edge the founder has.
+      advice: Say what gives you an edge, or bring in someone who has it.
+
+Verdict: no, passed 3 of 6 checks -> iterate (weak_idea) | coverage met | Keenable 34/40 units (54 requests) | checks: 28 records accepted, 0 rejected, 0 reader answers not matching their page | LLM 13 requests, 659k in / 24k out, about $1.13 (plan $0.07, research $0.84, report $0.06, decision $0.16)

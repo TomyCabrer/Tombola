@@ -1,0 +1,115 @@
+
+== plan
+
+== research
+
+-- scout: up to 25 units, open: founder's difference, customer size, regulation
+  search [founder's difference, program]: shift scheduling for cafes one flat price per location no per-user fees price locked for life -> 8 results, 8 new
+  search [founder's difference, program]: työvuorosuunnittelu kahvilaan kiinteä hinta per toimipiste ei käyttäjäkohtaisia maksuja hinta ei nouse -> 8 results, 8 new
+  search [founder's difference, program]: schemaläggning för kaféer fast pris per enhet inga avgifter per användare låst pris -> 8 results, 8 new
+  search [founder's difference, program]: Dienstplan für Cafés Pauschalpreis pro Standort keine Kosten pro Mitarbeiter Preisgarantie -> 8 results, 8 new
+  search [founder's difference, program]: restaurant staff scheduling unlimited employees under 20 euros per month per location -> 8 results, 6 new
+  search [founder's difference, program]: free employee scheduling app for small cafes unlimited staff -> 8 results, 5 new
+  search [founder's difference, program]: staff scheduling software for cafes flat monthly price per location unlimited employees -> 8 results, 6 new
+  search [market size, program]: MaRa ravintolayritysten määrä kahvilat kokoluokittain -> 8 results, 8 new
+  search [founder's difference, program]: vuorosuunnittelu kahvilalle kiinteä kuukausihinta per toimipiste rajaton määrä työntekijöitä -> 8 results, 4 new
+  search [market size, program]: Kahvilat ja kahvibaarit TOL 56302 toimipaikkojen lukumäärä Tilastokeskus StatFin -> 8 results, 8 new
+  search [founder's difference, program]: schemaläggning för kafé och restaurang fast pris per enhet obegränsat antal anställda -> 8 results, 6 new
+  search [founder's difference, program]: scheduling software price lock guarantee your price never increases small business -> 8 results, 8 new
+  search [market size, program]: Cafés Deutschland Anzahl Unternehmen nach Beschäftigtengrößenklassen Destatis WZ 56.10 -> 8 results, 8 new
+  search [founder's difference, program]: Dienstplan App für Cafés Festpreis pro Standort unbegrenzte Mitarbeiter -> 8 results, 4 new
+  search [founder's difference, program]: free shift scheduling app small restaurant team up to 10 employees -> 8 results, 7 new
+  + competitor: SavorCrew
+  + competitor: VidiClock
+  + competitor: Olbrio
+  + competitor: Venheim
+  + competitor: Takt
+  + competitor: Gastro Cockpit
+  + competitor: GastroLogix
+  + competitor: ShiftPriority
+  + competitor: Onboard Staff
+  + competitor: SuperHoreca
+  + competitor: Served
+  + competitor: tischlein
+  + competitor: AORA
+  + competitor: Squadra
+  + competitor: SnapRota
+  + competitor: Restaurangboken
+  + competitor: tyovuorolista.fi
+  + competitor: Din Personal
+  + competitor: TidLog
+  + competitor: Smartplan
+  + competitor: Mittpass
+  + competitor: Schemo
+  + competitor: Homebase
+  + competitor: Shiftrio
+  + competitor: InShift
+  + competitor: TeamUltim
+  + competitor: Staffomatic
+  + competitor: Ordio
+  + competitor: Shiftbase
+  + competitor: Seamlr
+  + competitor: Schedules Made Simple
+  + customer_count: 1015 Kahvilat ja kahvibaarit (TOL 56302) yritykset in Finland (estimate)
+  + signal: SavorCrew sells restaurant/venue scheduling at $9.99 per venue, not per employee, and promises the s
+  + signal: German VidiClock offers a 19 € flat monthly Starter 'for the small café' (up to 10 active staff) wit
+  + signal: German Olbrio sells its gastronomy scheduling module at 19 € per business per month regardless of em
+  search [market size]: Antal företag inom SNI 56.103 kaféverksamhet efter storleksklass SCB -> 8 results, 8 new
+  search [customer size]: durchschnittliche Zahl der Beschäftigten pro Café in Deutschland -> 8 results, 7 new
+  search [regulation]: työvuoroluettelo ilmoitettava viikkoa etukäteen muuttaminen työaikalaki ravintola-ala TES -> 8 results, 8 new
+  x rejected customer_size: 7.5 average employees per café (citing Destatis 2014) in Germany
+      Rejected: the quote does not state 7.5 in digits. Quote the words that give the figure, and record it exactly as they state it, without averaging or rounding.
+  + signal: Finland's labour inspectorate (Työsuojelu) states the shift list must be delivered at least a week b
+  search [regulation]: Dienstplan Gastronomie Ankündigungsfrist vier Tage Arbeit auf Abruf Schichttausch Arbeitszeiterfassung Pflicht -> 8 results, 8 new
+  search [regulation]: Restaurangavtalet Visita HRF schema anslås två veckor i förväg ändring av arbetstidsschema -> 8 results, 8 new
+  search [market size]: antal företag kaféverksamhet SNI 56.103 i Sverige -> 8 results, 6 new
+  + customer_size: 7 average employees per café (citing Destatis 2014) in Germany
+  + signal: Swedish hospitality union HRF tells workers under the Visita agreement that the schedule must be giv
+  + signal: German trade publication HOGAPAGE explains the statutory four-day notice applies only to on-call wor
+  + signal: A German template site notes the rota does not replace recording actual working time (§ 17 MiLoG), s
+  + customer_count: 29698 Restaurants, catering and bars (SNI 56), active companies in SCB's Företagsdatabasen in Sweden
+  + unknown: Café-only company count for Sweden from SCB (SNI 2025 places cafés inside 56110 Restaurangverksamhet
+   scout done: 21 of 25 units, 42 records, 8 turns
+
+== report
+
+== decision
+
+Wrote examples/staged/shiftswap-round2-scout.json
+
+Evidence, by kind:
+  competitors          strong  covered        44 recorded, 5 asked for
+  pricing              strong  covered        prices for 32 of 44 competitors, 3 asked for
+  founder's difference medium  covered        28 of 44 products checked for it, 12 searches for who already offers it
+  customer pain        medium  covered        6 facts from 1 independent site and 4 vendor sites
+  substitutes          strong  covered        2 facts from 1 independent site and 1 vendor site
+  paying customers     medium  covered        2 facts from 1 independent site and 1 vendor site
+  market size          strong  covered        target customers counted in 3 of 3 geographies, 1 published market figure
+  customer size        medium  covered        2 sourced sizes of a typical customer
+  distribution         medium  covered        2 facts from 0 independent sites and 2 vendor sites
+  regulation           strong  covered        4 facts from 4 independent sites
+  category wording     medium  covered        2 facts from 2 independent sites
+  research stopped: covered (stages: scout)
+
+Claims:
+  C1 under_evidenced  Owners of independent cafes in Finland, Sweden and Germany spend meaningful time every week building rotas and
+  C3 no_evidence      Independent cafe owners turn down or leave existing scheduling tools such as 7shifts, Deputy or Planday mainly
+  C9 contradicted     No scheduling tool sold to independent cafes in Finland, Sweden or Germany already offers one flat price per l
+  C4 under_evidenced  Small cafes pay or would pay a monthly per-location price for scheduling well above the EUR 3.5 per location h
+  C5 no_evidence      There are tens of thousands of independent, single-site cafes with employees across Finland, Sweden and German
+  C6 under_evidenced  Independent cafes can be reached at practical cost through POS app marketplaces, payroll partners, trade assoc
+  C7 supported        Working time rules and collective agreements in Finland, Sweden and Germany allow a simple tool to publish rot
+  C8 not_searchable   Independent cafe owners would switch from free WhatsApp and spreadsheets and buy this product from this founde
+
+  market              pass
+  competition         weak
+  differentiation     fail
+  unit_economics      pass
+  willingness_to_pay  pass
+  founder_fit         pass
+  [fail] What you name as the difference, "one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays", is already offered by SavorCrew, and the evidence shows no gap to move into.
+      advice: It would take a different customer or a different problem, not an adjustment to this idea.
+  [weak] 43 direct competitors, 1 of them established or funded (Finago Maraplan), and the evidence shows no clear gap they leave open.
+      advice: Expect to win customers from them one at a time: start with the narrowest segment where you can be the obvious choice.
+
+Verdict: no, passed 4 of 6 checks -> iterate (weak_idea) | confidence high | coverage met | Keenable 21/100 units (21 requests) | checks: 42 records accepted, 1 rejected, 0 reader answers not matching their page | LLM 11 requests, 657k in / 42k out, about $1.68 (plan $0.18, research $1.02, report $0.19, decision $0.29)

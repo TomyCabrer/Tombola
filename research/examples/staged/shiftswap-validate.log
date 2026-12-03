@@ -1,0 +1,194 @@
+
+== plan
+
+== research
+
+-- scout: up to 25 units, open: competitors, pricing, founder's difference, customer pain, substitutes, paying customers, market size, customer size, distribution, regulation, category wording
+  search [founder's difference, program]: shift scheduling app for cafes where staff swap shifts themselves and the owner just approves -> 8 results, 8 new
+  search [founder's difference, program]: kahvilan työvuorosovellus jossa työntekijät vaihtavat vuoroja keskenään ja esihenkilö vain hyväksyy -> 8 results, 8 new
+  search [founder's difference, program]: schemaapp för kaféer där personalen byter pass själva och ägaren bara godkänner -> 8 results, 8 new
+  search [founder's difference, program]: Dienstplan App fürs Café Mitarbeiter tauschen Schichten selbst Inhaber genehmigt nur -> 8 results, 8 new
+  search [founder's difference, program]: free shift swap app for small cafe teams with manager approval -> 8 results, 4 new
+  search [founder's difference, program]: cheap shift trading app for independent coffee shops per location pricing -> 8 results, 7 new
+  search [competitors, program]: shift scheduling app for small cafes where employees swap shifts and manager approves -> 8 results, 3 new
+  search [substitutes, program]: cafe owner managing staff rota with WhatsApp group and spreadsheet -> 8 results, 7 new
+  search [market size, program]: kahviloiden lukumäärä Suomessa Tilastokeskus yritykset toimiala -> 8 results, 8 new
+  search [competitors, program]: työvuorosuunnittelu sovellus kahvilaan ja ravintolaan -> 8 results, 8 new
+  search [competitors, program]: schemaläggning app för kaféer och restauranger personal -> 8 results, 7 new
+  search [competitors, program]: Dienstplan App für Cafés und Gastronomie kleine Betriebe -> 8 results, 7 new
+  search [founder's difference, program]: työntekijät vaihtavat vuoroja keskenään esimies hyväksyy sovellus -> 8 results, 4 new
+  search [substitutes, program]: Dienstplan Vorlage Excel kostenlos Café WhatsApp Gruppe Schichten -> 8 results, 8 new
+  search [market size, program]: antal kaféer och konditorier i Sverige SCB företagsstatistik -> 8 results, 8 new
+  + competitor: Shiftrio
+  + competitor: Kronto
+  + competitor: InShift
+  + competitor: SnapRota
+  + competitor: Tuntivo
+  + competitor: Smartplan
+  + competitor: Plaana
+  + competitor: Workfeed
+  + competitor: Mittpass
+  + competitor: Personalappen
+  + competitor: Kvittia
+  + competitor: Schemo
+  + competitor: Din Personal
+  + competitor: Tiemdo
+  + competitor: Kairos Dienstplan
+  + competitor: Shiftbase
+  + competitor: Horella
+  + competitor: ShiftPriority
+  + competitor: Kandiflow
+  + competitor: Homebase
+  + competitor: 7shifts
+  + competitor: tyovuorolista.fi
+  search [market size]: Anzahl Cafés in Deutschland Unternehmen Statistik Destatis WZ 56.30 Ausschank Cafés -> 8 results, 8 new
+  search [customer pain]: Café Inhaber Erfahrung Schichttausch WhatsApp Gruppe Chaos Dienstplan Forum -> 8 results, 8 new
+  + customer_count: 4458 Kahvilat (cafés) listed companies in Finland (commercial_directory)
+  + customer_count: 6675 kaféer, bagerier och konditorier in Sweden (commercial_directory)
+  + customer_count: 29716 Restaurang-, catering- och barverksamhet (SNI 56) företag in Sweden (commercial_directory)
+  + customer_count: 22500 Cafés (Firmen der Branche Café) in Germany (commercial_directory)
+  + competitor: Staffomatic
+  + signal: A hospitality guide (toonio, a scheduling vendor) describes WhatsApp groups used for staff schedules
+  + signal: Free Excel/PDF Dienstplan templates for cafés and gastronomy are widely offered without sign-up in G
+  read 1 page(s): For the row 'Cafés' (11.614 ...), which year does each column refer to, and what
+  read 2 page(s): price passages, word for word
+  + signal: Finnish comparison publisher People Managing People calls the category 'työntekijöiden työvuorosuunn
+  + signal: Finnish comparison site businesswith.fi lists the category as 'työvoiman hallintaohjelmistot' (workf
+  + signal: A Shiftbase-sponsored Reddit story describes a 14-employee restaurant owner spending 3 hours on Sund
+  + signal: Finnish shift planner tyovuorolista.fi is sold through the Finago Procountor Store and integrates wi
+  search [market size]: employee scheduling software market size global USD billion report -> 8 results, 8 new
+  + customer_count: 11614 Cafés (Unternehmen, Umsatzsteuerstatistik) in Germany (industry_body)
+  + market_size: TAM 567780000 USD (2025)
+  + competitor: Planday
+  search [customer size]: Beschäftigte je Unternehmen Cafés Deutschland durchschnittlich Mitarbeiter pro Café -> 8 results, 7 new
+  search [customer size]: genomsnittligt antal anställda per kafé Sverige småföretag kaféer konditorier statistik -> 8 results, 6 new
+  + customer_size: 9.1 Beschäftigte je Unternehmen, Restaurants, Imbisse und Cafés (WZ 56.10) in Germany
+  + customer_size: 2 employees per company, Swedish restaurant businesses (restaurangverksamhet), median in Sweden
+  + customer_count: 25602 Restaurangverksamheter (enheter) in Sweden (industry_body)
+  + competitor: Nostradamus
+  + signal: Local-language products in all three markets already let staff swap shifts among themselves with onl
+  + unknown: Count of café businesses in Sweden alone from SCB or Visita (SCB code 56.10 lumps cafés with restaur
+  + unknown: Independent (non-vendor) owner voices on swap requests and on why cafés stay with WhatsApp/Excel; on
+  + unknown: Non-vendor statement of what a small café pays for scheduling software; not searched yet in this sta
+  + unknown: Rules in Finland, Sweden and Germany on publishing and changing work schedules (and German time reco
+   scout done: 23 of 25 units, 45 records, 8 turns (stopped: tool_use)
+
+-- validate: up to 42 units, open: paying customers, regulation
+  search [substitutes, program]: työvuorolista pohja excel ravintola ilmainen -> 8 results, 8 new
+  search [customer pain, program]: Shiftbase reviews small cafe restaurant too expensive complicated -> 8 results, 8 new
+  search [paying customers, program]: how much do small restaurants spend on scheduling software per month survey -> 8 results, 8 new
+  search [founder's difference, program]: Planday shift swap between employees manager approval -> 8 results, 8 new
+  search [paying customers, program]: hospitality workforce scheduling company number of customers revenue funding round -> 8 results, 8 new
+  search [market size, program]: Anzahl Cafés in Deutschland Destatis DEHOGA Unternehmen Statistik -> 8 results, 4 new
+  search [customer pain, program]: Homebase reviews small cafe restaurant too expensive complicated -> 8 results, 8 new
+  search [substitutes, program]: schema mall excel gratis restaurang personal -> 8 results, 8 new
+  search [market size, program]: share of independent cafes versus coffee chains Germany Nordics market report -> 8 results, 8 new
+  search [founder's difference, program]: Planday available in Finnish Swedish German language and countries -> 8 results, 8 new
+  search [customer pain, program]: 7shifts reviews small cafe restaurant too expensive complicated -> 8 results, 8 new
+  search [founder's difference, program]: personalen byter pass med varandra chefen godkänner app -> 8 results, 7 new
+  search [founder's difference, program]: Mitarbeiter tauschen Schichten selbst Chef gibt frei App Gastronomie -> 8 results, 5 new
+  search [customer pain, program]: Staffomatic reviews small cafe restaurant too expensive complicated -> 8 results, 8 new
+  search [founder's difference, program]: restaurant shift scheduling startup shut down or pivoted away from small restaurants -> 8 results, 8 new
+  search [customer pain, program]: Shiftbase Erfahrungen Bewertung kleines Café -> 8 results, 3 new
+  search [customer pain, program]: Shiftrio reviews small cafe restaurant too expensive complicated -> 8 results, 7 new
+  search [customer pain, program]: Planday reviews small cafe restaurant too expensive complicated -> 8 results, 8 new
+  + signal: An autopsy of YC-backed Staffjoy says small restaurant owners would not pay its $99/month scheduling
+  + signal: HR pricing publisher hrpricing.com estimates a 10-staff restaurant pays $0 to $50 a month for schedu
+  + signal: A Reddit poster running a 28-person cafe says they moved from Shiftbase's free plan to the Basic pla
+  + signal: A Reddit poster running a small chain of cafes in Germany says scheduling in Excel and WhatsApp is a
+  + signal: A Reddit user with cafes in Germany and Belgium says they left WhatsApp and spreadsheets for Shiftba
+  + signal: A Trustpilot reviewer calls Planday an overcomplicated and expensive system that they cancelled befo
+  + signal: A small restaurant owner on Reddit says they left Homebase because time-off requests need its pricie
+  + signal: G2 review summary says users find 7shifts expensive because essential features are now paywalled.
+  read 4 page(s): price passages, word for word
+  search [regulation]: työaikalaki työvuoroluettelo laadittava ja annettava tiedoksi viikkoa ennen, muuttaminen työntekijän suostumuksella -> 8 results, 8 new
+  search [regulation]: Visita HRF gästabud kollektivavtal arbetsschema ska anslås senast två veckor ändring av schema byte av pass -> 8 results, 8 new
+  search [regulation]: Arbeitszeiterfassung Pflicht Gastronomie Mindestlohngesetz Aufzeichnungspflicht Dienstplan Änderung Ankündigungsfrist vier Tage -> 8 results, 8 new
+  + competitor: Schemo
+  + competitor: Tuntivo
+  + competitor: Shiftrio
+  + signal: Finnish union Tehy states that under the Working Hours Act the shift list must be given a week ahead
+  + signal: The Swedish Visita–HRF hospitality collective agreement lets employer and employee agree to swap wor
+  + signal: HRF's Swedish serving agreement requires new or changed schedules to be set after consultation and p
+  + signal: In Germany, hospitality falls under § 2a SchwarzArbG, so § 17 MiLoG requires start, end and duration
+  + signal: Finnish employee portal tyotutka.fi says a published shift list may be changed only with the employe
+  + competitor: Planday
+  search [market size]: Tilastokeskus kahvilat ja kahvibaarit toimipaikat yritykset lukumäärä henkilöstö toimiala 56302 -> 8 results, 7 new
+  + competitor: ShiftPriority
+  read 4 page(s): price passages, word for word
+  read 1 page(s): How many enterprises (yritykset) or establishments (toimipaikat) are in Finnish 
+  search [market size]: hur många kaféer finns det i Sverige antal kaféer statistik -> 8 results, 5 new
+  ! reader answer not matching page https://julkaisut.valtioneuvosto.fi/server/api/core/bitstreams/bab4a84: "563 Baarit ja kahvilat"
+  + competitor: Staffomatic
+  + competitor: Smartplan
+  + competitor: InShift
+  + competitor: Kronto
+  + unknown: Count of café businesses alone in Sweden: SCB counts cafés inside 56.10 restaurants; SCB's restauran
+  search [customer pain]: Gastronomie Forum Dienstplan WhatsApp Gruppe Schichttausch Mitarbeiter Chaos Erfahrungen Inhaber -> 8 results, 2 new
+  search [customer size]: kahvilat ja kahvibaarit yritysten määrä henkilöstö keskimäärin työntekijää Suomi toimialatilasto -> 8 results, 4 new
+  search [substitutes]: small cafe owner reddit do I need scheduling app or is a group chat and spreadsheet enough for 6 staff -> 8 results, 8 new
+  + signal: A small cafe owner on r/smallbusiness with 12 part-timers says handling swaps and sick calls through
+  + signal: The same small cafe owner says they pay about $30/month for When I Work, where staff swap shifts the
+  + signal: A restaurant manager on r/Restaurant_Managers with a 6-8 person FOH team says WhatsApp is enough, an
+  + signal: r/restaurantowners commenters say spreadsheets work most reliably because app adoption by staff is h
+  + signal: A r/restaurant commenter says the real cost of scheduling isn't the subscription but the 5 hours a w
+  + customer_count: 1498 baarit ja kahvilat (bars and cafés), per TEM toimialapalvelu in Finland (estimate)
+  search [distribution]: DEHOGA Mitgliedervorteile Rahmenvertrag Dienstplan Software Rabatt Mitglieder -> 8 results, 8 new
+  search [customer pain]: jobbar på kafé schemat skickas i messenger gruppen byta pass chefen flashback familjeliv -> 8 results, 3 new
+  + signal: DEHOGA Hamburg announced scheduling vendor tamigo as a partner giving members 30% off the monthly su
+  + signal: DEHOGA Hessen lists gastromatic as a partner whose app lets staff swap shifts, so the association ch
+  + competitor: Shifton
+  + competitor: Din Personal
+  + signal: A Swedish hourly worker on Flashback says staff at their workplace swap shifts among themselves as m
+  + signal: 7shifts says it serves over 27,000 restaurants and 1.5 million restaurant workers across North Ameri
+  search [customer pain]: työvuorot whatsapp ryhmässä vuoronvaihto kahvila työntekijä esimies kokemuksia keskustelu -> 8 results, 7 new
+  + signal: Finnish vendor hours24 describes restaurants, cafés and bars keeping the rota in WhatsApp and pay in
+  + unknown: Independent (non-vendor) Finnish and Swedish café owner voices on shift-swap pain: Finnish forum/new
+  + unknown: Share of independent/single-site cafés and share with employees in Germany, Finland and Sweden; only
+  + unknown: Whether independent cafés in Finland, Sweden and Germany would pay this founder per location and mov
+   validate done: 37 of 42 units, 39 records, 13 turns
+
+== report
+
+== decision
+
+Wrote examples/staged/shiftswap-validate.json
+
+Evidence, by kind:
+  competitors          strong  covered        26 recorded, 5 asked for
+  pricing              strong  covered        prices for 18 of 26 competitors, 3 asked for
+  founder's difference strong  covered        22 of 26 products checked for it, 12 searches for who already offers it, 1 account of a similar product that failed
+  customer pain        strong  covered        9 facts from 3 independent sites and 1 vendor site
+  substitutes          strong  covered        6 facts from 2 independent sites and 3 vendor sites
+  paying customers     strong  covered        4 facts from 2 independent sites and 1 vendor site
+  market size          medium  covered        target customers counted in 2 of 3 geographies, only a broader count in Sweden, 1 published market figure
+  customer size        strong  covered        2 sourced sizes of a typical customer
+  distribution         strong  covered        3 facts from 2 independent sites and 1 vendor site
+  regulation           strong  covered        5 facts from 3 independent sites and 1 vendor site
+  category wording     medium  covered        2 facts from 2 independent sites
+  research stopped: covered (stages: scout, validate)
+
+Claims:
+  C1 mixed            Owners of independent cafes in Finland, Sweden and Germany handle last-minute shift swap requests every week a
+  C2 contradicted     No affordable, local-language product already lets cafe staff swap shifts among themselves with the owner only
+  C3 mixed            Independent cafes that keep using spreadsheets and WhatsApp turn down existing scheduling tools mainly because
+  C4 mixed            Independent cafes pay or would pay a monthly per-location price for scheduling that leaves a healthy margin ov
+  C5 contradicted     There are enough independent cafes with employees in Finland, Sweden and Germany to reach EUR 10k MRR (roughly
+  C6 supported        There is a practical, low-cost channel to reach independent cafe owners in these countries, such as POS app ma
+  C7 supported        Local working-time rules in Finland, Sweden and Germany allow staff-initiated swaps with owner approval and ma
+  C8 contradicted     Independent cafe owners would buy this product from this founder and switch their staff off the WhatsApp group
+
+  market              pass
+  competition         weak
+  differentiation     fail
+  unit_economics      pass
+  willingness_to_pay  pass
+  founder_fit         unknown
+  [fail] What you name as the difference, "Staff swap shifts among themselves and the owner only approves.", is already offered by Shiftrio, Kronto, InShift, SnapRota and 11 more, and the evidence shows no gap to move into.
+      advice: It would take a different customer or a different problem, not an adjustment to this idea.
+  [weak] 26 direct competitors, 1 of them established or funded (7shifts), and the evidence shows no clear gap they leave open.
+      advice: Expect to win customers from them one at a time: start with the narrowest segment where you can be the obvious choice.
+  [unknown] The profile does not say what edge the founder has.
+      advice: Say what gives you an edge, or bring in someone who has it.
+
+Verdict: no, passed 3 of 6 checks -> iterate (weak_idea) | confidence high | coverage met | Keenable 60/100 units (110 requests) | checks: 84 records accepted, 0 rejected, 1 reader answers not matching their page | LLM 24 requests, 1909k in / 61k out, about $2.88 (plan $0.17, research $2.26, report $0.15, decision $0.30)

@@ -1,0 +1,161 @@
+{
+  "proposals": [
+    {
+      "proposal_id": "prop_bc13837b",
+      "product_id": "prod_demo00001",
+      "created_at": "2026-12-03T10:12:32.093Z",
+      "updated_at": "2026-12-03T10:12:32.093Z",
+      "status": "proposed",
+      "mode": "approve",
+      "current_price": 21,
+      "proposed_price": 18,
+      "currency": "EUR",
+      "change_pct": -0.14,
+      "rules": [
+        {
+          "rule": "market_moved",
+          "reason": "The market median of 6 comparable plans is 25.68. The price is set to sit 29% under it, which is 18.23; it is 21.",
+          "sources": [
+            "https://www.7shifts.com/pricing",
+            "https://www.papershift.com/preise",
+            "https://www.shiftbase.com/pricing",
+            "https://www.tamigo.com/pricing",
+            "https://tyovuorolista.fi/hinnoittelu",
+            "https://connecteam.com/pricing"
+          ]
+        }
+      ],
+      "metrics": {
+        "floor": 14.94,
+        "market": {
+          "count": 6,
+          "min": 24,
+          "median": 25.68,
+          "max": 86.4
+        },
+        "target": 18.23,
+        "orders_per_day_recent": 1.86,
+        "orders_per_day_before": 2
+      },
+      "guardrails_applied": [],
+      "decided_by": null,
+      "applied": null,
+      "error": null
+    },
+    {
+      "proposal_id": "prop_e816656c",
+      "product_id": "prod_demo00001",
+      "created_at": "2026-11-09T10:12:32.022Z",
+      "updated_at": "2026-11-09T10:12:32.022Z",
+      "status": "rejected",
+      "mode": "approve",
+      "current_price": 21,
+      "proposed_price": 22,
+      "currency": "EUR",
+      "change_pct": 0.05,
+      "rules": [
+        {
+          "rule": "demand_strong",
+          "reason": "New customers per day rose from 2 to 3 and the price is still under its target of 21.95.",
+          "sources": []
+        }
+      ],
+      "metrics": {
+        "floor": 14.94,
+        "market": {
+          "count": 6,
+          "min": 22,
+          "median": 30.91,
+          "max": 86.4
+        },
+        "target": 21.95,
+        "orders_per_day_recent": 3,
+        "orders_per_day_before": 2
+      },
+      "guardrails_applied": [],
+      "decided_by": "founder",
+      "applied": null,
+      "error": null
+    },
+    {
+      "proposal_id": "prop_df2aaee2",
+      "product_id": "prod_demo00001",
+      "created_at": "2026-11-06T10:12:32.022Z",
+      "updated_at": "2026-11-06T10:12:32.022Z",
+      "status": "applied",
+      "mode": "approve",
+      "current_price": 22,
+      "proposed_price": 21,
+      "currency": "EUR",
+      "change_pct": -0.05,
+      "rules": [
+        {
+          "rule": "demand_drop_after_raise",
+          "reason": "Since the price went from 19 to 22, new customers per day fell from 3.43 to 2. Taking back half of the raise.",
+          "sources": []
+        }
+      ],
+      "metrics": {
+        "floor": 14.94,
+        "market": {
+          "count": 6,
+          "min": 22,
+          "median": 30.91,
+          "max": 86.4
+        },
+        "target": 21.95,
+        "orders_per_day_recent": 2,
+        "orders_per_day_before": 3.43
+      },
+      "guardrails_applied": [],
+      "decided_by": "founder",
+      "applied": {
+        "at": "2026-11-06T10:12:32.022Z",
+        "price_id": "pprice_demo0009l",
+        "previous_price_id": "pprice_demo0008x",
+        "subscriptions_on_older_prices": 108
+      },
+      "error": null
+    },
+    {
+      "proposal_id": "prop_dfa69b6b",
+      "product_id": "prod_demo00001",
+      "created_at": "2026-11-03T10:12:32.022Z",
+      "updated_at": "2026-11-03T10:12:32.022Z",
+      "status": "applied",
+      "mode": "approve",
+      "current_price": 19,
+      "proposed_price": 22,
+      "currency": "EUR",
+      "change_pct": 0.16,
+      "rules": [
+        {
+          "rule": "manual",
+          "reason": "The founder raised the price to see what the market bears.",
+          "sources": []
+        }
+      ],
+      "metrics": {
+        "floor": 14.94,
+        "market": {
+          "count": 6,
+          "min": 22,
+          "median": 30.91,
+          "max": 86.4
+        },
+        "target": null,
+        "orders_per_day_recent": null,
+        "orders_per_day_before": null
+      },
+      "guardrails_applied": [],
+      "decided_by": "founder",
+      "applied": {
+        "at": "2026-11-03T10:12:32.022Z",
+        "price_id": "pprice_demo0008x",
+        "previous_price_id": "pprice_demo00002",
+        "subscriptions_on_older_prices": 104
+      },
+      "error": null
+    }
+  ]
+}

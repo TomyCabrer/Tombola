@@ -1,0 +1,104 @@
+{
+  "schema_version": "operate-signals/v1",
+  "company_id": "demo-shiftswap-1eb32f77",
+  "topics": [
+    {
+      "topic_id": "price-increases-for-business-sms-and-push-notifi",
+      "query": "Price increases for business SMS and push notification delivery in Europe",
+      "area": "costs",
+      "why": "Every shift swap sends notifications: dearer messages raise what one customer costs to serve, for us and for every competitor.",
+      "added_by": "scout",
+      "added_at": "2026-10-04T10:12:32.022Z",
+      "status": "active",
+      "monitored": false,
+      "signals": 3,
+      "last_signal_at": "2026-11-11T10:12:32.021Z"
+    },
+    {
+      "topic_id": "restaurant-and-cafe-closures-or-bankruptcies-in-",
+      "query": "Restaurant and café closures or bankruptcies in Finland",
+      "area": "demand",
+      "why": "Our customers are small restaurants: fewer of them means fewer buyers.",
+      "added_by": "scout",
+      "added_at": "2026-10-04T10:12:32.022Z",
+      "status": "active",
+      "monitored": false,
+      "signals": 1,
+      "last_signal_at": "2026-10-31T10:12:32.021Z"
+    },
+    {
+      "topic_id": "changes-to-working-time-or-shift-change-rules-fo",
+      "query": "Changes to working time or shift change rules for hospitality staff in Finland",
+      "area": "rules",
+      "why": "A rule on how shifts may be changed alters what the product has to do.",
+      "added_by": "scout",
+      "added_at": "2026-10-04T10:12:32.022Z",
+      "status": "active",
+      "monitored": false,
+      "signals": 0,
+      "last_signal_at": null
+    },
+    {
+      "topic_id": "a-new-shift-scheduling-or-shift-swap-app-for-res",
+      "query": "A new shift scheduling or shift swap app for restaurants launching",
+      "area": "competitors",
+      "why": "A newcomer is a competitor the research could not know about.",
+      "added_by": "scout",
+      "added_at": "2026-10-04T10:12:32.022Z",
+      "status": "active",
+      "monitored": false,
+      "signals": 0,
+      "last_signal_at": null
+    }
+  ],
+  "signals": [
+    {
+      "id": "rec_mwbymzdi_9o",
+      "at": "2026-11-11T10:12:32.021Z",
+      "topic_id": "price-increases-for-business-sms-and-push-notifi",
+      "area": "costs",
+      "title": "Carriers add a surcharge on business SMS and push delivery (demo)",
+      "url": "https://news.example/carrier-surcharge",
+      "summary": "A second rise in two months for businesses that send notifications. (made up for the demo)",
+      "importance": 4,
+      "source": "demo",
+      "hint": "check_unit_cost"
+    },
+    {
+      "id": "rec_mvw8sm1i_6q",
+      "at": "2026-10-31T10:12:32.021Z",
+      "topic_id": "restaurant-and-cafe-closures-or-bankruptcies-in-",
+      "area": "demand",
+      "title": "Restaurant bankruptcies in Finland at a five-year high (demo)",
+      "url": "https://news.example/restaurant-bankruptcies",
+      "summary": "More small restaurants closed this quarter than in any since 2021. (made up for the demo)",
+      "importance": 4,
+      "source": "demo",
+      "hint": "watch_demand"
+    },
+    {
+      "id": "rec_mvdo2jdi_3r",
+      "at": "2026-10-18T10:12:32.021Z",
+      "topic_id": "price-increases-for-business-sms-and-push-notifi",
+      "area": "costs",
+      "title": "Messaging platforms pass the carrier fee rise on to app makers (demo)",
+      "url": "https://news.example/platforms-pass-on-fees",
+      "summary": "Notification providers say app makers will pay more per message. (made up for the demo)",
+      "importance": 4,
+      "source": "demo",
+      "hint": "check_unit_cost"
+    },
+    {
+      "id": "rec_mvc8mopi_3d",
+      "at": "2026-10-17T10:12:32.021Z",
+      "topic_id": "price-increases-for-business-sms-and-push-notifi",
+      "area": "costs",
+      "title": "European carriers raise business SMS fees from next month (demo)",
+      "url": "https://news.example/sms-fees-rise",
+      "summary": "Mobile carriers in several EU countries will charge more for business SMS. (made up for the demo)",
+      "importance": 5,
+      "source": "demo",
+      "hint": "check_unit_cost"
+    }
+  ]
+}

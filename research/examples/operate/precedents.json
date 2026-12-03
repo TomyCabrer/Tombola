@@ -1,0 +1,118 @@
+{
+  "schema_version": "operate-precedents/v1",
+  "company_id": "demo-shiftswap-1eb32f77",
+  "currency": "EUR",
+  "topic_id": "price-increases-for-business-sms-and-push-notifi",
+  "area": "costs",
+  "window_days": 14,
+  "events": [
+    {
+      "at": "2026-12-03T10:12:32.072Z",
+      "title": "Carriers announce another business SMS fee rise for January (demo)",
+      "url": "https://news.example/sms-fees-january",
+      "reports": 0,
+      "complete": false,
+      "market_median_before": 30.91,
+      "market_median_after": 25.68,
+      "market_change_pct": -0.17,
+      "competitor_moves": [
+        {
+          "competitor_id": "shiftbase-com",
+          "name": "Shiftbase",
+          "from": 30,
+          "to": 24,
+          "change_pct": -0.2,
+          "days_after": 0
+        },
+        {
+          "competitor_id": "tamigo-com",
+          "name": "tamigo",
+          "from": 30,
+          "to": 25,
+          "change_pct": -0.17,
+          "days_after": 0
+        },
+        {
+          "competitor_id": "connecteam-com",
+          "name": "Connecteam",
+          "from": 31.82,
+          "to": 26.36,
+          "change_pct": -0.17,
+          "days_after": 0
+        },
+        {
+          "competitor_id": "7shifts-com",
+          "name": "7shifts",
+          "from": 40.9,
+          "to": 45.45,
+          "change_pct": 0.11,
+          "days_after": 0
+        }
+      ],
+      "orders_per_day_before": 2.5,
+      "orders_per_day_after": null
+    },
+    {
+      "at": "2026-11-11T10:12:32.021Z",
+      "title": "Carriers add a surcharge on business SMS and push delivery (demo)",
+      "url": "https://news.example/carrier-surcharge",
+      "reports": 0,
+      "complete": true,
+      "market_median_before": 30.91,
+      "market_median_after": 30.91,
+      "market_change_pct": 0,
+      "competitor_moves": [
+        {
+          "competitor_id": "tyovuorolista-fi",
+          "name": "Työvuorolista",
+          "from": 22,
+          "to": 24,
+          "change_pct": 0.09,
+          "days_after": 2
+        }
+      ],
+      "orders_per_day_before": 2.79,
+      "orders_per_day_after": 2.64
+    },
+    {
+      "at": "2026-10-17T10:12:32.021Z",
+      "title": "European carriers raise business SMS fees from next month (demo)",
+      "url": "https://news.example/sms-fees-rise",
+      "reports": 1,
+      "complete": true,
+      "market_median_before": 30.91,
+      "market_median_after": 30.91,
+      "market_change_pct": 0,
+      "competitor_moves": [
+        {
+          "competitor_id": "7shifts-com",
+          "name": "7shifts",
+          "from": 36.35,
+          "to": 40.9,
+          "change_pct": 0.13,
+          "days_after": 2
+        },
+        {
+          "competitor_id": "shiftbase-com",
+          "name": "Shiftbase",
+          "from": 27,
+          "to": 30,
+          "change_pct": 0.11,
+          "days_after": 9
+        }
+      ],
+      "orders_per_day_before": 3.14,
+      "orders_per_day_after": 3.57
+    }
+  ],
+  "expectation": {
+    "direction": "flat",
+    "market_change_pct": 0,
+    "competitors_moved": 1.5,
+    "competitor_direction": "up",
+    "competitor_change_pct": 0.11,
+    "based_on": 2,
+    "confidence": "low"
+  },
+  "summary": "In the 14 days after 2 earlier events like this, the market's median price did not move, and 3 competitors raised a price, by +11% on average: 7shifts, Shiftbase, Työvuorolista. 2 events are too few to expect the same again. What followed an event was not necessarily caused by it."
+}

@@ -1,0 +1,6 @@
+{
+  "error": {
+    "code": "no_such_company",
+    "message": "There is no company \"no-such-company\". POST /companies takes one on."
+  }
+}

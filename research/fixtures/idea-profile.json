@@ -1,0 +1,19 @@
+{
+  "name": "ShiftSwap",
+  "one_liner": "Shift scheduling for independent cafes where staff swap shifts among themselves and the owner only approves.",
+  "problem": "Owners of small cafes build the weekly rota in spreadsheets and group chats, and lose hours every week to last-minute swap requests.",
+  "target_customer": { "segment": "smb", "geography": ["Finland", "Sweden", "Germany"] },
+  "current_alternative": "Spreadsheets and WhatsApp groups",
+  "business_model_guess": "Monthly subscription per location",
+  "unit_costs": [
+    { "driver": "hosting and SMS notifications", "cost_per_unit": 3.5, "unit": "location per month", "currency": "EUR" }
+  ],
+  "founder_expectations": {
+    "market_size": "Tens of thousands of independent cafes in the Nordics and Germany",
+    "competitors": ["7shifts", "Deputy"],
+    "revenue_goal": "EUR 10k monthly recurring revenue within 12 months"
+  },
+  "stage": "prototype",
+  "round": 1,
+  "confirmed_by_user": true
+}

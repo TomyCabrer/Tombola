@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hackathon ideas: CREEM + Keenable</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #1d1f23;
+    --muted: #5b616b;
+    --border: #d9dde3;
+    --card: #f6f7f9;
+    --accent: #2b59c3;
+    --accent-text: #ffffff;
+    --code-bg: #eceff3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #15171b;
+      --text: #e6e8ec;
+      --muted: #a3a9b3;
+      --border: #2e333b;
+      --card: #1d2026;
+      --accent: #7d9cf0;
+      --accent-text: #10131a;
+      --code-bg: #262a32;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 24px 16px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+  main {
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  h1 {
+    font-size: 2rem;
+    line-height: 1.2;
+    margin: 0 0 8px;
+  }
+  h2 {
+    font-size: 1.4rem;
+    margin: 40px 0 12px;
+    padding-top: 8px;
+    border-top: 1px solid var(--border);
+  }
+  h3 {
+    font-size: 1.15rem;
+    margin: 0 0 4px;
+  }
+  p { margin: 0 0 12px; }
+  ul, ol { margin: 0 0 12px; padding-left: 1.4em; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    font-size: 0.9em;
+    background: var(--code-bg);
+    padding: 1px 5px;
+    border-radius: 4px;
+  }
+  .lead { color: var(--muted); }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin: 0 0 16px;
+  }
+  .tagline {
+    color: var(--muted);
+    font-style: italic;
+    margin: 0 0 12px;
+  }
+  .label {
+    font-weight: 600;
+    margin: 12px 0 4px;
+  }
+  .badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    background: var(--accent);
+    color: var(--accent-text);
+    padding: 3px 8px;
+    border-radius: 999px;
+    margin-left: 8px;
+    vertical-align: middle;
+  }
+  .card.recommended {
+    border-color: var(--accent);
+  }
+  .table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 560px;
+    font-size: 0.95rem;
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    background: var(--card);
+    font-weight: 600;
+  }
+  tr:last-child td { border-bottom: none; }
+  .note {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-top: 10px;
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <h1>Hackathon ideas: CREEM + Keenable</h1>
+  <p class="lead">A one-page summary of project ideas for a small team to read and pick from.</p>
+
+  <h2>1. Judging rubric</h2>
+  <p>Five criteria, 20 points each.</p>
+  <ul>
+    <li><strong>Technical execution</strong>: does it work, is the code solid?</li>
+    <li><strong>CREEM + Keenable integration</strong>: are both tools central to the product?</li>
+    <li><strong>Business logic</strong>: would someone pay for it, does the pricing make sense?</li>
+    <li><strong>Creativity</strong>: how original is the idea?</li>
+    <li><strong>Demo</strong>: does it run?</li>
+  </ul>
+
+  <h2>2. What the rubric rewards</h2>
+  <ul>
+    <li><strong>Integration.</strong> A search app with a paywall in front is weak, and most teams will build it. Aim for Keenable output triggering a CREEM action, or a CREEM event triggering a Keenable call. If removing either tool does not kill the product, the integration is not central.</li>
+    <li><strong>Use the less common features.</strong> Keenable: <code>SELECT</code> (SQL over the web, with a source URL per row), Monitors (page or topic watch with a webhook), fetch with typed JSON output. CREEM: splits API, credits, license keys, keyless sandbox (<code>POST test-api.creem.io/v1/sandboxes</code>).</li>
+    <li><strong>Avoid risky dependencies.</strong> Avoid depending on Keenable Time Machine (early access, returns 403 until support enables it) and the CREEM Agentic Marketplace (invite-only). Both are demo risks.</li>
+  </ul>
+
+  <h2>3. Ideas</h2>
+
+  <section class="card recommended" aria-labelledby="idea-a">
+    <h3 id="idea-a">Idea A: Sell a live web query as a subscription data product <span class="badge">Recommended</span></h3>
+    <p class="tagline">Gumroad for web datasets.</p>
+    <p class="label">How it works</p>
+    <ol>
+      <li>A creator types a query, for example "seed-stage AI startups in Helsinki hiring engineers".</li>
+      <li>Keenable <code>SELECT</code> or search plus fetch builds a table, each row with its source URL.</li>
+      <li>The creator clicks "Sell", which creates a CREEM product and checkout link.</li>
+      <li>A buyer pays with a test card and receives a license key.</li>
+      <li>The buyer calls the dataset API with the key and gets fresh JSON. Keenable Monitors refresh the data on a schedule.</li>
+      <li>The creator receives 80% through a CREEM split.</li>
+    </ol>
+    <p class="label">Pricing</p>
+    <p>The creator sets the price (for example 19 EUR per month per dataset) and the platform keeps 20%. Keenable cost is fixed per dataset (about 4 USD per 1,000 requests), not per subscriber, so margin grows with each subscriber.</p>
+    <p class="label">Why someone pays</p>
+    <p>Lead lists, tender feeds and pricing datasets already sell.</p>
+    <p class="label">Demo</p>
+    <p>A data business built in 60 seconds, entirely in test mode.</p>
+  </section>
+
+  <section class="card" aria-labelledby="idea-b">
+    <h3 id="idea-b">Idea B: Churn rescue for CREEM merchants</h3>
+    <p class="label">How it works</p>
+    <ul>
+      <li>A CREEM webhook fires: <code>subscription.scheduled_cancel</code> or <code>subscription.past_due</code>.</li>
+      <li>Keenable researches the customer's company (from the email domain) and the competitor's current price.</li>
+      <li>The app generates a personal win-back offer: a CREEM discount and checkout link.</li>
+    </ul>
+    <p class="label">Pricing</p>
+    <p>49 EUR per month including 50 rescues, as CREEM credits with auto-recharge. Keenable cost per rescue is a few cents; the value of a rescue is the customer's lifetime value.</p>
+    <p class="label">Demo</p>
+    <p>Cancel in test mode, the offer appears, pay, and the subscription returns to <code>subscription.active</code>. Deterministic.</p>
+    <p class="label">Weak spot</p>
+    <p>Less original, since churn recovery tools such as Churnkey exist.</p>
+  </section>
+
+  <section class="card" aria-labelledby="idea-c">
+    <h3 id="idea-c">Idea C: Mention to affiliate</h3>
+    <p class="label">How it works</p>
+    <ul>
+      <li>Keenable finds every blog or post that mentions the merchant's product.</li>
+      <li>For each author, the app creates a CREEM discount code and a tracked checkout link, and drafts an outreach email.</li>
+      <li>A dashboard attributes revenue to each mention, for example "this post drove $412".</li>
+    </ul>
+    <p class="label">Pricing</p>
+    <p>29 EUR per month, aimed at indie founders (the same audience as CREEM's customers).</p>
+    <p class="label">Weak spot</p>
+    <p>Attribution logic is fiddly, and new mentions take time to appear, so the demo should use existing mentions.</p>
+  </section>
+
+  <section class="card" aria-labelledby="idea-d">
+    <h3 id="idea-d">Idea D: A search engine that pays its sources</h3>
+    <p class="label">How it works</p>
+    <ul>
+      <li>A paid research answer. A CREEM split sends a share to each cited site by email invite ("$3.20 waiting, claim it").</li>
+    </ul>
+    <p class="label">Strength</p>
+    <p>The most original story.</p>
+    <p class="label">Weak spot</p>
+    <p>"Why would the buyer pay more?" is hard to answer, and it is a two-sided market with a cold start.</p>
+  </section>
+
+  <h2>4. Comparison</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Idea</th>
+          <th scope="col">Technical</th>
+          <th scope="col">Integration</th>
+          <th scope="col">Business</th>
+          <th scope="col">Creativity</th>
+          <th scope="col">Demo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">A. Query shop</th>
+          <td>Medium scope</td>
+          <td>Very tight</td>
+          <td>Strong</td>
+          <td>High</td>
+          <td>Strong</td>
+        </tr>
+        <tr>
+          <th scope="row">B. Churn rescue</th>
+          <td>Small scope</td>
+          <td>Tight</td>
+          <td>Strongest</td>
+          <td>Medium</td>
+          <td>Safest</td>
+        </tr>
+        <tr>
+          <th scope="row">C. Mention to affiliate</th>
+          <td>Medium</td>
+          <td>Tight</td>
+          <td>Good</td>
+          <td>High</td>
+          <td>Medium</td>
+        </tr>
+        <tr>
+          <th scope="row">D. Pay sources</th>
+          <td>Medium</td>
+          <td>Tight</td>
+          <td>Weak</td>
+          <td>Highest</td>
+          <td>Medium</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">These ratings are estimates, not measurements.</p>
+
+  <h2>5. Recommendation</h2>
+  <p>Build A. If the team is short on time or solo, build B: it is the smallest build and the safest demo.</p>
+
+  <h2>6. Verify first (30 minute spike)</h2>
+  <p>The docs read so far do not confirm these.</p>
+  <ul>
+    <li>CREEM: creating products and discounts through the API at runtime (A needs products, B and C need discounts).</li>
+    <li>CREEM: splits working in test mode with email recipients.</li>
+    <li>Keenable: <code>SELECT</code> reachable with a free key. Fallback: search plus fetch with typed JSON.</li>
+  </ul>
+
+  <h2>7. Sources</h2>
+  <ul>
+    <li>CREEM docs index: <a href="https://docs.creem.io/llms.txt">https://docs.creem.io/llms.txt</a></li>
+    <li>CREEM split payments: <a href="https://docs.creem.io/features/split-payments.md">https://docs.creem.io/features/split-payments.md</a></li>
+    <li>CREEM test mode: <a href="https://docs.creem.io/getting-started/test-mode.md">https://docs.creem.io/getting-started/test-mode.md</a></li>
+    <li>CREEM agentic marketplace: <a href="https://docs.creem.io/features/agentic-marketplace.md">https://docs.creem.io/features/agentic-marketplace.md</a></li>
+    <li>Keenable docs: <a href="https://docs.keenable.ai">https://docs.keenable.ai</a></li>
+    <li>Keenable Time Machine: <a href="https://docs.keenable.ai/api-reference/time-machine.md">https://docs.keenable.ai/api-reference/time-machine.md</a></li>
+    <li>TechCrunch on Keenable: <a href="https://techcrunch.com/2026/08/25/accel-backed-keenable-is-indexing-the-web-for-ai-agents/">https://techcrunch.com/2026/08/25/accel-backed-keenable-is-indexing-the-web-for-ai-agents/</a></li>
+  </ul>
+
+</main>
+</body>
+</html>

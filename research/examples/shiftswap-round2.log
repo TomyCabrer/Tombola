@@ -1,0 +1,71 @@
+
+== plan
+
+== research
+  search: shift scheduling for cafes one flat price per location no per-user fees price locked forever -> 8 results
+  search: Dienstplan Software für Cafés Festpreis pro Standort keine Kosten pro Mitarbeiter Preisgarantie -> 8 results
+  search: schemaläggning för kaféer fast pris per enhet inga avgifter per användare prisgaranti -> 8 results
+  search: työvuorosuunnittelu kahviloille kiinteä hinta per toimipiste ei käyttäjäkohtaisia maksuja hintatakuu -> 8 results
+  read 5 page(s): price passages, word for word
+  read 5 page(s): price passages, word for word
+  + competitor: Takt
+  + competitor: Olbrio
+  + competitor: Gastro Cockpit
+  + competitor: Venheim
+  + competitor: Restaurangboken
+  + competitor: Tyovuorolista.fi
+  + competitor: Urhere
+  + competitor: ShiftPriority
+  + competitor: Schedules Made Simple
+  + competitor: Mays
+  read 5 page(s): price passages, word for word
+  search: Dienstplan Software Preisgarantie Bestandskunden Preis bleibt für immer gleich Gastronomie -> 8 results
+  search: employee scheduling app price locked for life existing customers never raise your price per location -> 8 results
+  read 3 page(s): price passages, word for word
+  + competitor: 7shifts
+  + competitor: Deputy
+  + competitor: Planday
+  + competitor: Papershift
+  + competitor: Shiftbase
+  + signal: 7shifts raised its Entrée plan price to $44.99 per location/month (monthly) for existing customers i
+  + signal: Deputy introduced a minimum monthly spend of USD 30 per invoice from September 2025, raising the flo
+  + competitor: Coyoteshift
+  + competitor: Armada
+  + competitor: Hourvy
+  + competitor: Zis
+  + competitor: Ordio
+  + competitor: Mittpass
+  + competitor: TidLog
+  search: Quinyx pricing plans per user per month small business -> 8 results
+  search: kahviloiden lukumäärä Suomessa toimipaikat kahvila 2024 -> 8 results
+  search: Personalkollen pris per månad schemaläggning restaurang -> 8 results
+  search: Caspeco personal schemaläggning pris per enhet månad -> 8 results
+  read 1 page(s): price passages, word for word
+  read 1 page(s): How many enterprises and establishments (toimipaikat) are there in the latest ye
+  + competitor: Personalkollen
+  + competitor: Quinyx
+  search: Planday price increase customers complain review restaurant per user cost too expensive -> 8 results
+  + signal: A Planday customer on Trustpilot paying over £250/month complains about extra charges (£125/hour tra
+  + signal: A G2 reviewer of 7shifts (quoted by Homebase) complains that the price has gone up.
+  + signal: Planday's small-team pricing jumps roughly fivefold when a team needs Plus features (10-user minimum
+  + unknown: Caspeco: whether it offers flat per-location pricing or a price lock is unknown — it has no public p
+  + unknown: Count of independent (non-chain) cafés in Finland, Sweden and Germany: not found. MaRa's statistics 
+
+== report
+
+== decision
+
+Wrote out/round2-diffsearch-2.json
+  market              pass
+  competition         weak
+  differentiation     fail
+  unit_economics      pass
+  willingness_to_pay  pass
+  founder_fit         pass
+  [fail] What you name as the difference, "One flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays.", is already offered by Coyoteshift, and the evidence shows no gap to move into.
+      advice: It would take a different customer or a different problem, not an adjustment to this idea.
+  [weak] 23 direct competitors, 2 of them established or funded (7shifts, Caspeco), and the evidence shows no clear gap they leave open.
+      advice: Expect to win customers from them one at a time: start with the narrowest segment where you can be the obvious choice.
+
+Verdict: no, passed 4 of 6 checks -> iterate (weak_idea) | coverage met | Keenable 31/40 units (79 requests) | checks: 31 records accepted, 0 rejected, 0 reader answers not matching their page | LLM 15 requests, 747k in / 32k out, about $1.35 (plan $0.07, research $0.95, report $0.12, decision $0.21)
+exit 0

@@ -1,0 +1,1518 @@
+{
+  "profile": {
+    "name": "ShiftSwap",
+    "one_liner": "Shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays.",
+    "problem": "Owners of small cafes build the weekly rota in spreadsheets and group chats, and lose hours every week to last-minute swap requests. The scheduling tools they try charge per user, keep raising prices and bill for features a cafe does not use.",
+    "target_customer": {
+      "segment": "smb",
+      "geography": [
+        "Finland",
+        "Sweden",
+        "Germany"
+      ]
+    },
+    "current_alternative": "Spreadsheets and WhatsApp groups",
+    "business_model_guess": "Monthly subscription of EUR 19 per location",
+    "unit_costs": [
+      {
+        "driver": "hosting and SMS notifications",
+        "cost_per_unit": 3.5,
+        "unit": "location per month",
+        "currency": "EUR"
+      }
+    ],
+    "founder_expectations": {
+      "market_size": "Tens of thousands of independent cafes in the Nordics and Germany",
+      "competitors": [
+        "7shifts",
+        "Deputy"
+      ],
+      "revenue_goal": "EUR 10k monthly recurring revenue within 12 months"
+    },
+    "stage": "prototype",
+    "round": 2,
+    "confirmed_by_user": true,
+    "founder_background": "Ran a two-location cafe in Helsinki for four years and sits on the board of a local cafe owners' association with about 200 members."
+  },
+  "plan": {
+    "competitor_hypotheses": [
+      {
+        "name": "7shifts",
+        "why": "Named by the founder. Already researched; check whether it has a flat per-location tier, any price-lock promise, and its history of price increases."
+      },
+      {
+        "name": "Deputy",
+        "why": "Named by the founder. Charges per seat, so it is the direct contrast to a no-per-user-fee model. Check for reported price increases."
+      },
+      {
+        "name": "Planday",
+        "why": "Already found and strong in the Nordics. Charges per seat; check recent price changes and how it treats small cafés."
+      },
+      {
+        "name": "Quinyx",
+        "why": "Open unknown from round 1. Its own pricing page and SMB packaging have not been checked."
+      },
+      {
+        "name": "Papershift / Shiftbase",
+        "why": "Already found in Germany. Check whether their subscription is effectively flat per location or scales with employees, and whether they guarantee prices."
+      },
+      {
+        "name": "Tamigo",
+        "why": "Expected Nordic hospitality scheduling vendor that round 1 did not record. Verify whether it is present in Finland and Sweden and how it prices."
+      },
+      {
+        "name": "Homebase / Connecteam / Square Shifts (free tiers)",
+        "why": "Free or nearly free scheduling tiers for small teams undercut a EUR 19 flat price more directly than paid seat-based tools do. Verify whether they are available in FI, SE and DE."
+      },
+      {
+        "name": "Spreadsheets and WhatsApp groups",
+        "why": "The founder's stated current alternative and the zero-cost substitute that ShiftSwap has to beat."
+      }
+    ],
+    "queries": [
+      {
+        "purpose": "competitors",
+        "query": "staff scheduling app with flat price per location and no per-user fees for cafés or restaurants"
+      },
+      {
+        "purpose": "competitors",
+        "query": "Dienstplan App Café Pauschalpreis pro Standort ohne Kosten pro Mitarbeiter"
+      },
+      {
+        "purpose": "competitors",
+        "query": "vuorosuunnittelu sovellus kahvila kiinteä hinta per toimipiste"
+      },
+      {
+        "purpose": "competitors",
+        "query": "schemaläggning app kafé fast pris per enhet utan kostnad per användare"
+      },
+      {
+        "purpose": "pricing",
+        "query": "Quinyx pricing page plans per user per month for small business"
+      },
+      {
+        "purpose": "pricing",
+        "query": "Tamigo pricing per employee or per location for restaurants and cafés"
+      },
+      {
+        "purpose": "pricing",
+        "query": "scheduling software price lock guarantee or grandfathered pricing for existing customers"
+      },
+      {
+        "purpose": "pricing",
+        "query": "7shifts, Deputy or Planday price increase announcement emails to existing customers"
+      },
+      {
+        "purpose": "pricing",
+        "query": "Homebase or Connecteam free plan limits on number of employees and availability in Germany, Sweden and Finland"
+      },
+      {
+        "purpose": "willingness_to_pay",
+        "query": "restaurant or café owners complaining about scheduling software price increases or per-user fees on Reddit, Capterra or G2 reviews"
+      },
+      {
+        "purpose": "willingness_to_pay",
+        "query": "Capterra or G2 reviews of 7shifts, Deputy and Planday mentioning 'too expensive', 'price increase' or 'paying for features we don't use'"
+      },
+      {
+        "purpose": "market_size",
+        "query": "share of independent versus chain cafés in Germany, Sweden or Finland: industry association or market report"
+      },
+      {
+        "purpose": "market_size",
+        "query": "Allegra or Project Café Europe report: branded coffee chain outlet counts in Germany and the Nordics"
+      },
+      {
+        "purpose": "market_size",
+        "query": "MaRa or Visita membership statistics: number of café businesses in Finland and Sweden"
+      }
+    ],
+    "facts_needed": [
+      "Which of the known competitors (7shifts, Deputy, Planday, Papershift, Shiftbase, Caspeco, Quinyx, Tamigo) offer a flat per-location price with no per-user fees, and which offer any written price-lock or grandfathering promise",
+      "Total monthly cost per location for a typical independent café with 8–12 staff on the cheapest suitable plan of each of the three closest competitors, for comparison with EUR 19",
+      "Dated price increases in the last three years by 7shifts, Deputy, Planday and Shiftbase, with the size of each increase",
+      "Quinyx's published per-user or per-location price and minimum contract, taken from its own pricing page",
+      "Whether free tiers (Homebase, Connecteam, Square Shifts, 7shifts free plan) are available in FI, SE and DE, and their employee caps",
+      "Number of independent (non-chain) cafés in Germany, Sweden and Finland, or the chain share of outlets, so that the 'tens of thousands' estimate can be tested",
+      "Review or forum evidence that café or restaurant owners switch tools, or refuse to buy, because of per-user pricing or price hikes",
+      "Locations needed for the EUR 10k MRR goal at EUR 19: about 527, against an estimated count of independent cafés, to judge required market share"
+    ],
+    "stated_difference": "one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays",
+    "reasoning_summary": "Your updated profile now rests on pricing: a flat EUR 19 per location, no per-user fees, and a price that never rises. This round checks whether any competitor already offers that, including free tiers. It also looks for evidence that cafés have been hit by competitor price increases or per-seat costs, and what a typical 8–12 person café actually pays today. It also fills the gaps left from round 1: Quinyx's pricing, Tamigo, and the share of cafés that are independent rather than chain-owned, so that the 'tens of thousands' figure and the roughly 527 locations needed for EUR 10k MRR can be tested."
+  },
+  "report": {
+    "competitors": [
+      {
+        "name": "7shifts",
+        "url": "https://www.7shifts.com",
+        "positioning": "Restaurant scheduling, time clock, tips and payroll, priced per location with employee caps per tier",
+        "target_customer": "Restaurants (1-10 locations self-serve; enterprise quotes above)",
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Free",
+              "price": 0,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "Basic scheduling"
+            },
+            {
+              "name": "Essentials (billed monthly)",
+              "price": 44.99,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "Up to 30 employees, 1-10 locations"
+            },
+            {
+              "name": "Essentials (billed annually)",
+              "price": 39.99,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "Up to 30 employees, 1-10 locations"
+            },
+            {
+              "name": "Pro (billed monthly)",
+              "price": 89.99,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "Up to 60 employees"
+            },
+            {
+              "name": "Pro (billed annually)",
+              "price": 79.99,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "Up to 60 employees"
+            },
+            {
+              "name": "Premium (billed monthly)",
+              "price": 149.99,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "Unlimited employees; payroll +$6/mo per employee paid"
+            },
+            {
+              "name": "Premium (billed annually)",
+              "price": 134.99,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "Unlimited employees"
+            }
+          ]
+        },
+        "sources": [
+          "https://www.7shifts.com/pricing"
+        ],
+        "offers_difference": {
+          "answer": "no",
+          "quote": null,
+          "source": "https://www.7shifts.com/pricing"
+        }
+      },
+      {
+        "name": "Deputy",
+        "url": "https://www.deputy.com",
+        "positioning": "Per-user shift scheduling and time tracking for hourly workforces",
+        "target_customer": null,
+        "pricing": {
+          "model": "seat",
+          "tiers": [
+            {
+              "name": "Lite",
+              "price": 5,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per user",
+              "notes": "Excl. taxes; minimum monthly spend USD $30 per invoice on monthly plans from September 1, 2025; 'Price and availability may change.'"
+            },
+            {
+              "name": "Core",
+              "price": 6.5,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per user",
+              "notes": "Minimum monthly spend $30"
+            },
+            {
+              "name": "Pro",
+              "price": 9,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per user",
+              "notes": "Minimum monthly spend $30"
+            },
+            {
+              "name": "Messaging+ add-on",
+              "price": 1.95,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per user",
+              "notes": null
+            }
+          ]
+        },
+        "sources": [
+          "https://www.deputy.com/pricing"
+        ],
+        "offers_difference": {
+          "answer": "no",
+          "quote": null,
+          "source": "https://www.deputy.com/pricing"
+        }
+      },
+      {
+        "name": "Planday",
+        "url": "https://www.planday.com",
+        "positioning": "Per-user staff scheduling for shift-based businesses, strong in the Nordics",
+        "target_customer": null,
+        "pricing": {
+          "model": "seat",
+          "tiers": [
+            {
+              "name": "Starter",
+              "price": 2.99,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per user",
+              "notes": "Base fee 0,00 $; 5 users subtotal 14,95 $ excl. VAT"
+            }
+          ]
+        },
+        "sources": [
+          "https://www.planday.com/pricing/",
+          "https://planday.com/de/buy-now",
+          "https://planday.com/uk/smb",
+          "https://support.planday.com/hc/en-us/articles/115013662147-Open-shifts-Shift-requests-and-Shift-swaps",
+          "https://planday.com/de/so-funktioniert-es/abwesenheits-und-urlaubsmanagement/abwesenheitsmanagement"
+        ],
+        "offers_difference": {
+          "answer": "no",
+          "quote": null,
+          "source": "https://planday.com/de/buy-now"
+        }
+      },
+      {
+        "name": "Papershift",
+        "url": "https://www.papershift.com",
+        "positioning": "German time tracking and shift planning packages priced by employee count plus a base fee",
+        "target_customer": "Kleinbetriebe and growing teams in Germany",
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Core (16 Mitarbeiter)",
+              "price": 57.6,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "64,00 € list, 57,60 € billed annually; plus 39,00 € monthly base fee (Basic support), plus VAT"
+            },
+            {
+              "name": "Premium (16 Mitarbeiter)",
+              "price": 86.4,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "96,00 € list; plus 39,00 € monthly base fee, plus VAT; includes shift planning"
+            },
+            {
+              "name": "Professional (16 Mitarbeiter)",
+              "price": 129.6,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "144,00 € list; plus 39,00 € monthly base fee"
+            }
+          ]
+        },
+        "sources": [
+          "https://www.papershift.com/preise",
+          "https://help.papershift.com/de/erste-schritte/012"
+        ],
+        "offers_difference": {
+          "answer": "no",
+          "quote": null,
+          "source": "https://www.papershift.com/preise"
+        }
+      },
+      {
+        "name": "Caspeco",
+        "url": "https://caspeco.com",
+        "positioning": "Swedish all-in-one restaurant platform (staff scheduling, POS, booking) for hospitality businesses in Europe",
+        "target_customer": "Restaurants, hotels and cafés (6,500+ customers in Europe per kassafakta.se)",
+        "pricing": {
+          "model": "custom",
+          "tiers": []
+        },
+        "sources": [
+          "https://caspeco.com/personalsystem-funktioner",
+          "https://saasverket.se/program/caspeco",
+          "https://kassafakta.se/kassasystem/caspeco",
+          "https://caspeco.com"
+        ],
+        "offers_difference": {
+          "answer": "no",
+          "quote": null,
+          "source": "https://caspeco.com"
+        }
+      },
+      {
+        "name": "Shiftbase",
+        "url": "https://www.shiftbase.com",
+        "positioning": "European shift scheduling with free plan up to 15 employees, then base price plus per-user fees",
+        "target_customer": null,
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Free",
+              "price": 0,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "Up to 15 employees, 1 department"
+            },
+            {
+              "name": "Basic (billed monthly)",
+              "price": 30,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "Includes 6 employees; €4/m for each additional user; shift swaps included"
+            },
+            {
+              "name": "Premium (billed monthly)",
+              "price": 75,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "Includes 12 employees; €5.25/m per additional user"
+            }
+          ]
+        },
+        "sources": [
+          "https://www.shiftbase.com/pricing"
+        ],
+        "offers_difference": {
+          "answer": "no",
+          "quote": null,
+          "source": "https://www.shiftbase.com/pricing"
+        }
+      },
+      {
+        "name": "Quinyx",
+        "url": "https://www.quinyx.com",
+        "positioning": "Swedish AI workforce management and scheduling for mid-size and enterprise shift-based businesses; pricing sales-quoted",
+        "target_customer": null,
+        "pricing": {
+          "model": "custom",
+          "tiers": []
+        },
+        "sources": [
+          "https://selecthub.com/workforce-management-software/quinyx-vs-sap-workforce-management",
+          "https://www.quinyx.com/"
+        ],
+        "offers_difference": {
+          "answer": "no",
+          "quote": null,
+          "source": "https://www.quinyx.com/"
+        }
+      },
+      {
+        "name": "tamigo",
+        "url": "https://www.tamigo.com",
+        "positioning": "Danish workforce management for retail and hospitality chains, priced per package per department (location) per month, larger tiers quoted",
+        "target_customer": "Mid-size and enterprise retail and hospitality chains",
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Essential",
+              "price": 15,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "as reported by europeanpurpose.com; vendor pricing page shows no prices to our reader"
+            },
+            {
+              "name": "Standard",
+              "price": 30,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "as reported by europeanpurpose.com; adds shift exchanges"
+            },
+            {
+              "name": "Advanced / Premium",
+              "price": null,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per location",
+              "notes": "custom pricing"
+            }
+          ]
+        },
+        "sources": [
+          "https://europeanpurpose.com/tool/tamigo",
+          "https://capterra.com/p/160334/Tamigo",
+          "https://www.tamigo.com/pricing",
+          "https://tamigo.com/support",
+          "https://tamigo.com/landings/optimize-staff-operations-in-restaurants-and-caf%C3%A9s"
+        ],
+        "offers_difference": {
+          "answer": "no",
+          "quote": null,
+          "source": "https://tamigo.com/support"
+        }
+      },
+      {
+        "name": "Työvuorolista",
+        "url": "https://www.tyovuorolista.fi",
+        "positioning": "Finnish shift scheduling for restaurants, cafés, hotels and shops; flat price per account in employee-count bands, no per-employee fees",
+        "target_customer": "Finnish shift-work businesses incl. cafés",
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Mini",
+              "price": 0,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "Up to 3 employees; VAT added"
+            },
+            {
+              "name": "Tiimi 10 (billed monthly)",
+              "price": 24,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "Up to 10 employees; unlimited locations per account; no per-employee fees, setup fee or fixed term"
+            },
+            {
+              "name": "Tiimi 10 (billed annually)",
+              "price": 216,
+              "currency": "EUR",
+              "billing_period": "yearly",
+              "unit": "per account",
+              "notes": "Up to 10 employees"
+            },
+            {
+              "name": "Tiimi 25 (billed monthly)",
+              "price": 49,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "Up to 25 employees"
+            },
+            {
+              "name": "Tiimi 25 (billed annually)",
+              "price": 441,
+              "currency": "EUR",
+              "billing_period": "yearly",
+              "unit": "per account",
+              "notes": "Up to 25 employees"
+            },
+            {
+              "name": "Tiimi 50 (billed monthly)",
+              "price": 119,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "Up to 50 employees"
+            },
+            {
+              "name": "Tiimi 100 (billed monthly)",
+              "price": 249,
+              "currency": "EUR",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "Up to 100 employees"
+            }
+          ]
+        },
+        "sources": [
+          "https://tyovuorolista.fi/hinnoittelu",
+          "https://tyovuorolista.fi/llms.txt"
+        ],
+        "offers_difference": {
+          "answer": "no",
+          "quote": null,
+          "source": "https://tyovuorolista.fi/hinnoittelu"
+        }
+      },
+      {
+        "name": "Connecteam",
+        "url": "https://connecteam.com",
+        "positioning": "Deskless-workforce app (scheduling, time clock, comms) with a flat base price for 30 users plus per-extra-user fees",
+        "target_customer": null,
+        "pricing": {
+          "model": "subscription",
+          "tiers": [
+            {
+              "name": "Basic (billed monthly)",
+              "price": 35,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": "Up to 30 users base; extra users charged per hub"
+            },
+            {
+              "name": "Basic (billed annually)",
+              "price": 348,
+              "currency": "USD",
+              "billing_period": "yearly",
+              "unit": "per account",
+              "notes": "Equivalent monthly cost $29"
+            },
+            {
+              "name": "Advanced (billed monthly)",
+              "price": 59,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": null
+            },
+            {
+              "name": "Advanced (billed annually)",
+              "price": 588,
+              "currency": "USD",
+              "billing_period": "yearly",
+              "unit": "per account",
+              "notes": null
+            },
+            {
+              "name": "Expert (billed monthly)",
+              "price": 119,
+              "currency": "USD",
+              "billing_period": "monthly",
+              "unit": "per account",
+              "notes": null
+            }
+          ]
+        },
+        "sources": [
+          "https://help.connecteam.com/en/articles/2598444-yearly-plans-with-connecteam",
+          "https://help.connecteam.com/en/articles/6410944-the-small-business-plan",
+          "https://help.connecteam.com/en/articles/8343725-seat-pricing"
+        ],
+        "offers_difference": {
+          "answer": "no",
+          "quote": null,
+          "source": "https://help.connecteam.com/en/articles/6410944-the-small-business-plan"
+        }
+      }
+    ],
+    "market_size": [
+      {
+        "metric": "TAM",
+        "value": 2890000000,
+        "currency": "USD",
+        "year": 2026,
+        "scope": "Europe workforce management software market (all industries and sizes)",
+        "source": "https://mordorintelligence.com/industry-reports/europe-workforce-management-software-market-industry",
+        "quote": "The Europe Workforce Management Software Market size in 2026 is estimated at USD 2.89 billion, growing from 2025 value of USD 2.66 billion",
+        "evidence": "page"
+      }
+    ],
+    "signals": [
+      {
+        "claim": "Caspeco (Swedish hospitality staff scheduling + POS) reports 280 employees and over 6,500 customers in Europe, and acquired POS firm Trivec in 2025.",
+        "source": "https://kassafakta.se/kassasystem/caspeco",
+        "quote": "I dag uppger bolaget 280 anställda, kontor i fyra länder och över 6 500 kunder i Europa: restauranger, hotell och upplevelseverksamheter.",
+        "evidence": "page"
+      },
+      {
+        "claim": "7shifts says it is trusted by 55,000+ restaurants.",
+        "source": "https://www.7shifts.com/pricing",
+        "quote": "Trusted by 55,000+ restaurants",
+        "evidence": "page"
+      },
+      {
+        "claim": "A small two-location 7shifts customer complains that prices keep rising and they pay for features they don't use.",
+        "source": "https://reddit.com/r/restaurant/comments/1rrmqi3/7shifts_alternatives_that_wont_break_the_bank",
+        "quote": "But the pricing keeps going up and half the features we're paying for we don't even use.",
+        "evidence": "page"
+      },
+      {
+        "claim": "A restaurant owner says an online scheduling tool at about $20/month is worth it, and that staff swapping their own shifts with owner approve/deny is a key benefit — i.e. willingness to pay exists but the feature is already standard.",
+        "source": "https://reddit.com/r/restaurantowners/comments/1q8espv/scheduling_programs",
+        "quote": "Using an online schedule tool is 100% worth the $20/mo for the time saved. Having them swap their own shifts and you just hit approve or deny is a godsend too.",
+        "evidence": "page"
+      },
+      {
+        "claim": "Per-user pricing grows painful as teams get bigger; users note Deputy charges extra for group messaging beyond 10 users.",
+        "source": "https://reddit.com/r/restaurateur/comments/1t6a364/breakroom_app_and_deputy_compared_for_scheduling",
+        "quote": "Group messaging on both is capped at 10 users. Want group chat beyond 10 people? That's Messaging+ at $1.95 per user on top.",
+        "evidence": "page"
+      },
+      {
+        "claim": "A buyer's guide puts typical restaurant scheduling cost for independents at $30–70 per location per month.",
+        "source": "https://restaurantvelocity.com/blog/restaurant-scheduling-software",
+        "quote": "For independents and small groups, expect $30 to $70/location/month.",
+        "evidence": "page"
+      },
+      {
+        "claim": "Planday raised its Plus plan per-user price from €4.49 to €4.99 (+11.1%) on 27 July 2026, per a third-party price tracker.",
+        "source": "https://pricetrack.dev/products/planday",
+        "quote": "| Jul 27, 2026 | Plus | Increase | €4.49 | €4.99 | +11.1% |",
+        "evidence": "page"
+      },
+      {
+        "claim": "Deputy introduced a minimum monthly spend of USD 30 per invoice on its monthly plans from September 1, 2025, raising the floor cost for very small teams.",
+        "source": "https://www.deputy.com/pricing",
+        "quote": "there is a minimum monthly spend of USD $30/AUD $30/GBP £20 per month per invoice on our monthly Lite, Core & Pro plans from September 1, 2025"
+      },
+      {
+        "claim": "A review notes Planday's minimum seat counts weigh on very small teams and that a five-person café can manage with a group chat — the free substitute ShiftSwap must beat.",
+        "source": "https://protooled.com/service-businesses/tools/planday",
+        "quote": "Very small teams will also feel the minimum seat counts and the annual commitment more than the product benefit; a five-person cafe can run a rota in a group chat and lose nothing.",
+        "evidence": "page"
+      }
+    ],
+    "conflicts": [],
+    "coverage_met": true,
+    "coverage": {
+      "competitors": 10,
+      "competitors_with_pricing": 10,
+      "market_size_figures": 1,
+      "space_declared_empty": false,
+      "met": true,
+      "gaps": []
+    },
+    "unknowns": [
+      "No scheduling vendor found that offers a written price lock or grandfathered price for existing customers (searched English price-lock/grandfathering terms; Deputy's pricing page instead states 'Price and availability may change'). Independent-vs-chain café split for Finland and Sweden also not found; only German chain outlet counts (Tchibo 550+, Coffee Fellows 245, Starbucks ~160) were seen, unrecorded."
+    ],
+    "reasoning_summary": "Shift scheduling for hospitality is crowded: most tools charge per user (Deputy, Planday), per location with employee caps (7shifts, tamigo), or a base fee plus per-user charges (Shiftbase, Papershift, Connecteam), while Caspeco and Quinyx are sales-quoted. The closest match to your model is Työvuorolista, which charges a flat price per account in employee bands with no per-employee fees, though no record shows any competitor guaranteeing a fixed price for as long as the customer stays. Price pressure is visible in the records: a 7shifts customer complains prices keep rising, a tracker shows Planday raising its Plus per-user price, and Deputy added a USD 30 monthly minimum spend. A buyer's guide puts typical independent spend at $30–70 per location per month, one owner calls about $20/month worthwhile, and a review notes very small cafés can get by with a group chat, so your free substitute is real.",
+    "customer_counts": [
+      {
+        "segment": "Cafés (umsatzsteuerpflichtige Unternehmen im Gastgewerbe), Statistisches Bundesamt via DEHOGA",
+        "match": "target_segment",
+        "geography": "Germany",
+        "count": 11614,
+        "year": 2024,
+        "kind": "industry_body",
+        "source": "https://dehoga.de/zahlen-fakten/anzahl-der-unternehmen",
+        "quote": "| Cafés | 11.614 | 11.153 | 10.679 | 9.898 | 10.603 | 11.761 | 11.666 | 11.608 | 11.487 |",
+        "evidence": "page"
+      },
+      {
+        "segment": "Cafés in B2B address database",
+        "match": "target_segment",
+        "geography": "Germany",
+        "count": 22500,
+        "year": 2026,
+        "kind": "commercial_directory",
+        "source": "https://dieanalysten.com/en/statistics/cafes",
+        "quote": "The B2B database of dieanalysten GmbH alone lists more than 22,500 cafés in Germany (October 2026).",
+        "evidence": "page"
+      },
+      {
+        "segment": "Companies in SNI 56 restaurant, catering and bar activities (SCB Företagsdatabas); cafés are inside 56110 under SNI 2025",
+        "match": "broader",
+        "geography": "Sweden",
+        "count": 29450,
+        "year": 2025,
+        "kind": "official_statistic",
+        "source": "https://xn--affrslivet-s5a.com/bransch/restauranger-cateringforetag-barer-och-pubar",
+        "quote": "Restauranger, cateringföretag, barer och pubar är en bransch (SNI 56) med **29 450 företag** i Sverige 2025",
+        "evidence": "page"
+      },
+      {
+        "segment": "Cafés, bakeries and konditorier listed in a directory",
+        "match": "target_segment",
+        "geography": "Sweden",
+        "count": 6675,
+        "year": null,
+        "kind": "commercial_directory",
+        "source": "https://svenskafik.se",
+        "quote": "Svenskafik samlar 6 675 kaféer, bagerier och konditorier i 1 090 orter över hela Sverige.",
+        "evidence": "page"
+      },
+      {
+        "segment": "Baarit ja kahvilat (TOL 56.30, bars and cafés) enterprises, Statistics Finland via TEM Toimialaraportti; café-restaurants are classified under restaurants and not included",
+        "match": "broader",
+        "geography": "Finland",
+        "count": 1420,
+        "year": 2022,
+        "kind": "official_statistic",
+        "source": "https://julkaisut.valtioneuvosto.fi/bitstream/handle/10024/165557/TEM_2024_1_T.pdf",
+        "quote": "Baarit ja kahvilat 1 376 1 440 1 401 1 390 1 420",
+        "evidence": "page"
+      },
+      {
+        "segment": "Food service (ravitsemistoiminta, TOL 56) enterprises",
+        "match": "broader",
+        "geography": "Finland",
+        "count": 12900,
+        "year": 2022,
+        "kind": "official_statistic",
+        "source": "https://julkaisut.valtioneuvosto.fi/bitstream/handle/10024/165557/TEM_2024_1_T.pdf",
+        "quote": "Vuonna 2022 ravitsemistoiminnassa toimi 12 900 yritystä (Taulukko 6).",
+        "evidence": "page"
+      },
+      {
+        "segment": "Cafés in Finland mapped in OpenStreetMap (amenity=cafe), including chains",
+        "match": "target_segment",
+        "geography": "Finland",
+        "count": 2662,
+        "year": null,
+        "kind": "commercial_directory",
+        "source": "https://listbase.org/fi/finance/fi-kahvilat",
+        "quote": "Luettelo: 2662 kahvilaa Suomessa OpenStreetMap-datasta (amenity=cafe) - nimi ja koordinaatit (WGS84).",
+        "evidence": "page"
+      },
+      {
+        "segment": "Cafés that are Kleingewerbetreibende or Freiberufler (smallest size class; branches not counted separately)",
+        "match": "narrower",
+        "geography": "Germany",
+        "count": 14110,
+        "year": 2026,
+        "kind": "commercial_directory",
+        "source": "https://listflix.de/statistik/cafes",
+        "quote": "| Kleingewerbe/Freiberuf | 14.110 | 74,4 % | |",
+        "evidence": "page"
+      }
+    ],
+    "addressable_customers": {
+      "total": 20951,
+      "target_segment_total": 20951,
+      "by_geography": [
+        {
+          "segment": "Cafés in Finland mapped in OpenStreetMap (amenity=cafe), including chains",
+          "match": "target_segment",
+          "geography": "Finland",
+          "count": 2662,
+          "year": null,
+          "kind": "commercial_directory",
+          "source": "https://listbase.org/fi/finance/fi-kahvilat",
+          "quote": "Luettelo: 2662 kahvilaa Suomessa OpenStreetMap-datasta (amenity=cafe) - nimi ja koordinaatit (WGS84).",
+          "evidence": "page"
+        },
+        {
+          "segment": "Cafés, bakeries and konditorier listed in a directory",
+          "match": "target_segment",
+          "geography": "Sweden",
+          "count": 6675,
+          "year": null,
+          "kind": "commercial_directory",
+          "source": "https://svenskafik.se",
+          "quote": "Svenskafik samlar 6 675 kaféer, bagerier och konditorier i 1 090 orter över hela Sverige.",
+          "evidence": "page"
+        },
+        {
+          "segment": "Cafés (umsatzsteuerpflichtige Unternehmen im Gastgewerbe), Statistisches Bundesamt via DEHOGA",
+          "match": "target_segment",
+          "geography": "Germany",
+          "count": 11614,
+          "year": 2024,
+          "kind": "industry_body",
+          "source": "https://dehoga.de/zahlen-fakten/anzahl-der-unternehmen",
+          "quote": "| Cafés | 11.614 | 11.153 | 10.679 | 9.898 | 10.603 | 11.761 | 11.666 | 11.608 | 11.487 |",
+          "evidence": "page"
+        }
+      ],
+      "broader_geographies": [],
+      "missing_geographies": [],
+      "method": "One count per geography. A count of the target segment is used where there is one: an official statistic before an industry body before a commercial directory before an estimate, then the most recent, then the lower count. Where every count is of a broader population, the smallest of them is used and the geography is listed as broader."
+    },
+    "stated_difference": "one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays"
+  },
+  "decision": {
+    "decision": "build",
+    "iterate_reason": null,
+    "scores": {
+      "market": 5,
+      "competition": 3,
+      "differentiation": 3,
+      "unit_economics": 5,
+      "willingness_to_pay": 5,
+      "founder_fit": 5
+    },
+    "justifications": [
+      {
+        "dimension": "market",
+        "text": "The only market figure is the whole European workforce-management software market, which grew from USD 2.66B in 2025 to USD 2.89B in 2026. It covers all industries, so it is much broader than cafés. Separate counts put about 20,951 cafés across Finland, Sweden and Germany. The EUR 10k monthly goal is the founder's own.",
+        "sources": [
+          "https://mordorintelligence.com/industry-reports/europe-workforce-management-software-market-industry",
+          "https://dehoga.de/zahlen-fakten/anzahl-der-unternehmen",
+          "https://svenskafik.se",
+          "https://listbase.org/fi/finance/fi-kahvilat"
+        ]
+      },
+      {
+        "dimension": "competition",
+        "text": "8 direct competitors, 2 of them established or funded (7shifts, Caspeco), and the evidence shows no clear gap they leave open.",
+        "sources": [
+          "https://reddit.com/r/restaurant/comments/1rrmqi3/7shifts_alternatives_that_wont_break_the_bank",
+          "https://protooled.com/service-businesses/tools/planday",
+          "https://www.7shifts.com/pricing",
+          "https://www.deputy.com/pricing",
+          "https://www.planday.com/pricing/",
+          "https://www.papershift.com/preise",
+          "https://caspeco.com/personalsystem-funktioner",
+          "https://www.shiftbase.com/pricing",
+          "https://tyovuorolista.fi/hinnoittelu",
+          "https://help.connecteam.com/en/articles/2598444-yearly-plans-with-connecteam"
+        ]
+      },
+      {
+        "dimension": "differentiation",
+        "text": "The difference from 7shifts, Deputy, Planday, Papershift and 4 more is incremental: they could copy it.",
+        "sources": [
+          "https://tyovuorolista.fi/hinnoittelu",
+          "https://www.deputy.com/pricing",
+          "https://reddit.com/r/restaurant/comments/1rrmqi3/7shifts_alternatives_that_wont_break_the_bank",
+          "https://protooled.com/service-businesses/tools/planday"
+        ]
+      },
+      {
+        "dimension": "unit_economics",
+        "text": "These are the founder's own figures: EUR 19 per location per month in price, and EUR 3.5 per location per month in hosting and SMS costs.",
+        "sources": []
+      },
+      {
+        "dimension": "willingness_to_pay",
+        "text": "Businesses already pay for this. 7shifts says 55,000+ restaurants use it, and Caspeco reports over 6,500 paying customers in Europe. A buyer's guide puts typical spend for independents at $30–70 per location per month.",
+        "sources": [
+          "https://www.7shifts.com/pricing",
+          "https://kassafakta.se/kassasystem/caspeco",
+          "https://restaurantvelocity.com/blog/restaurant-scheduling-software",
+          "https://reddit.com/r/restaurantowners/comments/1q8espv/scheduling_programs"
+        ]
+      },
+      {
+        "dimension": "founder_fit",
+        "text": "By the founder's own account, they ran a two-location café in Helsinki for four years. They also sit on the board of a café owners' association with about 200 members.",
+        "sources": []
+      }
+    ],
+    "questions_for_founder": [],
+    "suggested_changes": [],
+    "reasoning_summary": "Yes. Passed 4 of 6 checks. Weak: 8 direct competitors, 2 of them established or funded (7shifts, Caspeco), and the evidence shows no clear gap they leave open. The difference from 7shifts, Deputy, Planday, Papershift and 4 more is incremental: they could copy it.",
+    "level": "yes",
+    "checks": {
+      "market": "pass",
+      "competition": "weak",
+      "differentiation": "weak",
+      "unit_economics": "pass",
+      "willingness_to_pay": "pass",
+      "founder_fit": "pass"
+    },
+    "score": {
+      "passed": 4,
+      "weak": 2,
+      "failed": 0,
+      "unknown": 0,
+      "total": 6,
+      "needed": 3
+    },
+    "flags": [
+      {
+        "dimension": "competition",
+        "kind": "weak",
+        "fixable": false,
+        "rule": "competition.crowded",
+        "reason": "8 direct competitors, 2 of them established or funded (7shifts, Caspeco), and the evidence shows no clear gap they leave open.",
+        "advice": "Expect to win customers from them one at a time: start with the narrowest segment where you can be the obvious choice.",
+        "sources": [
+          "https://www.7shifts.com/pricing",
+          "https://www.deputy.com/pricing",
+          "https://www.planday.com/pricing/",
+          "https://www.papershift.com/preise",
+          "https://caspeco.com/personalsystem-funktioner",
+          "https://www.shiftbase.com/pricing",
+          "https://tyovuorolista.fi/hinnoittelu",
+          "https://help.connecteam.com/en/articles/2598444-yearly-plans-with-connecteam"
+        ]
+      },
+      {
+        "dimension": "differentiation",
+        "kind": "weak",
+        "fixable": false,
+        "rule": "differentiation.incremental",
+        "reason": "The difference from 7shifts, Deputy, Planday, Papershift and 4 more is incremental: they could copy it.",
+        "advice": "Lean on what they cannot or will not copy: a segment they ignore, a channel you own, or a cost advantage.",
+        "sources": [
+          "https://tyovuorolista.fi/hinnoittelu",
+          "https://www.deputy.com/pricing",
+          "https://reddit.com/r/restaurant/comments/1rrmqi3/7shifts_alternatives_that_wont_break_the_bank",
+          "https://protooled.com/service-businesses/tools/planday"
+        ]
+      }
+    ],
+    "metrics": {
+      "direct_competitors": 8,
+      "strong_direct_competitors": 2,
+      "paid_competitors": 10,
+      "free_only_competitors": 0,
+      "currency": "EUR",
+      "unit_cost": 3.5,
+      "price_floor": 11.67,
+      "market_prices": {
+        "count": 6,
+        "min": 24,
+        "median": 30.91,
+        "max": 86.4
+      },
+      "founder_price": 19,
+      "goal_share_of_market": 0.0154,
+      "addressable_customers": 20951,
+      "bottom_up_market": 7770916.36,
+      "target_segment_customers": 20951,
+      "bottom_up_market_floor": 7770916.36
+    },
+    "insufficient_evidence": [],
+    "round": 2,
+    "final_recommendation": false
+  },
+  "trace": {
+    "reasoning": {
+      "plan": "Your updated profile now rests on pricing: a flat EUR 19 per location, no per-user fees, and a price that never rises. This round checks whether any competitor already offers that, including free tiers. It also looks for evidence that cafés have been hit by competitor price increases or per-seat costs, and what a typical 8–12 person café actually pays today. It also fills the gaps left from round 1: Quinyx's pricing, Tamigo, and the share of cafés that are independent rather than chain-owned, so that the 'tens of thousands' figure and the roughly 527 locations needed for EUR 10k MRR can be tested.",
+      "research": "None of the 10 competitors I recorded offers your full difference: one flat price per location, no per-user fees, and a price that stays fixed for as long as the café stays. But two already cover the first two parts, so the price lock is the only part nobody offers.\n\n**Closest competitors**\n- **tamigo** charges per location. Third-party sites report €15 a month for Essential and €30 for Standard. Its own support page confirms \"per department/per month\" pricing, but its pricing page showed no figures I could read.\n- **Työvuorolista** is a Finnish tool built for cafés and restaurants. It charges a flat price per account with \"no per-employee fees\": €24 a month for up to 10 staff and €49 for up to 25. An account can include any number of locations.\n- **Free plans undercut €19:** Shiftbase is free for up to 15 employees and Connecteam for up to 10. 7shifts also has a free plan, but its paid plans are per location and start at $39.99 a month (billed annually).\n- **Price lock:** no scheduling vendor I found promises one. Deputy's pricing page says \"Price and availability may change\". A price tracker shows Planday raising its Plus plan from €4.49 to €4.99 per user (+11.1%) in July 2026. Deputy has added a $30 monthly minimum spend since September 2025.\n\n**How many cafés**\n- **Germany:** 11,614 cafés (federal statistics office via the hotel and restaurant association DEHOGA). A business directory lists about 22,500.\n- **Sweden:** 6,675 cafés, bakeries and konditorier in a directory.\n- **Finland:** 1,420 businesses (bars and cafés together) to 2,662 cafés on OpenStreetMap.\n\nThat is roughly 20,000–32,000 cafés across the three countries, chains included. So \"tens of thousands\" only holds at the top of that range. Reaching €10k a month at €19 means about 527 locations, roughly 2–3% of all cafés. Finland alone is too small to get you there, which makes Germany the market that matters.\n\n**Still missing**\n- The share of independent versus chain cafés in all three countries. In Germany I saw the large chains (Tchibo, Coffee Fellows, Starbucks) but did not record their figures.\n- Quinyx's prices, which are sales-quoted.\n- tamigo's prices from its own site.\n\n**What surprised me**\n- Työvuorolista, a Finnish competitor you didn't name, already sells \"no per-employee fees\" to Finnish cafés at about your price.\n- Free plans from Shiftbase and Connecteam already reach typical café team sizes.\n\nThat leaves the lifelong price lock, plus your access to the 200-member owners' association, as the clearest openings.",
+      "report": "Shift scheduling for hospitality is crowded: most tools charge per user (Deputy, Planday), per location with employee caps (7shifts, tamigo), or a base fee plus per-user charges (Shiftbase, Papershift, Connecteam), while Caspeco and Quinyx are sales-quoted. The closest match to your model is Työvuorolista, which charges a flat price per account in employee bands with no per-employee fees, though no record shows any competitor guaranteeing a fixed price for as long as the customer stays. Price pressure is visible in the records: a 7shifts customer complains prices keep rising, a tracker shows Planday raising its Plus per-user price, and Deputy added a USD 30 monthly minimum spend. A buyer's guide puts typical independent spend at $30–70 per location per month, one owner calls about $20/month worthwhile, and a review notes very small cafés can get by with a group chat, so your free substitute is real.",
+      "decision": "Yes. Passed 4 of 6 checks. Weak: 8 direct competitors, 2 of them established or funded (7shifts, Caspeco), and the evidence shows no clear gap they leave open. The difference from 7shifts, Deputy, Planday, Papershift and 4 more is incremental: they could copy it."
+    },
+    "assessment": {
+      "market": {
+        "figure_index": 0,
+        "trend": "growing",
+        "revenue_goal": {
+          "amount": 10000,
+          "period": "month",
+          "currency": "EUR"
+        },
+        "note": "The only market figure is the whole European workforce-management software market, which grew from USD 2.66B in 2025 to USD 2.89B in 2026. It covers all industries, so it is much broader than cafés. Separate counts put about 20,951 cafés across Finland, Sweden and Germany. The EUR 10k monthly goal is the founder's own.",
+        "sources": [
+          "https://mordorintelligence.com/industry-reports/europe-workforce-management-software-market-industry",
+          "https://dehoga.de/zahlen-fakten/anzahl-der-unternehmen",
+          "https://svenskafik.se",
+          "https://listbase.org/fi/finance/fi-kahvilat"
+        ]
+      },
+      "competition": {
+        "rivals": [
+          {
+            "name": "7shifts",
+            "overlap": "direct",
+            "scale": "incumbent",
+            "scale_source": "https://www.7shifts.com/pricing",
+            "comparable_tier": "Essentials (billed monthly)"
+          },
+          {
+            "name": "Deputy",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": null
+          },
+          {
+            "name": "Planday",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": null
+          },
+          {
+            "name": "Papershift",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": "Premium (16 Mitarbeiter)"
+          },
+          {
+            "name": "Caspeco",
+            "overlap": "direct",
+            "scale": "incumbent",
+            "scale_source": "https://kassafakta.se/kassasystem/caspeco",
+            "comparable_tier": null
+          },
+          {
+            "name": "Shiftbase",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": "Basic (billed monthly)"
+          },
+          {
+            "name": "Quinyx",
+            "overlap": "adjacent",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": null
+          },
+          {
+            "name": "tamigo",
+            "overlap": "adjacent",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": "Standard"
+          },
+          {
+            "name": "Työvuorolista",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": "Tiimi 10 (billed monthly)"
+          },
+          {
+            "name": "Connecteam",
+            "overlap": "direct",
+            "scale": "unknown",
+            "scale_source": null,
+            "comparable_tier": "Basic (billed monthly)"
+          }
+        ],
+        "gap": "partial",
+        "gap_description": "Very small cafés that are put off by rising prices, per-seat minimums and paying for features they don't use.",
+        "note": "Many scheduling tools already sell to small hospitality businesses in these countries. Two of them, 7shifts and Caspeco, are large. But a 7shifts customer complains that prices keep rising, and a review says very small cafés feel Planday's seat minimums.",
+        "sources": [
+          "https://reddit.com/r/restaurant/comments/1rrmqi3/7shifts_alternatives_that_wont_break_the_bank",
+          "https://protooled.com/service-businesses/tools/planday"
+        ]
+      },
+      "differentiation": {
+        "stated_difference": "one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays",
+        "offered_by": [],
+        "angle": "partial",
+        "note": "No competitor in the report offers the whole package. Flat per-account pricing with no per-employee fees already exists at Työvuorolista. The research found no vendor promising a fixed price for life, but any vendor could adopt such a policy.",
+        "sources": [
+          "https://tyovuorolista.fi/hinnoittelu",
+          "https://www.deputy.com/pricing"
+        ]
+      },
+      "unit_economics": {
+        "usage": [
+          {
+            "driver": "hosting and SMS notifications",
+            "units_per_customer_per_month": 1
+          }
+        ],
+        "founder_price": {
+          "amount": 19,
+          "period": "month",
+          "currency": "EUR"
+        },
+        "note": "These are the founder's own figures: EUR 19 per location per month in price, and EUR 3.5 per location per month in hosting and SMS costs."
+      },
+      "willingness_to_pay": {
+        "evidence": "direct",
+        "note": "Businesses already pay for this. 7shifts says 55,000+ restaurants use it, and Caspeco reports over 6,500 paying customers in Europe. A buyer's guide puts typical spend for independents at $30–70 per location per month.",
+        "sources": [
+          "https://www.7shifts.com/pricing",
+          "https://kassafakta.se/kassasystem/caspeco",
+          "https://restaurantvelocity.com/blog/restaurant-scheduling-software",
+          "https://reddit.com/r/restaurantowners/comments/1q8espv/scheduling_programs"
+        ]
+      },
+      "founder_fit": {
+        "edge": "strong",
+        "note": "By the founder's own account, they ran a two-location café in Helsinki for four years. They also sit on the board of a café owners' association with about 200 members."
+      },
+      "questions_for_founder": [],
+      "pivots": [
+        "Lead with a written lifetime price lock for small cafés: no vendor offering one was found, and users complain about rising prices (7shifts complaint, Planday +11.1% increase, Deputy's new USD 30 minimum).",
+        "Focus on the smallest cafés (up to about 10 staff) that per-seat minimums push out (Deputy USD 30 minimum, Planday seat minimums). This group currently falls back on group chats, according to the Planday review.",
+        "Focus on German cafés (11,614 per DEHOGA) with a single flat price per location, undercutting Papershift's package plus EUR 39 base fee. Työvuorolista, the closest flat-price rival, is Finland-focused in the report."
+      ]
+    },
+    "keenable": {
+      "units_used": 21,
+      "budget": 40,
+      "searches": 10,
+      "pages_read": 11,
+      "requests": 57,
+      "sources_seen": 117
+    },
+    "llm": {
+      "requests": 13,
+      "input_tokens": 28858,
+      "output_tokens": 20008,
+      "cache_read_input_tokens": 322743,
+      "cache_creation_input_tokens": 55048,
+      "estimated_usd": 0.86,
+      "by_step": {
+        "plan": {
+          "requests": 1,
+          "input_tokens": 2464,
+          "output_tokens": 2762,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0,
+          "estimated_usd": 0.07
+        },
+        "research": {
+          "requests": 10,
+          "input_tokens": 22,
+          "output_tokens": 11487,
+          "cache_read_input_tokens": 322743,
+          "cache_creation_input_tokens": 55048,
+          "estimated_usd": 0.57
+        },
+        "report": {
+          "requests": 1,
+          "input_tokens": 10343,
+          "output_tokens": 1696,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0,
+          "estimated_usd": 0.08
+        },
+        "decision": {
+          "requests": 1,
+          "input_tokens": 16029,
+          "output_tokens": 4063,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0,
+          "estimated_usd": 0.15
+        }
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://www.7shifts.com/pricing",
+        "via": "previous_round",
+        "texts": [
+          "Monthly Annual\nSave 10% with Annual Billing\n…\n* Availability and time off requests\n## Essentials\nUnlock advanced scheduling and team communication tools.\n$44.99\n$39.99\nPer month/location\nUp to 30 employees\n1-10 locations\n…\nBest value\n## Pro\nCombine advanced scheduling, time clocking, and compliance in one platform.\n$89.99\n$79.99\nPer month/location\nUp to 60 employees\n1-10 locations\n…\n* Manager Log Book\n## Premium\nYour complete plan—scheduling, payroll, plus tip and task management.\n$149.99\n$134.99\nPer month/location\nUnlimited employees\n1-10 locations\nStart free trial\n### Everything in Pro, and\n* Tip Management\nValued at $49.99\n* Task Management\nValued at $12.99\n* 7shifts Payroll*\nValued at $39.99\n* Permission templates for faster profile creation\n* Advanced hourly labor forecast\n* Advanced labor recommendations\n* Advanced operational insights and reporting\n* Employee Training\nValued at $99.00\n*+$6/mo per employee paid if you pay your team via 7shifts Payroll.\nMore than 10 locations?Connect with our sales team for enterprise and franchise quotes\n7shifts Payroll\n$39.99\nPer month/location\nIncluded with premium!\n+ $6 per month/employee paid\nDon't pay for Payroll until your first pay run.\nBook a Payroll demo\n*limited time*\n…\n## 7shifts Payroll\n…\nAutomate tax payments and filings\nUnlimited regular and off cycle runs\nBook a 7shifts Payroll demo\n### $39.99\nPer month/location\n$0 on our Premium plan!\n+ $6/month per employee paid\nBook a 7shifts Payroll demo\n## Tip Management\nCalculate and distribute your team's tips.\n### $49.99\nPer month/location\nAutomatic tip calculation\nTip distribution between or within teams\nMobile tip earning reports for employees\nSend tips to payroll for payment and taxation\n### $49.99\nPer month/location\nManager Log Book\nKeep managers in sync with your customizable digital red book.\n$14.99\nPer month\nPer location\nTask Management\nKeep your team accountable with customizable digital tasks lists you can assign.\n$12.99\nPer month\nPer location\nEmployee Onboarding\nUS only\nGo paperless and securely send, collect, and store onboarding packages for new hires.\n$2.99\nPer onboarding\npackage sent\n## Trusted by 55,000+ restaurants\n…\n##### Free\n#### Essentials\nStarting at\n##### $39.99\n#### Pro\nStarting at\n##### $79.99\n#### Premium\nStarting at\n##### $134.99\n- [x]\n#### Basic Scheduling\nBuild and publish schedules"
+        ]
+      },
+      {
+        "url": "https://www.deputy.com/pricing",
+        "via": "previous_round",
+        "texts": [
+          "One solution. Every workforce tool you need.\n### Lite\nEverything you need to get started with scheduling and time tracking\n$5\nper user per month (USD excl. all applicable taxes)\nbilled upfront or in monthly installments\nDeputy AIPrice and availability may change.\n…\n### Core\nMost popular\nAdvanced tools to streamline operations and boost productivity\n$6.50\nper user per month (USD excl. all applicable taxes)\nbilled upfront or in monthly installments\nDeputy AIPrice and availability may change.\n…\n- Customer success manager*\n### Pro\nComplete control with powerful automation, insights, & priority support\n$9\nper user per month (USD excl. all applicable taxes)\nbilled upfront or in monthly installments\nDeputy AIPrice and availability may change.\n…\nLet’s design Deputy to fit your business perfectly. Get in touch to find out more.\n## Customize your Deputy plan with our powerful add-ons\n### Deputy Payroll enabled by Paycor\n$8USD (excl. all applicable taxes)per user per month billed monthly + $49 monthly base fee\nPayroll day doesn't have to be the hardest part of your week. Deputy Payroll enabled by Paycor sends your approved times…\nLearn more\n### HR\n$2USD (excl. all applicable taxes)per user per month billed monthly\n**Everything you need to manage your people**\nAttract and track new hires, run paperless onboarding, securely manage documents and leave, gather team feedback, suppor…\nLearn more\n### Messaging+\n$1.95USD (excl. all applicable taxes)per user per month billed monthly\nUpgrade to a richer, more deeply integrated messaging experience. With shift-aware actions, role-based permissions, and …\nLearn more\n### Analytics+\n$1.50USD (excl. all applicable taxes)per user per month billed monthly\nDeputy Analytics+ gives you full control of your data with enterprise-grade customization, additional audit reporting, a…\nLearn more\n## Compare our plans\n…\n### FAQs\n- Do admin users or managers get charged?\nAll users/administrators/supervisors are considered users and will be counted in your total user number.\n- Is there a minimum monthly spend?\nYes - there is a minimum monthly spend of USD $30/AUD $30/GBP £20 per month per invoice on our monthly Lite, Core & Pro plans from September 1, 2025. The minimum monthly spend helps cover our upfront set-up and ongoing support and technology costs. This includes any product demonstrations, training and 24/7 help and support required.\n- When do SMS charges apply? And how much are they?\nSMS charges apply if the SMS message is sent via the Deputy platforms (Web app/iPad/mobile apps). An example of this wou…\nSMS charges vary by country and apply per 160 characters."
+        ]
+      },
+      {
+        "url": "https://www.planday.com/pricing/",
+        "via": "previous_round",
+        "texts": [
+          "Page title: Planday Pricing & Plans | Start Managing Smarter from £2.99"
+        ]
+      },
+      {
+        "url": "https://planday.com/de/buy-now",
+        "via": "previous_round",
+        "texts": [
+          "Starter\nBase fee\n........................................................................................................................…\n0,00 $\nPrice per user\n........................................................................................................................…\n2,99 $\nUsers\n........................................................................................................................…\n5 Users\nSubtotal\n........................................................................................................................…\n14,95 $\nTOTAL\n14,95 $\nexcl. VAT"
+        ]
+      },
+      {
+        "url": "https://planday.com/uk/smb",
+        "via": "previous_round",
+        "texts": [
+          "Get smarter scheduling, staff management, communication and time-tracking for up to 15 users. With a Starter package for small businesses from just £9.95 per month, there's a solution for every budget. Buy now and save 20% Plans that fit every budget Get started today from just £9.95 per month per 5 users. Buy an annual package and get a 20% discount."
+        ]
+      },
+      {
+        "url": "https://support.planday.com/hc/en-us/articles/115013662147-Open-shifts-Shift-requests-and-Shift-swaps",
+        "via": "previous_round",
+        "texts": []
+      },
+      {
+        "url": "https://planday.com/de/so-funktioniert-es/abwesenheits-und-urlaubsmanagement/abwesenheitsmanagement",
+        "title": "Abwesenheitsmanagement-Software für Teams | Planday",
+        "via": "search",
+        "texts": [
+          "$4.49\nPro Benutzer/Monat\n$15.00 monatliche Abogebühr / Min. 10 Benutzer.\n### Pro\nIndividuelle Preisgestaltung\nIndividuelle Preise. Perfekte Passform."
+        ]
+      },
+      {
+        "url": "https://www.papershift.com/preise",
+        "via": "previous_round",
+        "texts": [
+          "## Buchen Sie jetzt das Paket, das am besten zu Ihnen passt\n…\n10 % Rabatt\nCore\nFür Kleinbetriebe, die weg von Zettelwirtschaft wollen\n64,00 €57,60 €pro Monat, Abrechnung jährlich\n**16 Mitarbeiter**\nDigitale Zeiterfassung & Akte\n- Digitale Zeiterfassung via Smartphone / Tablet / Browser\n…\n- Archivierung von Mitarbeitern\n- DSGVO-konforme Datenspeicherung (EU-Hosting)\n- Basis-Rechtesystem\nZzgl. 39,00 € pro Monat Grundgebühr, zzgl. MwSt.\nEmpfohlenPremium\nFür wachsende Teams, die Struktur & Planung brauchen\n96,00 €86,40 €pro Monat, Abrechnung jährlich\n**16 Mitarbeiter**\nIntelligente Dienstplanung\n- Alle CORE Features\n…\n- Individuelle Arbeitszeitmodelle\n- Mehr-Standort-Planung\n- Erweiterte Pausenlogik\nZzgl. 39,00 € pro Monat Grundgebühr, zzgl. MwSt.\nProfessional\nFür komplexe Betriebe mit hohem Automatisierungsbedarf\n144,00 €129,60 €pro Monat, Abrechnung jährlich\n**16 Mitarbeiter**\nVollautomatisierung & Orga\n- Alle PREMIUM Features\n…\n- Erweiterte Rollen & Rechte\n- Änderungs-Historie (Revisionssicherheit)\n- Standort-Vorlagen (ideal bei vielen Filialen)\nZzgl. 39,00 € pro Monat Grundgebühr, zzgl. MwSt.\n* Jahres-Abo mit monatlicher oder jährlicher Abrechnung.\n## Was passiert nach Abschluss der Buchung?\n### Bestätigung\n…\n### Unsere Supportoptionen im Überblick\nBasic\ninkl. digitales Onboarding\n39 €pro Monat\n- 24/7 Mail-Support\n- Online-Helpdesk\n- Telefonischer Support (11:00–15:00 Uhr)\n- Pflichtbestandteil jedes Pakets\nPlus\ninkl. persönliches Onboarding\n99 €pro Monat\n- 24/7 Mail-Support\n- Online-Helpdesk\n- Telefonischer Support (10:00–16:00 Uhr)\n…\n- Backup-Feature\nExpert\ninkl. Premium Onboarding\n399 €pro Monat\n- 24/7 Mail-Support\n- Online-Helpdesk\n- Telefonischer Support (09:00–17:00 Uhr)"
+        ]
+      },
+      {
+        "url": "https://help.papershift.com/de/erste-schritte/012",
+        "via": "previous_round",
+        "texts": []
+      },
+      {
+        "url": "https://caspeco.com/personalsystem-funktioner",
+        "via": "previous_round",
+        "texts": []
+      },
+      {
+        "url": "https://saasverket.se/program/caspeco",
+        "via": "previous_round",
+        "texts": []
+      },
+      {
+        "url": "https://kassafakta.se/kassasystem/caspeco",
+        "via": "previous_round",
+        "texts": []
+      },
+      {
+        "url": "https://caspeco.com",
+        "title": "Caspeco | Helhetslösningar för restauranger & krögare",
+        "via": "fetch",
+        "texts": [
+          "Asked: How is the product priced (per location, per user, per employee, or quote)? Does the page promise a fixed price or price lock for existing customers? Which countries/customer types does it target? Quote the lines.\nAnswer: Pricing method: not stated\nFixed price or price lock: not stated\nTarget countries/customer types: \"över 20 000 verksamheter i Europa\"\nOn the page: hos över 20 000 verksamheter i Europa."
+        ]
+      },
+      {
+        "url": "https://www.shiftbase.com/pricing",
+        "via": "previous_round",
+        "texts": [
+          "- Scale and cancel anytime\n### Free\nFor small teams ready to leave spreadsheets behind.\n€0\n- Up to 15 employees\n- Free forever, no hidden costs\n- 1 department, 5 teams max.\n…\n- Access to Shiftbase AcademyFree courses that teach your team to get the most out of Shiftbase. Available in Dutch and …\n### Basic\nFor growing teams that need proper scheduling tools.\n€30\n/ monthbilled monthly\n- Includes 6 employees.\n- €4/m for each additional user\n- 5 departments, unlimited teams\n---\n- Smarter schedulingYour team joins in: availability, shift swaps, and open shifts they can claim.\n…\n### Premium\nBest value\nFor teams turning complex shifts into predictable labour costs.\n€75\n/ monthbilled monthly\n- Includes 12 employees.\n- €5.25/m for each additional user\n- Unlimited departments & teams\n---\n- Auto-schedulingFills the required shifts for several departments and locations, up to a month ahead. You check the dra…\n…\nConnect payroll and POS, handle contracts and signing, keep schedules inside the rules, and move work chat out of WhatsA…\n### App Center+\nConnect payroll, POS, and HR to Shiftbase.\n€20\n/ month, flat feebilled monthly\n---\n- Unlimited integrationsEvery App Center integration, with no cap on how many you connect.\n…\n### HR Pro\nLaunch discount\nFrom job offer to first shift in one system.\n€1\n/ month / employeebilled monthly\n-50%\n---\n…\n### Compliance+\nSoon\nKeep every schedule inside your country’s working-hours rules.\n€0.50\n/ month / employeebilled monthly\n---\n- Automatic violation detectionEvery shift checked against the rules on that employee's contract type.\n…\nYou can set up your Shiftbase account yourself. For a more complex setup, our support team will walk you through it step…\n### Starter\nFor self-starters who need minimal guidance.\n€0\n- 1x short Q&A after set-up\n- No kick-off meeting\n---\n…\n### Boost\nMost chosen\nFor a standard set-up, sorted in two sessions.\n€175/ one time fee\n- 2x 45 min. onboarding\n- No kick-off meeting\n---\n…\n- Leave & absence moduleSetup of leave balances, absence types and approval flows for your team.\n### Plus\nFor complex planning that needs a set-up of its own.\n€350/ one time fee\n- 3x 60 min. onboarding\n- No kick-off meeting\n---\n- Custom implementation planA tailored rollout plan mapped to your locations, departments and go-live date.\n### Expert\nBuilt for big rollouts that need a kick-off and training per role.\n€600/ one time fee\n- 3x 60 min. onboarding\n- 1x 30 min. kick-off meeting\n---\n- Custom manager trainingA dedicated training session for your managers, tailored to how your team works.\nCompare\n## Compare our plans.\n| | Free €0 / month | Basic €30 / month | Premium €75 / month | Enterprise On request |\n|---|---|---|---|---|\n| iPhone & Android app | | | | |\n| MFA | | | | |\n| Multilanguage | | | | |\n| Permissions & roles | | | | |\n| Departments | Max 1 | Max 5 | Unlimited | Unlimited |\n| EmployeesYearly billing lowers the per-extra-employee rate to €3.60 (Basic) and €4.73 (Premium). | Max 15 | 6 incl. · +€4/mo | 12 incl. · +€5.25/mo | 48 incl. |\n| Teams | Max 5 | Unlimited | Unlimited | Unlimited |\n| App Center (integrations) | | | | |\n| API accessAPI tokens for building against our API yourself. | | via App Center+ | via App Center+ | Open API support |"
+        ]
+      },
+      {
+        "url": "https://selecthub.com/workforce-management-software/quinyx-vs-sap-workforce-management",
+        "title": "Quinyx vs SAP Workforce Management",
+        "via": "search",
+        "texts": [
+          "Custom Quote\n$75.60/User, Monthly\n\nOn pricing, SAP Workforce Management starts at $75.60 per user per month. Quinyx doesn't publish pricing and requires a custom quote based on employee count, modules, and support tier. So you can budget against SAP's number, but you'll need a sales conversation to size up Quinyx."
+        ]
+      },
+      {
+        "url": "https://www.quinyx.com/",
+        "title": "Quinyx | AI-powered Workforce Management, Planning & Scheduling",
+        "via": "fetch",
+        "texts": [
+          "## Proof you can measure. Results you can trust.\nProven to deliver operational and financial gains across scheduling accuracy, labour spend, compliance, and employee exp…\n376% ROI\nas measured in Forrester’s Total Economic Impact™ study\n$3.67M\nnet present value delivered\n20%\nreduction in over- and under-scheduling"
+        ]
+      },
+      {
+        "url": "https://europeanpurpose.com/tool/tamigo",
+        "title": "tamigo Review 2026 - Employee Scheduling",
+        "via": "search",
+        "texts": [
+          "| Pricing | Essential from EUR 15 per location per month, Standard from EUR 30 per location per month; Advanced and Premium on custom pricing |\n\ntamigo charges from EUR 15 per location per month for Essential and from EUR 30 per location per month for Standard, while Advanced and Premium are on custom pricing after a demo.\n\ntamigo cost?\nEssential from EUR 15 per location per month, Standard from EUR 30 per location per month; Advanced and Premium on custom pricing. Free trial offered for"
+        ]
+      },
+      {
+        "url": "https://capterra.com/p/160334/Tamigo",
+        "title": "tamigo Software Pricing, Alternatives & More 2026 | Capterra",
+        "via": "search",
+        "texts": [
+          "Cloud-based scheduling for large retail and hospitality businesses. With tamigo, managers can plan more efficient schedules, accounting for availability, budgets and KPIs. Head Office gets a real-time overview of labour costs across locations. And employees get a user-friendly app, to check upcoming hours and swap shifts. Part of tamigo’s all-in-one workforce management solution. We help mid-size and enterprise companies streamline operations, reduce costs and boost employee engagement."
+        ]
+      },
+      {
+        "url": "https://www.tamigo.com/pricing",
+        "title": "Pricing - tamigo Workforce Management software",
+        "via": "fetch",
+        "texts": [
+          "Asked: How is the product priced (per location, per user, per employee, or quote)? Does the page promise a fixed price or price lock for existing customers? Which countries/customer types does it target? Quote the lines.\nAnswer: not stated",
+          "Essential reporting\nStandard reporting\nAdvanced reporting"
+        ]
+      },
+      {
+        "url": "https://tamigo.com/support",
+        "title": "Software support – tamigo Workforce Management",
+        "via": "search",
+        "texts": [
+          "How does pricing work?\nThe price consists of the price per package, per department/per month (plus potential add-ons). There is no start-up fee. Workshops, custom manuals, virtual guides, videos and Project Management come at an additional price. See our [Pricing](https://tamigo.com/pricing?hsLang=en) for more info."
+        ]
+      },
+      {
+        "url": "https://tamigo.com/landings/optimize-staff-operations-in-restaurants-and-caf%C3%A9s",
+        "title": "Optimize staff operations in restaurants and cafés",
+        "via": "search",
+        "texts": [
+          "**tamigo** is the all-in-one workforce management solution for growing restaurant chains and groups.\nKeep track of labour costs, schedule shifts for waiters and kitchen staff, communicate with all your employees, ensure correct pay-out of wages, manage tips, and register worked hours automatically – across ALL your locations.\n\n– **Manage and optimize labour costs**. With **tamigo**, you always know what your schedules cost and whether the rota you’ve planned is financially favourable across all"
+        ]
+      },
+      {
+        "url": "https://tyovuorolista.fi/hinnoittelu",
+        "title": "Työvuorosuunnitteluohjelman hinta: 0–249 €/kk per tili",
+        "via": "fetch",
+        "texts": [
+          "Page title: Työvuorosuunnitteluohjelman hinta: 0–249 €/kk per tili\nHinta on per tili, ei per työntekijä. Laskuun lisätään alv.\nEnintään 3 työntekijää\n## Mini\n0 € / kk Per tili\n0 € / vuosi Per tili\n- Enintään 3 työntekijää\n- TES-apuri: varoitukset, saldot ja vuosivapaaseuranta\n- Oma-portaali: vuorot, toiveet ja tunti-ilmoitukset\n…\n- Asiakastuki\nEnintään 10 työntekijää\n## Tiimi 10\n24 € / kk Per tili\n216 € / vuosi Per tili\n−25 % vs kuukausi\nSäästä 72 € vuodessa vuosilaskutuksella.\n- Enintään 10 työntekijää\n- TES-apuri: varoitukset, saldot ja vuosivapaaseuranta\n- Oma-portaali: vuorot, toiveet ja tunti-ilmoitukset\n…\n- Asiakastuki\nEnintään 25 työntekijää\n## Tiimi 25\n49 € / kk Per tili\n441 € / vuosi Per tili\n−25 % vs kuukausi\nSäästä 147 € vuodessa vuosilaskutuksella.\n- Enintään 25 työntekijää\n- TES-apuri: varoitukset, saldot ja vuosivapaaseuranta\n- Oma-portaali: vuorot, toiveet ja tunti-ilmoitukset\n…\n- Asiakastuki\nEnintään 50 työntekijää\n## Tiimi 50\n119 € / kk Per tili\n1 071 € / vuosi Per tili\n−25 % vs kuukausi\nSäästä 357 € vuodessa vuosilaskutuksella.\n- Enintään 50 työntekijää\n- TES-apuri: varoitukset, saldot ja vuosivapaaseuranta\n- Oma-portaali: vuorot, toiveet ja tunti-ilmoitukset\n…\n- Asiakastuki\nEnintään 100 työntekijää\n## Tiimi 100\n249 € / kk Per tili\n2 241 € / vuosi Per tili\n−25 % vs kuukausi\nSäästä 747 € vuodessa vuosilaskutuksella.\n- Enintään 100 työntekijää\n- TES-apuri: varoitukset, saldot ja vuosivapaaseuranta\n- Oma-portaali: vuorot, toiveet ja tunti-ilmoitukset\n…\n## Mitä työvuorosuunnittelu maksaa eri kokoiselle tiimille?\nHinta määräytyy tilin työntekijämäärän mukaan. Työntekijäkohtaisia maksuja, aloitusmaksua tai määräaikaa ei ole.\n| Työntekijöitä | Paketti | Kuukausilaskutus | Vuosilaskutus | Hinta työntekijää kohden |\n|---|---|---|---|---|\n| 3 | Mini | 0 €/kk | 0 € | 0 € |\n| 8 | Tiimi 10 | 24 €/kk | 216 €/vuosi (18 €/kk) | 3,00 €/kk |\n| 15 | Tiimi 25 | 49 €/kk | 441 €/vuosi (36,75 €/kk) | 3,27 €/kk |\n| 25 | Tiimi 25 | 49 €/kk | 441 €/vuosi (36,75 €/kk) | 1,96 €/kk |\n| 40 | Tiimi 50 | 119 €/kk | 1 071 €/vuosi (89,25 €/kk) | 2,98 €/kk |\n| 50 | Tiimi 50 | 119 €/kk | 1 071 €/vuosi (89,25 €/kk) | 2,38 €/kk |\n| 100 | Tiimi 100 | 249 €/kk | 2 241 €/vuosi (186,75 €/kk) | 2,49 €/kk |\nHintoihin lisätään alv. Käyttäjäkohtaisesti hinnoitelluissa ohjelmissa lasku kasvaa jokaisesta työntekijästä. Muiden ohj…\n## Usein kysyttyä hinnoista\n### Paljonko Työvuorolista maksaa?\nTyövuorolista maksaa 0 €/kk enintään 3 työntekijälle, 24 €/kk enintään 10, 49 €/kk enintään 25, 119 €/kk enintään 50 ja 249 €/kk enintään 100 työntekijälle. Hinta on koko tilille, ei työntekijää kohden. Vuosilaskutuksella maksat 9 kuukauden hinnan. Hintoihin lisätään alv.\n### Onko Työvuorolista ilmainen?\nMini-paketti on pysyvästi ilmainen enintään kolmelle työntekijälle. Listojen, tiimien tai vuorojen määrää ei ole rajattu…\n### Maksaako jokainen työntekijä erikseen?\nEi. Hinta on kiinteä tilille. Esimerkiksi 15 työntekijän yritys maksaa 49 €/kk, ja lasku pysyy samana, vaikka palkkaat kesäksi viisi työntekijää lisää.\n### Mitä hintaan sisältyy?\nKaikissa paketeissa on rajaton määrä listoja ja tiimejä, listan julkaisu ja PDF-tuloste, tuntien kirjaus sekä TES-apuri …\n### Onko aloitusmaksua tai määräaikaa?",
+          "Lines of the page containing hintatakuu, pysyy, korota, kiinteä, toimipiste, määräaika:\nValitse tilillesi sopiva paketti. Hinta koskee koko tiliä, ei yksittäisiä työntekijöitä, ja samalla tilillä voit hallita useita toimipisteitä.\nHinta määräytyy tilin työntekijämäärän mukaan. Työntekijäkohtaisia maksuja, aloitusmaksua tai määräaikaa ei ole.\nEi. Hinta on kiinteä tilille. Esimerkiksi 15 työntekijän yritys maksaa 49 €/kk, ja lasku pysyy samana, vaikka palkkaat kesäksi viisi työntekijää lisää.\n### Onko aloitusmaksua tai määräaikaa?\nVoi. Tiimejä ja toimipisteitä voi olla rajattomasti, ja hinta määräytyy tilin työntekijöiden yhteismäärän mukaan."
+        ]
+      },
+      {
+        "url": "https://tyovuorolista.fi/llms.txt",
+        "title": "tyovuorolista.fi/llms.txt",
+        "via": "search",
+        "texts": [
+          "> Työvuorolista on suomalainen työvuorosuunnitteluohjelma ravintoloille, kahviloille, hotelleille, kaupoille ja muille vuorotyötä tekeville yrityksille. Palvelun tarjoaa True Solutions Oy. Itse sovellus löytyy osoitteesta https://app.tyovuorolista.fi. Tämä sivusto on markkinointi- ja tietosisältöä. Sivuston artikkelit käsittelevät erityisesti suomalaista työaikalainsäädäntöä ja alakohtaisia työehtosopimuksia (MaRa TES, kaupan alan TES, SOSTES, KipaTES) työvuorosuunnittelun näkökulmasta."
+        ]
+      },
+      {
+        "url": "https://help.connecteam.com/en/articles/2598444-yearly-plans-with-connecteam",
+        "title": "Yearly Plans with Connecteam",
+        "via": "search",
+        "texts": [
+          "When you purchase a plan on a **yearly subscription**, your effective monthly cost is reduced; equivalent to paying for …\n## Basic Yearly\n- Yearly price: $348\n- Equivalent monthly cost: $29/month\n- Monthly subscription price: $35/month\n---\n## Advanced Yearly\n- Yearly price: $588\n- Equivalent monthly cost: $49/month\n- Monthly subscription price: $59/month\nPurchasing the annual subscription saves you **more than 2 months**!\n---\n## Expert Yearly\n- Yearly price: $1,188\n- Equivalent monthly cost: $99/month\n- Monthly subscription price: $119/month"
+        ]
+      },
+      {
+        "url": "https://help.connecteam.com/en/articles/6410944-the-small-business-plan",
+        "title": "The Small Business Plan",
+        "via": "search",
+        "texts": [
+          "- Free access for Life, with no expiration date.\n- Full access to all of Connecteam’s hubs and features.\n- Lifetime access without an expiration date.\n- Adding up to 10 users, a sum of active and archived.\n- Options like scheduling, time tracking, and GPS functionalities.\n- Geofencing capabilities and efficient clock-in/out functions.\n## **How does it work?**\nOnce signing up as a company with an employee range of 1-10 you are immediately opted into the Small Business Plan To remain eligible,"
+        ]
+      },
+      {
+        "url": "https://help.connecteam.com/en/articles/8343725-seat-pricing",
+        "title": "Seat Pricing",
+        "via": "search",
+        "texts": [
+          "| **Plan** | **Yearly** | **Monthly** |\n|---|---|---|\n| **Limited** | Capped at base seat count | Capped at base seat count |\n| **Basic** | $0.8 per month per hub for each additional user | $1 per month per hub for each additional user |\n| **Advanced** | $2.5 per month per hub for each additional user | $3 per month per hub for each additional user |\n| **Expert** | $4.2 per month per hub for each additional user | $5 per month per hub for each additional user |"
+        ]
+      },
+      {
+        "url": "https://mordorintelligence.com/industry-reports/europe-workforce-management-software-market-industry",
+        "via": "previous_round",
+        "texts": []
+      },
+      {
+        "url": "https://reddit.com/r/restaurant/comments/1rrmqi3/7shifts_alternatives_that_wont_break_the_bank",
+        "via": "previous_round",
+        "texts": []
+      },
+      {
+        "url": "https://reddit.com/r/restaurantowners/comments/1q8espv/scheduling_programs",
+        "via": "previous_round",
+        "texts": []
+      },
+      {
+        "url": "https://reddit.com/r/restaurateur/comments/1t6a364/breakroom_app_and_deputy_compared_for_scheduling",
+        "via": "previous_round",
+        "texts": []
+      },
+      {
+        "url": "https://restaurantvelocity.com/blog/restaurant-scheduling-software",
+        "via": "previous_round",
+        "texts": []
+      },
+      {
+        "url": "https://pricetrack.dev/products/planday",
+        "title": "Planday pricing",
+        "via": "search",
+        "texts": [
+          "- Description — Perfect fit for larger organisations with advanced workforce management operations and reporting needs\n- Custom planning metrics\n- Auto-scheduling\n- Configurable organisational structure\n- Custom Permissions & User Roles\n- Dedicated phone support (call back service)\n- Custom account set up\n## Price history\nLast 1 recorded changes\n$4.49→$4.99(+11.1%)\n| Date | Plan | Change | Old | New | Δ% |\n|---|---|---|---|---|---|\n| Jul 27, 2026 | Plus | Increase | €4.49 | €4.99 | +11.1% |"
+        ]
+      },
+      {
+        "url": "https://protooled.com/service-businesses/tools/planday",
+        "title": "Planday review 2026: shift scheduling for hourly teams",
+        "via": "search",
+        "texts": [
+          "| Plan | Per month | What it covers |\n|---|---|---|\n| Starter | $2.99 | per user/month, five-user minimum; regional pricing varies |\n| Plus | $4.49 | per user/month, ten-user minimum, plus a monthly platform fee |\n\nbusiness that needs dispatch, job costing and customer records. Very small teams will also feel the minimum seat counts and the annual commitment more than the product benefit; a five-person cafe can run a rota in a group chat and lose nothing."
+        ]
+      },
+      {
+        "url": "https://dehoga.de/zahlen-fakten/anzahl-der-unternehmen",
+        "via": "previous_round",
+        "texts": []
+      },
+      {
+        "url": "https://dieanalysten.com/en/statistics/cafes",
+        "via": "previous_round",
+        "texts": []
+      },
+      {
+        "url": "https://xn--affrslivet-s5a.com/bransch/restauranger-cateringforetag-barer-och-pubar",
+        "via": "previous_round",
+        "texts": []
+      },
+      {
+        "url": "https://svenskafik.se",
+        "via": "previous_round",
+        "texts": [
+          "Svenskafik samlar 6 675 kaféer, bagerier och konditorier i 1 090 orter över hela Sverige.\n## Största orterna\n- [Stockholm](https://www.svenskafik.se/stockholm/) 701\n- [Göteborg](https://www.svenskafik.se/goteborg/) 354\n- [Malmö](https://www.svenskafik.se/malmo/) 234\n- [Uppsala](https://www.svenskafik.se/uppsala/) 108\n- [Norrköping](https://www.svenskafik.se/norrkoping/) 79\n- [Örebro](https://www.svenskafik.se/orebro/) 72\n- [Solna](https://www.svenskafik.se/solna/) 72\n-"
+        ]
+      },
+      {
+        "url": "https://julkaisut.valtioneuvosto.fi/bitstream/handle/10024/165557/TEM_2024_1_T.pdf",
+        "via": "previous_round",
+        "texts": []
+      },
+      {
+        "url": "https://listbase.org/fi/finance/fi-kahvilat",
+        "via": "previous_round",
+        "texts": []
+      },
+      {
+        "url": "https://listflix.de/statistik/cafes",
+        "title": "Cafés in Deutschland - Statistik November 2026 | Listflix",
+        "via": "search",
+        "texts": [
+          "**Welche Firmen werden gezählt?**\nErfasst werden Cafés mit Handelsregistereintrag oder Firmen, die mit eigenen Angeboten bzw. Produkten eigenständig nach außen auftreten. Filialen und unselbstständige Standorte werden nicht separat gezählt.\n\n**74,4 %** der Cafés sind **Kleingewerbetreibende oder Freiberufler**.\n| Größenklasse | Anzahl | Anteil | Skala 0 bis 100 % |\n|---|---|---|---|\n| Kleingewerbe/Freiberuf | 14.110 | 74,4 % | |\n| Kleinstunternehmen | 3.063 | 16,1 % | |\n| Kleinunternehmen |"
+        ]
+      }
+    ],
+    "checks": {
+      "records_accepted": 17,
+      "records_rejected": [],
+      "answers_not_matching_page": []
+    },
+    "research_stopped_at_turn_cap": false,
+    "config": {
+      "model": "claude-opus-5-5",
+      "effort": {
+        "plan": "medium",
+        "research": "medium",
+        "report": "medium",
+        "decision": "high"
+      },
+      "keenable": {
+        "budget": 40,
+        "searchMaxResults": 8,
+        "snippetMaxLength": 500,
+        "answerMaxChars": 1500,
+        "pricePassageChars": 5000,
+        "maxUrlsPerRead": 5,
+        "maxConcurrent": 4,
+        "minSearchesBeforeEmptySpace": 4
+      },
+      "maxResearchTurns": 30,
+      "coverage": {
+        "minCompetitors": 5,
+        "minCompetitorsWithPricing": 3,
+        "minMarketSizeFigures": 1
+      },
+      "rubric": {
+        "targetGrossMargin": 0.7,
+        "minPricePoints": 2,
+        "crowdedAt": 5,
+        "strongRivalsAt": 2,
+        "freeOnlyAt": 3,
+        "maxGoalShare": {
+          "TAM": 0.02,
+          "SAM": 0.1,
+          "SOM": 1
+        },
+        "minPassedChecks": 3,
+        "maxUnknownDimensions": 2,
+        "optionalDimensions": [
+          "founder_fit"
+        ],
+        "usdPer": {
+          "USD": 1,
+          "EUR": 1.1,
+          "GBP": 1.3,
+          "SEK": 0.1,
+          "NOK": 0.095,
+          "DKK": 0.147,
+          "CHF": 1.2,
+          "PLN": 0.27,
+          "CZK": 0.046,
+          "CAD": 0.72,
+          "AUD": 0.65,
+          "NZD": 0.59,
+          "SGD": 0.76,
+          "JPY": 0.0067,
+          "INR": 0.0115,
+          "BRL": 0.18,
+          "MXN": 0.054
+        }
+      },
+      "maxRounds": 3
+    },
+    "run_key": "5f5afdcd75c13ec172ccb46b97b9c5f8"
+  }
+}

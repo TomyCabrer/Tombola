@@ -1,0 +1,54 @@
+
+== plan
+
+== research
+  read 5 page(s): price passages, word for word
+  search: Quinyx pricing plans per user per month -> 8 results
+  search: Tamigo pricing per employee restaurants -> 8 results
+  + competitor: 7shifts
+  + competitor: Deputy
+  + competitor: Planday
+  + competitor: Papershift
+  + competitor: Shiftbase
+  read 2 page(s): price passages, word for word
+  search: Planday price increase existing customers 2024 2025 -> 8 results
+  + signal: Planday raised its Plus plan per-user price from €4.49 to €4.99 (+11.1%) on 27 July 2026, per a thir
+  + signal: Deputy introduced a minimum monthly spend of USD 30 per invoice on its monthly plans from September 
+  + competitor: Quinyx
+  read 2 page(s): How is the product priced (per location, per user, per employee, or quote)? Does
+  search: staff scheduling software price lock guarantee "price will never increase" restaurants cafes per location -> 8 results
+  + competitor: Caspeco
+  + competitor: tamigo
+  search: tamigo Essential per location per month pricing plans -> 8 results
+  search: kahviloiden määrä Suomessa kahvilayrittäjät tilasto -> 8 results
+  search: Connecteam free plan up to 10 users available Germany Europe scheduling -> 8 results
+  + competitor: tamigo
+  read 2 page(s): price passages, word for word
+  + competitor: Työvuorolista
+  + competitor: Connecteam
+  search: Planday review too expensive price increase small business restaurant café -> 8 results
+  search: antal kaféer i Sverige statistik Visita kaféföretag -> 8 results
+  + competitor: Quinyx
+  + signal: A review notes Planday's minimum seat counts weigh on very small teams and that a five-person café c
+  search: Anteil Kaffeehausketten Filialen Deutschland Coffee-Shop-Markt Anzahl Outlets Kettengastronomie Cafés -> 8 results
+  + customer_count: 14110 Cafés that are Kleingewerbetreibende or Freiberufler (smallest size class; branches not counte
+  + unknown: No scheduling vendor found that offers a written price lock or grandfathered price for existing cust
+
+== report
+
+== decision
+
+Wrote out/round2-fixed.json
+  market              pass
+  competition         weak
+  differentiation     weak
+  unit_economics      pass
+  willingness_to_pay  pass
+  founder_fit         pass
+  [weak] 8 direct competitors, 2 of them established or funded (7shifts, Caspeco), and the evidence shows no clear gap they leave open.
+      advice: Expect to win customers from them one at a time: start with the narrowest segment where you can be the obvious choice.
+  [weak] The difference from 7shifts, Deputy, Planday, Papershift and 4 more is incremental: they could copy it.
+      advice: Lean on what they cannot or will not copy: a segment they ignore, a channel you own, or a cost advantage.
+
+Verdict: yes, passed 4 of 6 checks -> build | coverage met | Keenable 21/40 units (57 requests) | checks: 17 records accepted, 0 rejected, 0 reader answers not matching their page | LLM 13 requests, 407k in / 20k out, about $0.86 (plan $0.07, research $0.57, report $0.08, decision $0.15)
+exit 0

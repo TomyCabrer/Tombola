@@ -1,0 +1,11 @@
+{
+  "companies": [
+    {
+      "company_id": "demo-shiftswap-1eb32f77",
+      "name": "ShiftSwap",
+      "mode": "demo",
+      "currency": "EUR",
+      "created_at": "2026-10-04T10:12:32.022Z"
+    }
+  ]
+}
